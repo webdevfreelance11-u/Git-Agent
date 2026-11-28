@@ -15,20 +15,27 @@
     "https://github.com/rushter/MLAlgorithms",
     "https://github.com/skrub-data/skrub",
     "https://github.com/fastmachinelearning/hls4ml",
-    "https://github.com/nilearn/nilearn"
+    "https://github.com/nilearn/nilearn",
+    "https://github.com/huggingface/transformers",
+    "https://github.com/keras-team/keras",
+    "https://github.com/deepfakes/faceswap",
+    "https://github.com/ageitgey/face_recognition",
+    "https://github.com/roboflow/supervision",
+    "https://github.com/microsoft/qlib",
+    "https://github.com/paperless-ngx/paperless-ngx",
+    "https://github.com/apache/airflow"
   ],
-  "last_run": "2026-11-28T09:24:06.266752+00:00",
-  "last_run_id": "run-5528fb6dcb59",
+  "last_run": "2026-11-28T10:30:14.974260+00:00",
+  "last_run_id": "run-fca6e47b3e14",
   "last_counts": {
     "saved": 8,
-    "skipped": 12,
-    "failed": 2,
+    "skipped": 21,
+    "failed": 3,
     "run": 8,
     "day": 8,
     "per_category": {
-      "ai": 7,
-      "coding": 1
+      "ai": 8
     }
   },
-  "runs": 2
+  "runs": 3
 }
