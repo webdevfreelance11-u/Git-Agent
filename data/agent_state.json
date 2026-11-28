@@ -55,20 +55,27 @@
     "https://github.com/intuit/design-systems-cli",
     "https://github.com/hashicorp/design-system",
     "https://github.com/Teradata/covalent",
-    "https://github.com/cloudscape-design/components"
+    "https://github.com/cloudscape-design/components",
+    "https://github.com/carbon-design-system/carbon-components-svelte",
+    "https://github.com/razorpay/blade",
+    "https://github.com/primer/react",
+    "https://github.com/UXPin/adele",
+    "https://github.com/cosscom/ui",
+    "https://github.com/arvindrk/extract-design-system",
+    "https://github.com/Leonxlnx/taste-skill",
+    "https://github.com/mui/material-ui"
   ],
-  "last_run": "2026-11-28T18:07:13.588424+00:00",
-  "last_run_id": "run-b019c663f87e",
+  "last_run": "2026-11-28T22:42:01.366967+00:00",
+  "last_run_id": "run-c31c6b6519fd",
   "last_counts": {
     "saved": 8,
-    "skipped": 53,
-    "failed": 10,
+    "skipped": 62,
+    "failed": 11,
     "run": 8,
     "day": 8,
     "per_category": {
-      "design": 7,
-      "coding": 1
+      "design": 8
     }
   },
-  "runs": 7
+  "runs": 8
 }
