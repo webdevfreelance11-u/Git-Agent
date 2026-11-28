@@ -39,20 +39,29 @@
     "https://github.com/openai/tiktoken",
     "https://github.com/openai/codex-security",
     "https://github.com/openai/openai-node",
-    "https://github.com/openai/parameter-golf"
+    "https://github.com/openai/parameter-golf",
+    "https://github.com/openai/openai-agents-js",
+    "https://github.com/openai/openai-go",
+    "https://github.com/openai/human-eval",
+    "https://github.com/openai/chatkit-js",
+    "https://github.com/openai/mcp-extensions",
+    "https://github.com/openai/openai-cli",
+    "https://github.com/salesforce/design-system-react",
+    "https://github.com/carbon-design-system/carbon"
   ],
-  "last_run": "2026-11-28T14:17:42.304620+00:00",
-  "last_run_id": "run-29063e37e0ef",
+  "last_run": "2026-11-28T16:41:50.519098+00:00",
+  "last_run_id": "run-0bedcd4419c5",
   "last_counts": {
     "saved": 8,
-    "skipped": 37,
-    "failed": 5,
+    "skipped": 45,
+    "failed": 8,
     "run": 8,
     "day": 8,
     "per_category": {
       "coding": 5,
-      "ai": 3
+      "ai": 1,
+      "design": 2
     }
   },
-  "runs": 5
+  "runs": 6
 }

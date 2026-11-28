@@ -1,5 +1,177 @@
 [
   {
+    "name": "carbon-design-system/carbon",
+    "link": "https://github.com/carbon-design-system/carbon",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Carbon Design System Website · Design · Develop · Contribute · Migrate Carbon is IBM's open-source design system for products and experiences. This monorepo includes the React and web components libraries, Sass styles, design tokens, icons, pictograms, and tooling used to build with Carbon.\n\nMain modules: | Package | Version | Downloads | Description | Links | | ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------ | | [`@carbon/react`][react-source] | [](https://www.npmjs.com/package/@carbon/react) | | React components and styles. | [Docs][react-docs] · [Storybook][react-storybook] · [Source][react-source] | | [`@carbon/web-components`][wc-source] | [](https://www.npmjs.com/package/@carbon/web-components) | | Standards-based web components. | [Docs][wc-docs] · [Storybook][wc-storybook] · [Source][wc-source] | | [`@carbon/colors`][colors-source] | [](https://www.npmjs.com/package/@carbon/colors) | | Color scales and color token utilities. | [Source][colors-source] | | [`@carbon/elements`][elements-source] | [](https://www.npmjs.com/package/@carbon/elements) | | IBM Design Language foundations, including tokens and assets. | [Source][elements-source] | | [`@carbon/grid`][grid-source] | [](https://www.npmjs.com/package/@carbon/grid) | | Layouts built on Carbon's grid. | [Source][grid-source] | | [`@carbon/icons`][icons-source] | [](https://www.npmjs.com/package/@carbon/icons) | | Icon assets and framework packages. | [React][icons-react-source] · [Vue][icons-vue-source] · [Source][icons-source] | | [`@carbon/layout`][layout-source] | [](https://www.npmjs.com/package/@carbon/layout) | | Layout units and spacing scale tokens. | [Source][layout-source] | | [`@carbon/motion`][motion-source] | [](https://www.npmjs.com/package/@carbon/motion) | | Produc\n\nUsage: Install with: npm install",
+    "tags": [
+      "design-system",
+      "hacktoberfest",
+      "javascript",
+      "react",
+      "scss"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 9657,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T16:41:50.515622+00:00"
+  },
+  {
+    "name": "salesforce/design-system-react",
+    "link": "https://github.com/salesforce/design-system-react",
+    "installing": [
+      "npm install @salesforce/design-system-react@alpha",
+      "npm install @salesforce/design-system-react@alpha react@^19.2.0 react-dom@^19.2.0 --legacy-peer-deps",
+      "git clone git@github.com:salesforce/design-system-react.git",
+      "npm install"
+    ],
+    "description": "Problem: Salesforce Lightning Design System for React\n\nMain modules: > **📦 You are reading the docs for v11, which is in alpha.** > v11 is a rewrite for React 19, TypeScript, and SLDS 2. Install it with the `@alpha` tag; a plain `npm install` still gives you the stable 0.10.x release. > Using 0.10.x? See the [0.10.x README](https://github.com/salesforce/design-system-react/tree/0.10.x#readme) and the [0.10.x documentation site](https://design-system-react-site.herokuapp.com). > The remaining v11 work is tracked in [ROADMAP.md](ROADMAP.md).\n\nUsage: ```bash npm install @salesforce/design-system-react@alpha ``` Without the `@alpha` tag, npm installs 0.10.x. Alpha releases can include breaking changes between versions, so consider pinning the exact version you tested against. npm 7 and later also installs the peer dependencies: `react`, `react-dom`, and `@salesforce-ux/design-system`, which provides the icons. The stylesheet package, `@salesforce-ux/design-system-2`, is a regular dependency.",
+    "tags": [
+      "design-systems",
+      "frontend",
+      "javascript",
+      "lightning",
+      "react",
+      "reactjs",
+      "salesforce",
+      "salesforce-lightning",
+      "slds",
+      "ui"
+    ],
+    "category": "design",
+    "language": "JavaScript",
+    "stars": 995,
+    "license": "BSD-3-Clause",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T16:41:48.974675+00:00"
+  },
+  {
+    "name": "openai/openai-cli",
+    "link": "https://github.com/openai/openai-cli",
+    "installing": [
+      "brew install openai/tools/openai",
+      "go install github.com/openai/openai-cli/cmd/openai@latest",
+      "go mod download"
+    ],
+    "description": "Problem: OpenAI CLI The official command-line tool for the OpenAI REST API. Install · Explore commands · CLI reference · Guides > Looking for the coding agent? Use [Codex CLI](https://developers.openai.com/codex/cli).\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CONTRIBUTING.md, Install.cmd, LICENSE, README.md, SECURITY.md, api_reference, assets, cmd, docs, generated, go.mod, go.sum, install.sh, internal, openai-enable-updates.sh, openai-enable-updates.zsh, release-please-config.json, scripts, skills, tests\n\nUsage: ```sh brew install openai/tools/openai ```",
+    "tags": [],
+    "category": "coding",
+    "language": "Go",
+    "stars": 1184,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T16:41:47.371180+00:00"
+  },
+  {
+    "name": "openai/mcp-extensions",
+    "link": "https://github.com/openai/mcp-extensions",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Build plugins that feel like native, first-class features of ChatGPT.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, LICENSE, README.md, SECURITY.md, docs, eslint.config.mjs, package.json, plugins, pnpm-lock.yaml, pnpm-workspace.yaml, python, release-please-config.json, resources, tsconfig.base.json, typescript\n\nUsage: - [TypeScript](typescript/README.md#installation): `@openai/mcp-extensions` for MCP servers and Apps. - [Python](python/README.md#installation): `openai-mcp-extensions` for MCP servers.",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 1209,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T16:41:45.815529+00:00"
+  },
+  {
+    "name": "openai/chatkit-js",
+    "link": "https://github.com/openai/chatkit-js",
+    "installing": [
+      "npm install @openai/chatkit-react",
+      "npm install"
+    ],
+    "description": "Problem: ChatKit is a batteries-included framework for building high-quality, AI-powered chat experiences. It’s designed for developers who want to add advanced conversational intelligence to their apps fast—with minimal setup and no reinventing the wheel. ChatKit delivers a complete, production-ready chat interface out of the box. **Key features include:** - **Deep UI customization** so that ChatKit feels like a first-class part of your app - **Built-in response streaming** for interactive, natural conversations - **Tool and workflow integration** for visualizing agentic actions and chain-of-thought reasoning - **Rich interactive widgets** rendered directly inside the chat - **Attachment handling** with support for file and image uploads - **Thread and message management** for organizing complex conversations - **Source annotations and entity tagging** for transparency and references Simply drop the ChatKit component into your app, configure a few options, and you're good to go.\n\nMain modules: Top-level directories and files: LICENSE, NOTICE, README.md, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml\n\nUsage: 1. Generate a client token on your server. ```python from fastapi import FastAPI from pydantic import BaseModel from openai import OpenAI import os app = FastAPI() openai = OpenAI(api_key=os.environ[\"OPENAI_API_KEY\"]) @app.post(\"/api/chatkit/session\") def create_chatkit_session(): session = openai.chatkit.sessions.create({ # ... }) return { client_secret: session.client_secret } ``` 2. Install the React bindings ```bash npm install @openai/chatkit-react ``` 3. Add the ChatKit JS script to your page ```html ``` 4. Render ChatKit ```tsx import { ChatKit, useChatKit } from '@openai/chatkit-react'; export function MyChat() { const { control } = useChatKit({ api: { async getClientSecret(existing) { if (existing) { // implement session refresh } const res = await fetch('/api/chatkit/session', { method: 'POST', headers: { 'Content-Type': 'application/json', }, }); const { client_secret } = await res.json(); return client_secret; }, }, }); return ; } ```",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 1971,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T16:41:39.379858+00:00"
+  },
+  {
+    "name": "openai/human-eval",
+    "link": "https://github.com/openai/human-eval",
+    "installing": [
+      "git clone https://github.com/openai/human-eval",
+      "pip install -e human-eval",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: Code for the paper \"Evaluating Large Language Models Trained on Code\"\n\nMain modules: Top-level directories and files: LICENSE, README.md, data, human_eval, requirements.txt, setup.py\n\nUsage: Make sure to use python 3.7 or later: ``` $ conda create -n codex python=3.7 $ conda activate codex ``` Check out and install this repository: ``` $ git clone https://github.com/openai/human-eval $ pip install -e human-eval ```",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 3434,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T16:41:37.703258+00:00"
+  },
+  {
+    "name": "openai/openai-go",
+    "link": "https://github.com/openai/openai-go",
+    "installing": [
+      "go get -u 'github.com/openai/openai-go/v3@v3.108.0'",
+      "go mod download"
+    ],
+    "description": "Problem: The official Go library for the OpenAI API\n\nMain modules: Top-level directories and files: AGENTS.md, Brewfile, CHANGELOG.md, CONTRIBUTING.md, GO_CODE_QUALITY_POLICY.md, GO_VERSION_POLICY.md, LICENSE, MIGRATION.md, README.md, SECURITY.md, admin.go, adminorganization.go, adminorganizationadminapikey.go, adminorganizationadminapikey_test.go, adminorganizationauditlog.go, adminorganizationauditlog_test.go, adminorganizationcertificate.go, adminorganizationcertificate_test.go, adminorganizationdataretention.go, adminorganizationdataretention_test.go, adminorganizationexternalkey.go, adminorganizationexternalkey_test.go, adminorganizationexternalstorage.go, adminorganizationexternalstorage_test.go, adminorganizationgroup.go\n\nUsage: ```go import ( \"github.com/openai/openai-go/v3\" // imported as openai ) ``` Or to pin an SDK version (see the Go compatibility note below): ```sh go get -u 'github.com/openai/openai-go/v3@v3.108.0' ```",
+    "tags": [],
+    "category": "coding",
+    "language": "Go",
+    "stars": 3556,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T16:41:36.026704+00:00"
+  },
+  {
+    "name": "openai/openai-agents-js",
+    "link": "https://github.com/openai/openai-agents-js",
+    "installing": [
+      "npm install @openai/agents zod",
+      "npm install"
+    ],
+    "description": "Problem: A lightweight, powerful framework for multi-agent workflows and voice agents\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CONTRIBUTING.md, LICENSE, PLANS.md, README.md, SECURITY.md, docs, eslint.config.mjs, examples, helpers, integration-tests, package.json, packages, patches, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, tsc-multi.json, tsconfig.examples.json, tsconfig.json, tsconfig.test.json, verdaccio-config.yml, vitest.config.ts, vitest.integration.config.ts\n\nUsage: ```bash npm install @openai/agents zod ```",
+    "tags": [
+      "agents",
+      "openai",
+      "openai-api",
+      "realtime-api",
+      "typescript"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 4037,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T16:41:34.363832+00:00"
+  },
+  {
     "name": "openai/parameter-golf",
     "link": "https://github.com/openai/parameter-golf",
     "installing": [
