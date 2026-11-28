@@ -31,20 +31,28 @@
     "https://github.com/ItzCrazyKns/Vane",
     "https://github.com/qdrant/qdrant",
     "https://github.com/explosion/spaCy",
-    "https://github.com/Lightning-AI/pytorch-lightning"
+    "https://github.com/Lightning-AI/pytorch-lightning",
+    "https://github.com/openai/codex",
+    "https://github.com/openai/whisper",
+    "https://github.com/openai/codex-plugin-cc",
+    "https://github.com/openai/gpt-oss",
+    "https://github.com/openai/tiktoken",
+    "https://github.com/openai/codex-security",
+    "https://github.com/openai/openai-node",
+    "https://github.com/openai/parameter-golf"
   ],
-  "last_run": "2026-11-28T12:36:32.178339+00:00",
-  "last_run_id": "run-33029cda62d0",
+  "last_run": "2026-11-28T14:17:42.304620+00:00",
+  "last_run_id": "run-29063e37e0ef",
   "last_counts": {
     "saved": 8,
-    "skipped": 29,
-    "failed": 3,
+    "skipped": 37,
+    "failed": 5,
     "run": 8,
     "day": 8,
     "per_category": {
-      "coding": 1,
-      "ai": 7
+      "coding": 5,
+      "ai": 3
     }
   },
-  "runs": 4
+  "runs": 5
 }
