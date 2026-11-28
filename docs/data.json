@@ -1,5 +1,236 @@
 [
   {
+    "name": "nilearn/nilearn",
+    "link": "https://github.com/nilearn/nilearn",
+    "installing": [
+      "pip install .",
+      "npm install",
+      "make"
+    ],
+    "description": "Problem: .. image:: https://img.shields.io/pypi/v/nilearn.svg :target: https://pypi.org/project/nilearn/ :alt: Pypi Package .. image:: https://img.shields.io/pypi/pyversions/nilearn.svg :target: https://pypi.org/project/nilearn/ :alt: PyPI - Python Version .. image:: https://github.com/nilearn/nilearn/actions/workflows/build-docs.yml/badge.svg :target: https://github.com/nilearn/nilearn/actions/workflows/build-docs.yml :alt: Github Actions Doc Build Status .. image:: https://github.com/nilearn/nilearn/actions/workflows/test_with_tox.yml/badge.svg?branch=main&event=push :target: https://github.com/nilearn/nilearn/actions/workflows/test_with_tox.yml :alt: Github Actions Test Status .. image:: https://codecov.io/gh/nilearn/nilearn/graph/badge.svg?token=KpYArSdyXv :target: https://app.codecov.io/gh/nilearn/nilearn :alt: Coverage Status .. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.8397156.svg :target: https://doi.org/10.5281/zenodo.8397156 .. image:: https://img.shields.io/badge/bluesky-Follow_nilearn-blue?logo=bluesky :target: https://bsky.app/profile/nilearn.bsky.social :alt: Bluesky .. image:: https://img.shields.io/youtube/channel/subscribers/UCU6BMAi2zOhNFnDkbdevmPw :target: https://www.youtube.com/@nilearnevents5116 :alt: YouTube Channel Subscribers .. image:: https://img.shields.io/mastodon/follow/109669703955432270?domain=https%3A%2F%2Ffosstodon.org%2F :target: https://fosstodon.org/@nilearn :alt: Mastodon .. image:: https://img.shields.io/discord/711993354929569843 :target: https://discord.com/invite/SsQABEJHkZ :alt: Discord nilearn ======= Nilearn enables approachable and versatile analyses of brain volumes and surfaces. It provides statistical and machine-learning tools, with instructive documentation & friendly community. It supports general linear model (GLM) b\n\nMain modules: Top-level directories and files: AGENTS.md, AUTHORS.rst, CITATION.cff, CLAUDE.md, CONTRIBUTING.rst, LICENSE, Makefile, README.rst, asv_benchmarks, build_tools, codecov.yml, doc, examples, jest.config.js, maint_tools, nilearn, package.json, pyproject.toml, tests, tox.ini\n\nUsage: Install with: pip install .; npm install; make",
+    "tags": [
+      "brain-connectivity",
+      "brain-imaging",
+      "brain-mri",
+      "decoding",
+      "fmri",
+      "machine-learning",
+      "mvpa",
+      "neuroimaging",
+      "python"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1461,
+    "license": "BSD-3-Clause",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T09:24:06.264918+00:00"
+  },
+  {
+    "name": "fastmachinelearning/hls4ml",
+    "link": "https://github.com/fastmachinelearning/hls4ml",
+    "installing": [
+      "pip install hls4ml",
+      "pip install hls4ml[profiling]",
+      "pip install ."
+    ],
+    "description": "Problem: [](https://doi.org/10.5281/zenodo.24467770) [](https://opensource.org/licenses/Apache-2.0) [](https://fastmachinelearning.org/hls4ml) [](https://badge.fury.io/py/hls4ml) [](https://pepy.tech/project/hls4ml) A package for machine learning inference in FPGAs. We create firmware implementations of machine learning algorithms using high-level synthesis (HLS). We translate traditional open-source machine learning package models into HLS that can be configured for your use-case! hls4ml is designed for ultra-low-latency inference on FPGAs. While it has strong roots in high-energy physics applications (e.g., L1 trigger systems at the CERN Large Hadron Collider), it has also been adopted across diverse scientific and industrial domains. Example use cases include control systems for quantum computing, feedback loops in nuclear fusion, low-power environmental monitoring on satellites, and biomedical signal processing (e.g., arrhythmia classification). If you have any questions, comments, or ideas regarding hls4ml or just want to show us how you use hls4ml, don't hesitate to reach out to us through the [discussions](https://github.com/fastmachinelearning/hls4ml/discussions) tab.\n\nMain modules: Top-level directories and files: AGENTS.md, CITATION.cff, CONTRIBUTING.md, LICENSE, MANIFEST.in, README.md, docs, example-models, hls4ml, pyproject.toml, test\n\nUsage: ```bash pip install hls4ml ``` To install the extra dependencies for profiling: ```bash pip install hls4ml[profiling] ```",
+    "tags": [
+      "fpga",
+      "hls",
+      "intel-hls",
+      "keras",
+      "machine-learning",
+      "neural-network",
+      "onnx",
+      "python",
+      "pytorch",
+      "vivado"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 2225,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T09:24:04.341149+00:00"
+  },
+  {
+    "name": "skrub-data/skrub",
+    "link": "https://github.com/skrub-data/skrub",
+    "installing": [
+      "pip install ."
+    ],
+    "description": "Problem: skrub ===== .. image:: https://skrub-data.github.io/stable/_static/skrub.svg :align: center :width: 50 % :alt: skrub logo |py_ver| |pypi_var| |pypi_dl| |codecov| |circleci| |black| |zenodo| .. |py_ver| image:: https://img.shields.io/pypi/pyversions/skrub .. |pypi_var| image:: https://img.shields.io/pypi/v/skrub?color=informational .. |pypi_dl| image:: https://img.shields.io/pypi/dm/skrub .. |codecov| image:: https://img.shields.io/codecov/c/github/skrub-data/skrub/main .. |circleci| image:: https://img.shields.io/circleci/build/github/skrub-data/skrub/main?label=CircleCI .. |black| image:: https://img.shields.io/badge/code%20style-black-000000.svg .. |zenodo| image:: https://zenodo.org/badge/DOI/10.5281/zenodo.22231586.svg :target: https://doi.org/10.5281/zenodo.22231586 **skrub** is a Python library that facilitates machine learning with dataframes. If you like the package, spread the word and ⭐ this repository! You can also join the `Discord server `_. Website: https://skrub-data.org/ See our `examples `_, or check out the `learning materials `_. Documentation and examples are bundled with the package itself, in ``skrub/_docs``. After installing, you can find it at: .. code-block:: python import skrub print(skrub.__docs_dir__) Installation ------------ skrub can easily be installed via ``pip`` or ``conda``. For more installation information, see the `installation instructions `_. Contributing ------------ The best way to support the development of skrub is to spread the word! Also, if you already are a skrub user, we would love to hear about your use cases and challenges in the `Discussions `_ section. To report a bug or suggest enhancements, please `open an issue `_. If you want to contribute directly to the library, then check the `how to contribute `_ page on the w\n\nMain modules: Top-level directories and files: CHANGES.rst, CODE_OF_CONDUCT.md, CONTRIBUTING.rst, LICENSE.txt, README.rst, RELEASE_PROCESS.rst, build_tools, codecov.yml, doc, pixi.lock, pyproject.toml, skrub\n\nUsage: Install with: pip install .",
+    "tags": [
+      "data",
+      "data-analysis",
+      "data-cleaning",
+      "data-preparation",
+      "data-preprocessing",
+      "data-science",
+      "data-wrangling",
+      "dataframe",
+      "dataframes",
+      "dirty-data"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1673,
+    "license": "BSD-3-Clause",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T09:24:02.194257+00:00"
+  },
+  {
+    "name": "rushter/MLAlgorithms",
+    "link": "https://github.com/rushter/MLAlgorithms",
+    "installing": [
+      "git clone https://github.com/rushter/MLAlgorithms",
+      "pip install scipy numpy",
+      "docker build -t mlalgorithms .",
+      "docker run --rm -it mlalgorithms bash",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: This project is targeting people who want to learn internals of ml algorithms or implement them from scratch. The code is much easier to follow than the optimized libraries and easier to play with. All algorithms are implemented in Python, using numpy, scipy and autograd.\n\nMain modules: Top-level directories and files: AUTHORS, Dockerfile, LICENSE, MANIFEST.in, README.md, examples, mla, requirements.txt, setup.cfg, setup.py\n\nUsage: ```sh git clone https://github.com/rushter/MLAlgorithms cd MLAlgorithms pip install scipy numpy python setup.py develop ```",
+    "tags": [
+      "deep-learning",
+      "machine-learning",
+      "machine-learning-algorithms",
+      "neural-networks",
+      "python"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 11183,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T09:23:58.479521+00:00"
+  },
+  {
+    "name": "NVIDIA/cuml",
+    "link": "https://github.com/NVIDIA/cuml",
+    "installing": [
+      "pip install ."
+    ],
+    "description": "Problem: NVIDIA cuML: GPU-Accelerated Machine Learning\n\nMain modules: Top-level directories and files: BUILD.md, CHANGELOG.md, CONTRIBUTING.md, LICENSE, RAPIDS_BRANCH, README.md, SECURITY.md, VERSION, build.sh, ci, cmake, codecov.yml, conda, cpp, dependencies.yaml, docs, justfile, lychee.toml, notebooks, print_env.sh, pyproject.toml, python, skills, thirdparty\n\nUsage: Use the [installation selector](https://docs.nvidia.com/datascience/install#selector) to generate a command for installing nightly or release cuML packages with conda, pip, or Docker. Additional resources: - [NVIDIA cuML documentation](https://docs.nvidia.com/cuml/) - [NVIDIA cuML product page](https://developer.nvidia.com/topics/ai/data-science/cuda-x-data-science-libraries/cuml) - [Walkthrough notebooks](https://github.com/NVIDIA/cuml/tree/main/notebooks) - [CUDA-X Data Science libraries](https://developer.nvidia.com/topics/ai/data-science/cuda-x-for-data-science)",
+    "tags": [
+      "cuda",
+      "gpu",
+      "machine-learning",
+      "machine-learning-algorithms",
+      "nvidia"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 5330,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T09:23:56.638370+00:00"
+  },
+  {
+    "name": "sktime/sktime",
+    "link": "https://github.com/sktime/sktime",
+    "installing": [
+      "pip install sktime",
+      "pip install sktime[all_extras]",
+      "pip install sktime[forecasting]  # for selected forecasting dependencies",
+      "pip install sktime[forecasting,transformations]  # forecasters and transformers",
+      "conda install -c conda-forge sktime",
+      "conda install -c conda-forge sktime-all-extras",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: A unified framework for machine learning with time series\n\nMain modules: Our objective is to enhance the interoperability and usability of the time series analysis ecosystem in its entirety. sktime provides a __unified interface for distinct but related time series learning tasks__. It features [__dedicated time series algorithms__](https://www.sktime.net/en/stable/estimator_overview.html) and __tools for composite model building__, such as pipelining, ensembling, tuning, and reduction, empowering users to apply algorithms designed for one task to another. sktime also provides **interfaces to related libraries**, for example [scikit-learn], [statsmodels], [tsfresh], [PyOD], and [fbprophet], among others. [statsmodels]: https://www.statsmodels.org/stable/index.html [tsfresh]: https://tsfresh.readthedocs.io/en/latest/ [pyod]: https://pyod.readthedocs.io/en/latest/ [fbprophet]: https://facebook.github.io/prophet/ | Module | Status | Links | |---|---|---| | **[Forecasting]** | stable | [Tutorial](https://www.sktime.net/en/latest/examples/01_forecasting.html) · [API Reference](https://www.sktime.net/en/latest/api_reference/forecasting.html) · [Extension Template](https://github.com/sktime/sktime/blob/main/extension_templates/forecasting.py) | | **[Time Series Classification]** | stable | [Tutorial](https://github.com/sktime/sktime/blob/main/examples/02_classification.ipynb) · [API Reference](https://www.sktime.net/en/latest/api_reference/classification.html) · [Extension Template](https://github.com/sktime/sktime/blob/main/extension_templates/classification.py) | | **[Time Series Regression]** | stable | [API Reference](https://www.sktime.net/en/latest/api_reference/regression.html) | | **[Transformations]** | stable | [Tutorial](https://github.com/sktime/sktime/blob/main/examples/03_transformers.ipynb) · [API Reference](https://www.sktime.net/en\n\nUsage: For troubleshooting and detailed installation instructions, see the [documentation](https://www.sktime.net/en/latest/installation.html). - **Operating system**: macOS X · Linux · Windows 8.1 or higher - **Python version**: Python 3.11, 3.12, 3.13, 3.14, and 3.15 (only 64-bit) - **Package managers**: [pip] · [conda] (via `conda-forge`) [pip]: https://pip.pypa.io/en/stable/ [conda]: https://docs.conda.io/en/latest/",
+    "tags": [
+      "ai",
+      "anomaly-detection",
+      "changepoint-detection",
+      "data-mining",
+      "data-science",
+      "forecasting",
+      "hacktoberfest",
+      "machine-learning",
+      "scikit-learn",
+      "sktime"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 10108,
+    "license": "BSD-3-Clause",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T09:23:54.815279+00:00"
+  },
+  {
+    "name": "TreborNamor/TradingView-Machine-Learning-GUI",
+    "link": "https://github.com/TreborNamor/TradingView-Machine-Learning-GUI",
+    "installing": [
+      "python -m pip install tradingview-backtest",
+      "pip install -e .",
+      "git clone https://github.com/hungpixi/tradingview-backtest.git",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: HyperView is a terminal-first TradingView strategy lab for downloading market data, backtesting Python strategies with Pine-like behavior, and optimizing SL/TP parameters.\n\nMain modules: - Historical download from TradingView websocket (up to ~40K bars with eligible authenticated session). - Python strategy framework + TA-Lib (20 wrapped indicators + direct TA-Lib access). - Backtesting with mathematically correct portfolio aggregation from combined equity curves. - SL/TP optimization via Optuna (TPE), with top preset persistence. - Two-stage Pine optimization + batch optimization for multiple strategy files. - Structured artifacts (`data/`, `results/`, `strategies/raw/`, `strategies/optimized/`).\n\nUsage: Canonical CLI command is now `tradingview-backtest`. Backwards-compatible aliases still work: `tvbacktest`, `hyperview`, and `python -m hyperview`.",
+    "tags": [
+      "algorithmic-trading",
+      "backtesting",
+      "cli",
+      "hyperparameter-optimization",
+      "hyperparameter-tuning",
+      "market-data",
+      "optuna",
+      "python",
+      "quantitative-finance",
+      "ta-lib"
+    ],
+    "category": "coding",
+    "language": "Python",
+    "stars": 1030,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T09:23:52.707276+00:00"
+  },
+  {
+    "name": "online-ml/river",
+    "link": "https://github.com/online-ml/river",
+    "installing": [
+      "pip install river",
+      "pip install \"river[pandas]\"",
+      "pip install git+https://github.com/online-ml/river --upgrade",
+      "pip install git+ssh://git@github.com/online-ml/river.git --upgrade  # using SSH",
+      "pip install .",
+      "cargo build",
+      "make"
+    ],
+    "description": "Problem: River is a Python library for online machine learning . It aims to be the most user-friendly library for doing machine learning on streaming data. River is the result of a merger between creme and scikit-multiflow .\n\nMain modules: River provides online implementations of the following family of algorithms: - Linear models, with a wide array of optimizers - Decision trees and random forests - (Approximate) nearest neighbors - Anomaly detection - Drift detection - Recommender systems - Time series forecasting - Bandits - Factorization machines - Imbalanced learning - Clustering - Bagging/boosting/stacking - Active learning River also provides other online utilities: - Feature extraction and selection - Online statistics and metrics - Preprocessing - Built-in datasets - Progressive model validation - Model pipelines Check out [the API](https://riverml.xyz/latest/api/overview/) for a comprehensive overview\n\nUsage: As a quick example, we'll train a logistic regression to classify the [website phishing dataset](http://archive.ics.uci.edu/ml/datasets/Website+Phishing). Here's a look at the first observation in the dataset. ```python >>> from pprint import pprint >>> from river import datasets >>> dataset = datasets.Phishing() >>> for x, y in dataset: ... pprint(x) ... print(y) ... break {'age_of_domain': 1, 'anchor_from_other_domain': 0.0, 'empty_server_form_handler': 0.0, 'https': 0.0, 'ip_in_url': 1, 'is_popular': 0.5, 'long_url': 1.0, 'popup_window': 0.0, 'request_from_other_domain': 0.0} True ``` Now let's run the model on the dataset in a streaming fashion. We sequentially interleave predictions and model updates. Meanwhile, we update a performance metric to see how well the model is doing. ```python >>> from river import compose >>> from river import linear_model >>> from river import metrics >>> from river import preprocessing >>> model = compose.Pipeline( ... preprocessing.StandardScaler(), ... linear_model.LogisticRegression() ... ) >>> metric = metrics.Accuracy() >>> for x, y in dataset: ... y_pred = model.predict_one(x) # make a prediction ... metric.update(y, y_pred) # update the metric ... model.learn_one(x, y) # make the model learn >>> metric Accuracy: 89.28% ``` Of course, this is just a contrived example. We welcome you to check the [introduction](https://riverml.xyz/dev/introduction/installation/) section of the documentation for a more thorough tutorial.",
+    "tags": [
+      "concept-drift",
+      "data-science",
+      "incremental-learning",
+      "machine-learning",
+      "online-learning",
+      "online-machine-learning",
+      "online-statistics",
+      "python",
+      "real-time-processing",
+      "stream-processing"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 6157,
+    "license": "BSD-3-Clause",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T09:23:50.797768+00:00"
+  },
+  {
     "name": "lutzroeder/netron",
     "link": "https://github.com/lutzroeder/netron",
     "installing": [

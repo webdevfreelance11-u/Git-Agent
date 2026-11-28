@@ -7,19 +7,28 @@
     "https://github.com/kubeflow/pipelines",
     "https://github.com/replicate/cog",
     "https://github.com/NabidAlam/road-to-machine-learning",
-    "https://github.com/lutzroeder/netron"
+    "https://github.com/lutzroeder/netron",
+    "https://github.com/online-ml/river",
+    "https://github.com/TreborNamor/TradingView-Machine-Learning-GUI",
+    "https://github.com/sktime/sktime",
+    "https://github.com/NVIDIA/cuml",
+    "https://github.com/rushter/MLAlgorithms",
+    "https://github.com/skrub-data/skrub",
+    "https://github.com/fastmachinelearning/hls4ml",
+    "https://github.com/nilearn/nilearn"
   ],
-  "last_run": "2026-11-28T07:53:01.170427+00:00",
-  "last_run_id": "run-b5834115e8dd",
+  "last_run": "2026-11-28T09:24:06.266752+00:00",
+  "last_run_id": "run-5528fb6dcb59",
   "last_counts": {
     "saved": 8,
-    "skipped": 4,
-    "failed": 1,
+    "skipped": 12,
+    "failed": 2,
     "run": 8,
     "day": 8,
     "per_category": {
-      "ai": 8
+      "ai": 7,
+      "coding": 1
     }
   },
-  "runs": 1
+  "runs": 2
 }
