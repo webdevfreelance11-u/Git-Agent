@@ -1,5 +1,191 @@
 [
   {
+    "name": "cloudscape-design/components",
+    "link": "https://github.com/cloudscape-design/components",
+    "installing": [
+      "npm install @cloudscape-design/components @cloudscape-design/global-styles",
+      "npm install"
+    ],
+    "description": "Problem: React components for Cloudscape Design System\n\nMain modules: This package contains the source code of the React components for the [Cloudscape Design System](https://cloudscape.design/). Cloudscape is an open source design system for building intuitive, engaging, and inclusive user experiences at scale. It consists of an extensive set of guidelines to create web applications, along with the design resources and front-end components to streamline implementation. Cloudscape was built for and is used by [Amazon Web Services (AWS)](https://aws.amazon.com/) products and services. We created it in 2016 to improve the user experience across AWS web applications, and also to help teams implement those applications faster. Since then, we have continued enhancing the system based on customer feedback and research. Components APIs and guidelines can be found in the [Components section of the Cloudscape website](https://cloudscape.design/components/).\n\nUsage: For an in-depth guide on getting started with Cloudscape development, check out the [Cloudscape website](https://cloudscape.design/get-started/for-developers/start-developing/).",
+    "tags": [
+      "components",
+      "design-system",
+      "react",
+      "scss",
+      "typescript"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 2691,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T18:07:13.584883+00:00"
+  },
+  {
+    "name": "Teradata/covalent",
+    "link": "https://github.com/Teradata/covalent",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Covalent - A Design System for Teradata\n\nMain modules: Top-level directories and files: CODE_OF_CONDUCT.md, LICENSE, Procfile, README.md, SECURITY.md, app.json, apps, babel.config.json, commitlint.config.js, decorate-angular-cli.js, docs, jest.config.js, jest.preset.js, libs, migrations.json, monaco-webpack.config.js, nx.json, package-lock.json, package.json, prettier.config.js, scripts, stylelint.config.js, tools, tsconfig.base.json\n\nUsage: Install with: npm install",
+    "tags": [
+      "angular",
+      "angular-material",
+      "angular2",
+      "material",
+      "material-design",
+      "teradata",
+      "typescript"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 2221,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T18:07:10.480399+00:00"
+  },
+  {
+    "name": "hashicorp/design-system",
+    "link": "https://github.com/hashicorp/design-system",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: The Helios Design System provides the building blocks to design and implement consistent, accessible, and delightful product experiences across HashiCorp.\n\nMain modules: Design System components in Ember.js - npm package: `@hashicorp/design-system-components` - website: [https://helios.hashicorp.design/components](https://helios.hashicorp.design/components) - more info: see [components/README](packages/components/README.md) and [components/CONTRIBUTING](packages/components/CONTRIBUTING.md).\n\nUsage: For guidelines on how to use Helios, see our [documentation website](https://helios.hashicorp.design).",
+    "tags": [
+      "components",
+      "design-system",
+      "design-systems",
+      "design-tokens",
+      "emberjs",
+      "hashicorp",
+      "helios",
+      "icons"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 521,
+    "license": "MPL-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T18:07:08.850067+00:00"
+  },
+  {
+    "name": "intuit/design-systems-cli",
+    "link": "https://github.com/intuit/design-systems-cli",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: A CLI toolbox for creating design systems in minutes Uses: Typescript, CSS, styled-components support Outputs: CJS and MJS No tooling configuration required\n\nMain modules: :star: Scaffold components and entire design systems :star: Build your components for multiple outputs (cjs and esm) :star: Write styles with styled-components or css-modules :star: Craft excellent components using Storybook :star: Let component consumer try your components with playroom :star: Testing and linting support :star: Typescript supported out of the box :star: Track the size of your components and debug the changes For the full documentation, go [here](https://intuit.github.io/design-systems-cli/#).\n\nUsage: Ensure you have the following softwares installed: * `Node >= 10.18.1` - [Installation guide](https://nodejs.org/en/download/) * `Yarn` - [Installation guide](https://classic.yarnpkg.com/en/docs/install) If node-gyp throws errors during installation, installation may still be successful",
+    "tags": [
+      "hacktoberfest"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 424,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T18:07:07.355985+00:00"
+  },
+  {
+    "name": "meta/astryx",
+    "link": "https://github.com/meta/astryx",
+    "installing": [
+      "npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+      "npm install -D @astryxdesign/cli",
+      "pnpm add @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+      "pnpm add -D @astryxdesign/cli",
+      "yarn add @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex",
+      "yarn add -D @astryxdesign/cli",
+      "npm i -g @astryxdesign/cli",
+      "pnpm install",
+      "npm install"
+    ],
+    "description": "Problem: Astryx is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day. It ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as one cohesive system. You import pre-built CSS and use typed React components — no build plugin, no styling library to adopt — and both people and AI assistants build with the same tooling. **What makes Astryx different:** - **Open internals.** Components are built to be composed at any level, not locked behind a closed top-level API. The building blocks you'd reach for are exported directly, and when you need to go deeper, swizzle ejects a component's full source into your project to own. - **No styling lock-in.** Astryx authors its styles with StyleX, but that's invisible to consumers. Override with `className` using Tailwind, CSS modules, or plain CSS — whatever your project already uses. - **Customize without wrapping.** A theme is a set of CSS custom property overrides, so a designer can make Astryx unmistakably theirs without forking or wrapping component source. - **Built for people and agents.** The API, docs, and CLI are designed together so a person and an AI assistant build the same way, from the same reference.\n\nMain modules: | Package | Description | README | | ------------------------------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------- | | [`@astryxdesign/core`](packages/core) | Components, theme system, and utilities | [README](packages/core/README.md) | | [`@astryxdesign/cli`](packages/cli) | CLI tooling: component docs, templates, scaffolding, themes, and codemods | [README](packages/cli/README.md) | | [`@astryxdesign/build`](packages/build) | Build plugins for StyleX source builds | [README](packages/build/README.md) | | [`@astryxdesign/theme-*`](packages/themes) | Seven ready-made, fully customizable themes (neutral, butter, chocolate, matcha, stone, gothic, y2k) | [README](packages/themes) | > `@astryxdesign/lab` (experimental components) is used internally for Storybook and the sandbox and is not published to npm. `@astryxdesign/vega` (Vega/Vega-Lite chart wrapper) and `@astryxdesign/charts` (chart components) are published to npm only under the `@canary` dist-tag — there is no stable release yet.\n\nUsage: Astryx requires **React 19** or later (`react` and `react-dom` are peer dependencies of `@astryxdesign/core`). Install Astryx, a theme, and its peer dependencies: ```bash",
+    "tags": [],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 33657,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T18:07:05.781287+00:00"
+  },
+  {
+    "name": "seek-oss/braid-design-system",
+    "link": "https://github.com/seek-oss/braid-design-system",
+    "installing": [
+      "npm install --save braid-design-system",
+      "pnpm install",
+      "npm install"
+    ],
+    "description": "Problem: Themeable design system for the SEEK Group. [](https://www.npmjs.com/package/braid-design-system)\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, docs, eslint.config.mjs, integration, knip.jsonc, logo-inverted.png, logo.png, nx.json, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, renovate.json, scripts, site, storybook, tsconfig.json, vitest.config.ts\n\nUsage: Install with: npm install",
+    "tags": [
+      "babel",
+      "css-modules",
+      "design-system",
+      "front-end",
+      "owner-experience-platforms",
+      "react",
+      "style-guide",
+      "webpack"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 1577,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T18:07:04.316037+00:00"
+  },
+  {
+    "name": "Tencent/tdesign",
+    "link": "https://github.com/Tencent/tdesign",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: English | [简体中文](./README_zh-CN.md) TDesign is a comprehensive [Enterprise Design System](https://tdesign.tencent.com/design/values), and component libraries have been implemented for versions such as [Vue](https://tdesign.tencent.com/vue/), [React](https://tdesign.tencent.com/react/), and [Wechat MiniProgram](https://tdesign.tencent.com/miniprogram/). TDesign has advantages when used for building applications with [consistent design](#Consistency) and [cross-platform, multi-tech stack](#Comprehensive) capabilities.\n\nMain modules: | Repository | Description | Status | | --------------------------------------------------------------- | ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | | [tdesign-vue-next](https://github.com/Tencent/tdesign-vue-next) | Vue UI components lib for TDesign | [](https://npmjs.com/package/tdesign-vue-next) | | [tdesign-react](https://github.com/Tencent/tdesign-react) | React UI components lib for TDesign | [](https://npmjs.com/package/tdesign-react) | | [tdesign-vue](https://github.com/Tencent/tdesign-vue) | Vue2.x UI components lib for TDesign | [](https://npmjs.com/package/tdesign-vue) |\n\nUsage: Install with: npm install",
+    "tags": [
+      "miniapp",
+      "react",
+      "tdesign",
+      "vue"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 4141,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T18:07:00.837134+00:00"
+  },
+  {
+    "name": "strapi/design-system",
+    "link": "https://github.com/strapi/design-system",
+    "installing": [
+      "yarn add react react-dom @strapi/design-system @strapi/icons styled-components",
+      "npm i react react-dom @strapi/design-system @strapi/icons styled-components",
+      "npm install"
+    ],
+    "description": "Problem: Documentation [](https://www.npmjs.com/package/@strapi/design-system) [](https://www.npmjs.com/package/@strapi/design-system) [](https://discord.gg/strapi)\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, README.md, __mocks__, assets, docs, jest.config.js, oxlint.config.mts, package.json, packages, scripts, test, tsconfig.json, turbo.json, yarn.lock\n\nUsage: Install Strapi Design System and its peer dependencies: ```sh $ yarn add react react-dom @strapi/design-system @strapi/icons styled-components",
+    "tags": [
+      "design-system",
+      "hacktoberfest",
+      "styled-components"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 542,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-28T18:06:59.293612+00:00"
+  },
+  {
     "name": "carbon-design-system/carbon",
     "link": "https://github.com/carbon-design-system/carbon",
     "installing": [
