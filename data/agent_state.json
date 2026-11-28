@@ -23,19 +23,28 @@
     "https://github.com/roboflow/supervision",
     "https://github.com/microsoft/qlib",
     "https://github.com/paperless-ngx/paperless-ngx",
-    "https://github.com/apache/airflow"
+    "https://github.com/apache/airflow",
+    "https://github.com/streamlit/streamlit",
+    "https://github.com/ray-project/ray",
+    "https://github.com/gradio-app/gradio",
+    "https://github.com/deepspeedai/DeepSpeed",
+    "https://github.com/ItzCrazyKns/Vane",
+    "https://github.com/qdrant/qdrant",
+    "https://github.com/explosion/spaCy",
+    "https://github.com/Lightning-AI/pytorch-lightning"
   ],
-  "last_run": "2026-11-28T10:30:14.974260+00:00",
-  "last_run_id": "run-fca6e47b3e14",
+  "last_run": "2026-11-28T12:36:32.178339+00:00",
+  "last_run_id": "run-33029cda62d0",
   "last_counts": {
     "saved": 8,
-    "skipped": 21,
+    "skipped": 29,
     "failed": 3,
     "run": 8,
     "day": 8,
     "per_category": {
-      "ai": 8
+      "coding": 1,
+      "ai": 7
     }
   },
-  "runs": 3
+  "runs": 4
 }
