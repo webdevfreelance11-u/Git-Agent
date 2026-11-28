@@ -1,0 +1,69 @@
+{
+  "name": "Starter profile",
+  "include_terms": ["web scraping", "design system", "machine learning"],
+  "include_topics": ["web-scraping", "design-system", "machine-learning"],
+  "languages": ["Python", "JavaScript", "TypeScript", "Go", "PHP"],
+  "min_stars": 10,
+  "updated_within_months": 12,
+  "licenses": ["MIT", "Apache-2.0", "BSD-3-Clause", ""],
+  "owners_include": [],
+  "owners_exclude": [],
+  "repos_exclude": [],
+  "keywords_exclude": ["tutorial", "homework", "assignment", "fork"],
+  "skip_forks": true,
+  "skip_archived": true,
+  "fields": ["name", "link", "installing", "description", "tags", "category", "language", "stars", "license"],
+  "description_rules": {
+    "min_words": 100,
+    "required_sections": ["problem", "architecture", "modules", "how_it_works", "usage"]
+  },
+  "limits": {
+    "max_per_run": 3,
+    "max_per_day": 12,
+    "max_per_category_per_day": {"design": 4, "coding": 4, "ai": 4, "other": 4},
+    "run_interval_hours": 1
+  },
+  "missing_data": {"store_null": true, "list_missing_fields": true},
+  "categories": [
+    {
+      "slug": "design",
+      "label": "Design",
+      "threshold": 3,
+      "position": 1,
+      "keywords": ["ui kit", "design system", "component library", "css", "animation", "icon", "figma", "tailwind", "template"],
+      "topics": ["design-system", "ui", "css", "icons", "figma", "animation", "frontend"],
+      "languages": ["CSS", "TypeScript", "JavaScript", "HTML"],
+      "daily_limit": 4
+    },
+    {
+      "slug": "coding",
+      "label": "Coding",
+      "threshold": 3,
+      "position": 2,
+      "keywords": ["cli", "framework", "library", "compiler", "devops", "backend", "database", "testing", "api", "tooling"],
+      "topics": ["cli", "framework", "backend", "devops", "testing", "database", "developer-tools"],
+      "languages": ["Python", "Go", "Rust", "Java", "PHP", "TypeScript"],
+      "daily_limit": 4
+    },
+    {
+      "slug": "ai",
+      "label": "AI",
+      "threshold": 3,
+      "position": 3,
+      "keywords": ["machine learning", "llm", "neural", "deep learning", "computer vision", "nlp", "dataset", "model", "agent"],
+      "topics": ["machine-learning", "llm", "ai", "computer-vision", "nlp", "datasets", "deep-learning"],
+      "languages": ["Python", "Jupyter Notebook", "C++"],
+      "daily_limit": 4
+    },
+    {
+      "slug": "other",
+      "label": "Other",
+      "threshold": 0,
+      "position": 4,
+      "keywords": [],
+      "topics": [],
+      "languages": [],
+      "daily_limit": 4
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "description": "Runtime plan generated from the approved training profile. This file documents the shape only; the agent never reads it at run time.",
+  "fields": {
+    "name": {"source": "github.repo.full_name", "required": true},
+    "link": {"source": "github.repo.html_url", "required": true, "pattern": "^https://github\\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/?$"},
+    "installing": {"source": "github.readme.code_blocks + dependency_manifests", "required": false, "commands_only": true},
+    "description": {"source": "github.readme.sections + github.repo.description", "required": true, "min_words": 100},
+    "tags": {"source": "github.repo.topics", "required": false},
+    "category": {"source": "classifier", "required": true, "fallback": "other"},
+    "language": {"source": "github.repo.language", "required": false},
+    "stars": {"source": "github.repo.stargazers_count", "required": false},
+    "license": {"source": "github.repo.license.spdx_id", "required": false}
+  },
+  "validation": {
+    "link_must_be_github": true,
+    "install_steps_must_be_real_commands": true,
+    "description_min_words": 100,
+    "category_must_be_registered": true,
+    "missing_fields_must_be_declared": true
+  },
+  "filters": {
+    "search_terms": "profile.include_terms + profile.include_topics + profile.owners_include",
+    "exclude": "profile.keywords_exclude + profile.owners_exclude + profile.repos_exclude",
+    "skip_forks": "profile.skip_forks",
+    "skip_archived": "profile.skip_archived",
+    "min_stars": "profile.min_stars",
+    "updated_within_months": "profile.updated_within_months",
+    "languages": "profile.languages",
+    "licenses": "profile.licenses"
+  },
+  "category_rules": "profile.categories[].keywords + topics + languages + threshold",
+  "limits": "profile.limits",
+  "missing_data": {"store_null": true, "list_missing_fields": true}
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repository Knowledge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Repository Knowledge</h1>
+    <p id="meta">Loading collected repositories…</p>
+  </header>
+  <main>
+    <details class="panel" open>
+      <summary>Project control</summary>
+      <p class="note">Paste a fine-grained GitHub token with Contents and Actions write access for this repository. It stays in this browser only.</p>
+      <div class="controls">
+        <label>Owner<input id="ctlOwner" autocomplete="off"></label>
+        <label>Repository<input id="ctlRepo" autocomplete="off"></label>
+        <label>Branch<input id="ctlBranch" value="main"></label>
+        <label>Token<input id="ctlToken" type="password" autocomplete="off"></label>
+      </div>
+      <div class="buttons">
+        <button id="ctlSaveSettings" type="button">Save settings</button>
+        <button id="ctlTest" type="button">Test connection</button>
+        <button id="ctlLoadTraining" type="button">Load training.json</button>
+        <button id="ctlSaveTraining" type="button">Save training.json</button>
+        <button id="ctlRunAgent" type="button">Run agent</button>
+        <button id="ctlRunDry" type="button">Dry run</button>
+        <button id="ctlRefresh" type="button">Refresh data</button>
+        <button id="ctlRefreshRuns" type="button">Refresh runs</button>
+        <button id="ctlLoadSql" type="button">Load SQL</button>
+      </div>
+      <textarea id="ctlTraining" spellcheck="false" placeholder="training.json appears here"></textarea>
+      <pre id="ctlSql" class="sql"></pre>
+      <p id="ctlStatus" class="status">Not connected.</p>
+      <ul id="ctlRuns" class="runs"></ul>
+    </details>
+
+    <div class="controls">
+      <label>
+        Search
+        <input id="search" type="search" placeholder="name, description, tag or language">
+      </label>
+      <label>
+        Category
+        <select id="category"><option value="">All categories</option></select>
+      </label>
+    </div>
+    <section id="groups"></section>
+    <details class="raw">
+      <summary>Saved JSON (docs/data.json)</summary>
+      <pre id="rawJson"></pre>
+    </details>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
