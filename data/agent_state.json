@@ -103,19 +103,28 @@
     "https://github.com/rs/rest-layer",
     "https://github.com/oxidecomputer/dropshot",
     "https://github.com/MedAziz11/Uptime-Kuma-Web-API",
-    "https://github.com/WP-API/node-wpapi"
+    "https://github.com/WP-API/node-wpapi",
+    "https://github.com/watscho/express-mongodb-rest-api-boilerplate",
+    "https://github.com/microsoft/restler-fuzzer",
+    "https://github.com/octokit/rest.js",
+    "https://github.com/fastapi/fastapi",
+    "https://github.com/hoppscotch/hoppscotch",
+    "https://github.com/mudler/LocalAI",
+    "https://github.com/ccxt/ccxt",
+    "https://github.com/trpc/trpc"
   ],
-  "last_run": "2026-11-29T16:52:05.557288+00:00",
-  "last_run_id": "run-2cbbc90fbed5",
+  "last_run": "2026-11-29T18:27:58.514126+00:00",
+  "last_run_id": "run-0ced8a5a78fc",
   "last_counts": {
     "saved": 8,
-    "skipped": 104,
-    "failed": 19,
+    "skipped": 112,
+    "failed": 22,
     "run": 8,
     "day": 8,
     "per_category": {
-      "coding": 8
+      "coding": 7,
+      "ai": 1
     }
   },
-  "runs": 13
+  "runs": 14
 }
