@@ -95,21 +95,27 @@
     "https://github.com/vercel/chat",
     "https://github.com/vercel/nft",
     "https://github.com/vercel/avatar",
-    "https://github.com/coddingtonbear/obsidian-local-rest-api"
+    "https://github.com/coddingtonbear/obsidian-local-rest-api",
+    "https://github.com/bbernhard/signal-cli-rest-api",
+    "https://github.com/lukeautry/tsoa",
+    "https://github.com/plutov/paypal",
+    "https://github.com/go-goyave/goyave",
+    "https://github.com/rs/rest-layer",
+    "https://github.com/oxidecomputer/dropshot",
+    "https://github.com/MedAziz11/Uptime-Kuma-Web-API",
+    "https://github.com/WP-API/node-wpapi"
   ],
-  "last_run": "2026-11-29T14:11:06.768965+00:00",
-  "last_run_id": "run-5a03545c8a2c",
+  "last_run": "2026-11-29T16:52:05.557288+00:00",
+  "last_run_id": "run-2cbbc90fbed5",
   "last_counts": {
     "saved": 8,
-    "skipped": 96,
-    "failed": 16,
+    "skipped": 104,
+    "failed": 19,
     "run": 8,
     "day": 8,
     "per_category": {
-      "coding": 3,
-      "other": 4,
-      "ai": 1
+      "coding": 8
     }
   },
-  "runs": 12
+  "runs": 13
 }
