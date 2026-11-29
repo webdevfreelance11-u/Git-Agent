@@ -63,13 +63,21 @@
     "https://github.com/cosscom/ui",
     "https://github.com/arvindrk/extract-design-system",
     "https://github.com/Leonxlnx/taste-skill",
-    "https://github.com/mui/material-ui"
+    "https://github.com/mui/material-ui",
+    "https://github.com/saadeghi/daisyui",
+    "https://github.com/chakra-ui/chakra-ui",
+    "https://github.com/onlook-dev/onlook",
+    "https://github.com/markmead/hyperui",
+    "https://github.com/mui/base-ui",
+    "https://github.com/akveo/react-native-ui-kitten",
+    "https://github.com/grommet/grommet",
+    "https://github.com/unovue/reka-ui"
   ],
-  "last_run": "2026-11-28T22:42:01.366967+00:00",
-  "last_run_id": "run-c31c6b6519fd",
+  "last_run": "2026-11-29T03:33:52.340685+00:00",
+  "last_run_id": "run-2527cf600964",
   "last_counts": {
     "saved": 8,
-    "skipped": 62,
+    "skipped": 71,
     "failed": 11,
     "run": 8,
     "day": 8,
@@ -77,5 +85,5 @@
       "design": 8
     }
   },
-  "runs": 8
+  "runs": 9
 }
