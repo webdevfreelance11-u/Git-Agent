@@ -111,20 +111,27 @@
     "https://github.com/hoppscotch/hoppscotch",
     "https://github.com/mudler/LocalAI",
     "https://github.com/ccxt/ccxt",
-    "https://github.com/trpc/trpc"
+    "https://github.com/trpc/trpc",
+    "https://github.com/Kong/insomnia",
+    "https://github.com/The-Vibe-Company/quivr",
+    "https://github.com/hasura/graphql-engine",
+    "https://github.com/go-chi/chi",
+    "https://github.com/wwebjs/whatsapp-web.js",
+    "https://github.com/mswjs/msw",
+    "https://github.com/JoeanAmier/TikTokDownloader",
+    "https://github.com/rmyndharis/OpenWA"
   ],
-  "last_run": "2026-11-29T18:27:58.514126+00:00",
-  "last_run_id": "run-0ced8a5a78fc",
+  "last_run": "2026-11-29T20:50:08.093101+00:00",
+  "last_run_id": "run-e6c400b4c94e",
   "last_counts": {
     "saved": 8,
-    "skipped": 112,
+    "skipped": 120,
     "failed": 22,
     "run": 8,
     "day": 8,
     "per_category": {
-      "coding": 7,
-      "ai": 1
+      "coding": 8
     }
   },
-  "runs": 14
+  "runs": 15
 }

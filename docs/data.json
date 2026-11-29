@@ -1,5 +1,237 @@
 [
   {
+    "name": "rmyndharis/OpenWA",
+    "link": "https://github.com/rmyndharis/OpenWA",
+    "installing": [
+      "git clone https://github.com/rmyndharis/OpenWA.git",
+      "docker compose -f docker-compose.dev.yml up -d",
+      "npm ci",
+      "docker compose up -d",
+      "docker compose --profile postgres up -d",
+      "docker compose --profile full up -d",
+      "npm install"
+    ],
+    "description": "Problem: OpenWA Open Source WhatsApp API Gateway Features • Quick Start • Docs • API • Contributing ---\n\nMain modules: | Feature | Status | Description | | ------------- | ------ | ---------------------------------------------------------------------------- | | REST API | ✅ | Full WhatsApp API via HTTP endpoints | | Multi-Session | ✅ | Manage multiple WhatsApp accounts | | Webhooks | ✅ | Real-time events with HMAC signature and optional smart pre-dispatch filters | | Web Dashboard | ✅ | Visual management interface | | API Key Auth | ✅ | Secure API authentication | | Swagger Docs | ✅ | Interactive API documentation |\n\nUsage: npm ci",
+    "tags": [
+      "api",
+      "bot",
+      "gateway",
+      "self-hosted",
+      "whatsapp",
+      "whatsapp-api",
+      "whatsapp-automation",
+      "whatsapp-bot",
+      "whatsapp-gateway",
+      "whatsapp-gateway-api"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 17543,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T20:50:08.087945+00:00"
+  },
+  {
+    "name": "JoeanAmier/TikTokDownloader",
+    "link": "https://github.com/JoeanAmier/TikTokDownloader",
+    "installing": [
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: DouK-Downloader 简体中文 | English 🔥 抖音 / TikTok 平台作品下载/数据采集工具 ⭐ 本项目历史名称： TikTokDownloader ⚠️ 项目计划在 6.0 版本进行彻底重构，预期重构完成后支持 GUI 或者 WebUI ！ ⚠️ 为确保项目合法合规，本项目的加密参数算法不再维护；如因平台更新导致部分功能无法正常使用，请自行准备加密参数生成代码，配置方法请查阅 文档 ！\n\nMain modules: Top-level directories and files: Dockerfile, README.md, README_EN.md, docs, encipher_example.py, license, locale, main.py, pyproject.toml, requirements.txt, setup.py, src, static, uv.lock\n\nUsage: Install with: pip install -r requirements.txt; pip install .",
+    "tags": [
+      "api",
+      "csv",
+      "docker",
+      "douyin",
+      "downloader",
+      "ffmpeg",
+      "httpx",
+      "linux",
+      "macos",
+      "pyinstaller"
+    ],
+    "category": "coding",
+    "language": "JavaScript",
+    "stars": 17781,
+    "license": "GPL-3.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T20:50:06.818818+00:00"
+  },
+  {
+    "name": "mswjs/msw",
+    "link": "https://github.com/mswjs/msw",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Mock Service Worker The industry standard for API mocking in JavaScript. Join our Discord server\n\nMain modules: - **Seamless**. A dedicated layer of requests interception at your disposal. Keep your application's code and tests unaware of whether something is mocked or not. - **Deviation-free**. Request the same production resources and test the actual behavior of your app. Augment an existing API, or design it as you go when there is none. - **Familiar & Powerful**. Use [Express](https://github.com/expressjs/express)-like routing syntax to intercept requests. Use parameters, wildcards, and regular expressions to match requests, and respond with necessary status codes, headers, cookies, delays, or completely custom resolvers. --- > \"_I found MSW and was thrilled that not only could I still see the mocked responses in my DevTools, but that the mocks didn't have to be written in a Service Worker and could instead live alongside the rest of my app. This made it silly easy to adopt. The fact that I can use it for testing as well makes MSW a huge productivity booster._\" > > — [Kent C. Dodds](https://twitter.com/kentcdodds)\n\nUsage: - See the list of [**Usage examples**](https://github.com/mswjs/examples)",
+    "tags": [
+      "api",
+      "api-mocking",
+      "devtools",
+      "mock",
+      "mock-service-worker",
+      "mocking",
+      "mocking-framework",
+      "mocking-library",
+      "msw",
+      "mswjs"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 18371,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T20:50:05.460981+00:00"
+  },
+  {
+    "name": "wwebjs/whatsapp-web.js",
+    "link": "https://github.com/wwebjs/whatsapp-web.js",
+    "installing": [
+      "npm install whatsapp-web.js",
+      "yarn add whatsapp-web.js",
+      "pnpm add whatsapp-web.js",
+      "npm install"
+    ],
+    "description": "Problem: whatsapp‑web.js is a powerful [Node.js][nodejs] library that lets you interact with WhatsApp Web, making it easy to build a dynamic WhatsApp API with nearly all features of the web client. It uses [Puppeteer][puppeteer] to access WhatsApp Web’s internal functions and runs them in a managed browser instance to reduce the risk of being blocked.\n\nMain modules: | Feature | Status | | ------------------------------------------------ | -------------------------------------------- | | Multi Device | ✅ | | Send messages | ✅ | | Receive messages | ✅ | | Send media (images/audio/documents) | ✅ | | Send media (video) | ✅ [(requires Google Chrome)][google-chrome] | | Send stickers | ✅ | | Receive media (images/audio/video/documents) | ✅ | | Send contact cards | ✅ | | Send location | ✅ | | Send buttons | ❌ [(DEPRECATED)][deprecated-video] | | Send lists | ❌ [(DEPRECATED)][deprecated-video] | | Receive location | ✅ | | Message replies | ✅ | | Join groups by invite | ✅ | | Get invite for group | ✅ | | Modify group info (subject, description) | ✅ | | Modify group settings (send messages, edit info) | ✅ | | Add group participants | ✅ | | Kick group participants | ✅ | | Promote/demote group participants | ✅ | | Mention users | ✅ | | Mention groups | ✅ | | Mute/unmute chats | ✅ | | Block/unblock contacts | ✅ | | Get contact info | ✅ | | Get profile pictures | ✅ | | Set user status message | ✅ | | React to messages | ✅ | | Create polls | ✅ | | Channels | ✅ | | Vote in polls | ✅ | | Communities | 🔜 | Something missing? Make an issue and let us know!\n\nUsage: **Node.js `v18.0.0` or higher, is required.** ```sh npm install whatsapp-web.js yarn add whatsapp-web.js pnpm add whatsapp-web.js ``` Having trouble installing? Take a peak at the [Guide][guide] for more detailed instructions.",
+    "tags": [
+      "api",
+      "bot",
+      "bot-api",
+      "hacktoberfest",
+      "whatsapp",
+      "whatsapp-api",
+      "whatsapp-bot",
+      "whatsapp-web",
+      "whatsapp-web-api"
+    ],
+    "category": "coding",
+    "language": "JavaScript",
+    "stars": 22993,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T20:50:04.163983+00:00"
+  },
+  {
+    "name": "go-chi/chi",
+    "link": "https://github.com/go-chi/chi",
+    "installing": [
+      "go get -u github.com/go-chi/chi/v5",
+      "go mod download",
+      "make"
+    ],
+    "description": "Problem: lightweight, idiomatic and composable router for building Go HTTP services\n\nMain modules: * **Lightweight** - cloc'd in ~1000 LOC for the chi router * **Fast** - yes, see [benchmarks](#benchmarks) * **100% compatible with net/http** - use any http or middleware pkg in the ecosystem that is also compatible with `net/http` * **Designed for modular/composable APIs** - middlewares, inline middlewares, route groups and sub-router mounting * **Context control** - built on new `context` package, providing value chaining, cancellations and timeouts * **Robust** - in production at Pressly, Cloudflare, Heroku, 99Designs, and many others (see [discussion](https://github.com/go-chi/chi/issues/91)) * **Doc generation** - `docgen` auto-generates routing documentation from your source to JSON or Markdown * **Go.mod support** - as of v5, go.mod support (see [CHANGELOG](https://github.com/go-chi/chi/blob/master/CHANGELOG.md)) * **No external dependencies** - plain ol' Go stdlib + net/http\n\nUsage: [![GoDoc Widget]][GoDoc] `chi` is a lightweight, idiomatic and composable router for building Go HTTP services. It's especially good at helping you write large REST API services that are kept maintainable as your project grows and changes. `chi` is built on the new `context` package introduced in Go 1.7 to handle signaling, cancelation and request-scoped values across a handler chain. The focus of the project has been to seek out an elegant and comfortable design for writing REST API servers, written during the development of the Pressly API service that powers our public API service, which in turn powers all of our client-side applications. The key considerations of chi's design are: project structure, maintainability, standard http handlers (stdlib-only), developer productivity, and deconstructing a large system into many small parts. The core router `github.com/go-chi/chi` is quite small (less than 1000 LOC), but we've also included some useful/optional subpackages: [middleware](/middleware), [render](https://github.com/go-chi/render) and [docgen](https://github.com/go-chi/docgen). We hope you enjoy it too!",
+    "tags": [
+      "api",
+      "context",
+      "go",
+      "golang",
+      "http",
+      "microservices",
+      "middleware",
+      "rest-api",
+      "router"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 23209,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T20:50:02.747947+00:00"
+  },
+  {
+    "name": "hasura/graphql-engine",
+    "link": "https://github.com/hasura/graphql-engine",
+    "installing": [
+      "git clone https://github.com/hasura/graphql-engine.git --depth 1",
+      "git clone --no-checkout https://github.com/hasura/graphql-engine.git --depth 1",
+      "make"
+    ],
+    "description": "Problem: Blazing fast, instant realtime GraphQL APIs on all your data with fine grained access control, also trigger webhooks on database events.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CONTRIBUTING.md, LICENSE, LICENSE-community, Makefile, README.md, SECURITY.md, V2-README.md, architecture, assets, cabal, cabal.project, cabal.project.freeze, cli, cli-ext, code-of-conduct.md, community, console, contrib, dc-agents, docker-compose, docker-compose.yaml, docs, event-triggers.md\n\nUsage: Install with: make",
+    "tags": [
+      "access-control",
+      "api",
+      "automatic-api",
+      "bigquery",
+      "graphql",
+      "graphql-api",
+      "graphql-server",
+      "haskell",
+      "hasura",
+      "mongodb"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 32127,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T20:50:01.413336+00:00"
+  },
+  {
+    "name": "The-Vibe-Company/quivr",
+    "link": "https://github.com/The-Vibe-Company/quivr",
+    "installing": [
+      "git clone https://github.com/The-Vibe-Company/quivr.git && cd quivr",
+      "make dev                 # start Quivr and its dependencies in Docker",
+      "go mod download",
+      "make"
+    ],
+    "description": "Problem: An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CONTEXT.md, LICENSE, Makefile, README.md, SECURITY.md, armada.toml, client, cmd, conformance, contracts, deploy, docs, docs-site, go.mod, go.sum, internal, migrations, plugins, quivr-search, release-please-config.json, scripts, sdks, skills-lock.json\n\nUsage: Install with: go mod download; make",
+    "tags": [
+      "ai",
+      "api",
+      "chatbot",
+      "chatgpt",
+      "database",
+      "docker",
+      "framework",
+      "frontend",
+      "groq",
+      "html"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 39665,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T20:50:00.130234+00:00"
+  },
+  {
+    "name": "Kong/insomnia",
+    "link": "https://github.com/Kong/insomnia",
+    "installing": [
+      "npm i",
+      "npm install"
+    ],
+    "description": "Problem: Insomnia does not require an account if you decide to use the local **Scratch Pad**, but to access most capabilities of the product we require an account. Your account data is securely stored in compliance with ISO27001, SOC 2 Type II, ISO27018, Gold CSA STAR regulations and in accordance with our terms of service and privacy policy. We require an account to sustainably build and improve the product, and to make sure we can continue to offer the many core capabilities in a free and open-source distribution. While open source software is free to use, it is unfortunately not free to build, and our ability to continue working on Insomnia is dependent on our ability to convert a subset of free users (that need premium features) to become paying customers of our product. If you are a user that cannot share API data like collections and design specifications to the cloud, this is still possible by selecting \"Local Vault\" as the storage of your Insomnia projects: having an Insomnia account is not tied to how you wish to store your sensitive API data (which can be stored 100% locally via Local Vault, on a 3rd party Git repository without any cloud storage via Git Sync, or in the cloud for ease of collaboration via Cloud Sync).\n\nMain modules: Insomnia has a very generous free plan that will be satisfactory for most users, but if you need to get access to premium capabilities like unlimited collaboration, the Git Sync feature, the ability to create organizations for your projects, using a 3rd party IDP for logins (SAML, OIDC) and many other features, then you can explore the other subscription plans. You can [compare all subscription plans](https://insomnia.rest/pricing) and get started for free.\n\nUsage: npm i",
+    "tags": [
+      "api",
+      "api-client",
+      "api-design",
+      "curl",
+      "electron-app",
+      "graphql",
+      "grpc",
+      "http-client",
+      "rest-api",
+      "websockets"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 40203,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T20:49:58.756232+00:00"
+  },
+  {
     "name": "trpc/trpc",
     "link": "https://github.com/trpc/trpc",
     "installing": [
