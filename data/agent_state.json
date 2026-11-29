@@ -87,21 +87,29 @@
     "https://github.com/vercel/micro",
     "https://github.com/vercel/serve",
     "https://github.com/vercel/ncc",
-    "https://github.com/vercel/styled-jsx"
+    "https://github.com/vercel/styled-jsx",
+    "https://github.com/vercel/eve",
+    "https://github.com/vercel/examples",
+    "https://github.com/vercel/next-app-router-playground",
+    "https://github.com/vercel/workflow",
+    "https://github.com/vercel/chat",
+    "https://github.com/vercel/nft",
+    "https://github.com/vercel/avatar",
+    "https://github.com/coddingtonbear/obsidian-local-rest-api"
   ],
-  "last_run": "2026-11-29T12:29:33.008947+00:00",
-  "last_run_id": "run-9850d7d700fa",
+  "last_run": "2026-11-29T14:11:06.768965+00:00",
+  "last_run_id": "run-5a03545c8a2c",
   "last_counts": {
     "saved": 8,
-    "skipped": 88,
-    "failed": 12,
+    "skipped": 96,
+    "failed": 16,
     "run": 8,
     "day": 8,
     "per_category": {
-      "coding": 5,
-      "other": 1,
-      "design": 2
+      "coding": 3,
+      "other": 4,
+      "ai": 1
     }
   },
-  "runs": 11
+  "runs": 12
 }
