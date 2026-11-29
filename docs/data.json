@@ -1,5 +1,202 @@
 [
   {
+    "name": "vercel/styled-jsx",
+    "link": "https://github.com/vercel/styled-jsx",
+    "installing": [
+      "npm install --save styled-jsx",
+      "npm i --save styled-jsx",
+      "npm i --save-dev babel-plugin-macros",
+      "npm install"
+    ],
+    "description": "Problem: Unique classnames give us style encapsulation and `_JSXStyle` is heavily optimized for: - Injecting styles upon render - Only injecting a certain component's style once (even if the component is included multiple times) - Removing unused styles - Keeping track of styles for server-side rendering\n\nMain modules: - Full CSS support, no tradeoffs in power - Runtime size of just **3kb** (gzipped, from 12kb) - Complete isolation: Selectors, animations, keyframes - Built-in CSS vendor prefixing - Very fast, minimal and efficient transpilation (see below) - High-performance runtime-CSS-injection when not server-rendering - Future-proof: Equivalent to server-renderable \"Shadow CSS\" - Source maps support - Dynamic styles and themes support - CSS Preprocessing via Plugins\n\nUsage: Firstly, install the package: ```bash npm install --save styled-jsx ``` Next, add `styled-jsx/babel` to `plugins` in your babel configuration: ```json { \"plugins\": [\"styled-jsx/babel\"] } ``` Now add ` ` to your code and fill it with CSS: ```jsx export default () => ( only this paragraph will get the style :) {/* you can include s here that include other s that don't get unexpected styles! */} {` p { color: red; } `} ) ```",
+    "tags": [
+      "css",
+      "css-in-js",
+      "dynamic-styles",
+      "jsx",
+      "react",
+      "shadow-dom"
+    ],
+    "category": "design",
+    "language": "JavaScript",
+    "stars": 7769,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T12:29:33.002925+00:00"
+  },
+  {
+    "name": "vercel/ncc",
+    "link": "https://github.com/vercel/ncc",
+    "installing": [
+      "npm i -g @vercel/ncc",
+      "npm install"
+    ],
+    "description": "Problem: - Publish minimal packages to npm - Only ship relevant app code to serverless environments - Don't waste time configuring bundlers - Generally faster bootup time and less I/O overhead - Compiled language-like experience (e.g.: `go`)\n\nMain modules: Top-level directories and files: CODE_OF_CONDUCT.md, LICENSE, dist, examples, jest.config.js, package-support.md, package.json, patches, pnpm-lock.yaml, pnpm-workspace.yaml, publish, readme.md, release.config.js, scripts, src, test, update-fixtures.sh\n\nUsage: ```bash $ ncc ``` Eg: ```bash $ ncc build input.js -o dist ``` If building an `.mjs` or `.js` module inside a `\"type\": \"module\"` [package boundary](https://nodejs.org/dist/latest-v16.x/docs/api/packages.html#packages_package_json_and_file_extensions), an ES module output will be created automatically. Outputs the Node.js compact build of `input.js` into `dist/index.js`. > Note: If the input file is using a `.cjs` extension, then so will the corresponding output file. > This is useful for packages that want to use `.js` files as modules in native Node.js using > a `\"type\": \"module\"` in the package.json file.",
+    "tags": [],
+    "category": "coding",
+    "language": "JavaScript",
+    "stars": 9840,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T12:29:31.323441+00:00"
+  },
+  {
+    "name": "vercel/serve",
+    "link": "https://github.com/vercel/serve",
+    "installing": [
+      "npm install --global serve",
+      "npm install"
+    ],
+    "description": "Problem: --- `serve` helps you serve a static site, single page application or just a static file (no matter if on your device or on the local network). It also provides a neat interface for listing the directory's contents: > Once it's time to push your site to production, we recommend using [Vercel](https://vercel.com).\n\nMain modules: Top-level directories and files: CHANGELOG.md, config, contributing.md, license.md, media, package.json, pnpm-lock.yaml, pnpm-workspace.yaml, readme.md, source, tests, tsconfig.json\n\nUsage: > `serve` v14 onwards requires Node v14 to run. Please use `serve` v13 if you cannot upgrade to Node v14. The quickest way to get started is to just run `npx serve` in your project's directory. If you prefer, you can also install the package globally (you'll need at least [Node LTS](https://github.com/nodejs/Release#release-schedule)): ```bash > npm install --global serve ``` Once that's done, you can run this command inside your project's directory... ```bash > serve ``` ...or specify which folder you want to serve: ```bash > serve folder-name/ ``` Finally, run this command to see a list of all available options: ```bash > serve --help ``` Now you understand how the package works! :tada:",
+    "tags": [
+      "cli",
+      "command",
+      "http",
+      "node"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 9920,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T12:29:30.039753+00:00"
+  },
+  {
+    "name": "vercel/micro",
+    "link": "https://github.com/vercel/micro",
+    "installing": [
+      "npm install --save micro",
+      "npm install"
+    ],
+    "description": "Problem: Asynchronous HTTP microservices\n\nMain modules: - **Easy**: Designed for usage with `async` and `await` - **Fast**: Ultra-high performance (even JSON parsing is opt-in) - **Micro**: The whole project is ~260 lines of code - **Agile**: Super easy deployment and containerization - **Simple**: Oriented for single purpose modules (function) - **Standard**: Just HTTP! - **Explicit**: No middleware - modules declare all [dependencies](https://github.com/amio/awesome-micro) - **Lightweight**: With all dependencies, the package weighs less than a megabyte **Disclaimer:** Micro was created for use within containers and is not intended for use in serverless environments. For those using Vercel, this means that there is no requirement to use Micro in your projects as the benefits it provides are not applicable to the platform. Utility features provided by Micro, such as `json`, are readily available in the form of [Serverless Function helpers](https://vercel.com/docs/runtimes#official-runtimes/node-js/node-js-request-and-response-objects).\n\nUsage: **Important:** Micro is only meant to be used in production. In development, you should use [micro-dev](https://github.com/vercel/micro-dev), which provides you with a tool belt specifically tailored for developing microservices. To prepare your microservice for running in the production environment, firstly install `micro`: ```bash npm install --save micro ```",
+    "tags": [
+      "async",
+      "await",
+      "micro",
+      "microservice",
+      "vercel"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 10638,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T12:29:28.757155+00:00"
+  },
+  {
+    "name": "vercel/satori",
+    "link": "https://github.com/vercel/satori",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: **Satori**: Enlightened library to convert HTML and CSS to SVG. > **Note** > > To use Satori in your project to generate PNG images like Open Graph images and social cards, check out our [announcement](https://vercel.com/blog/introducing-vercel-og-image-generation-fast-dynamic-social-card-images) and [Vercel’s Open Graph Image Generation docs →](https://vercel.com/docs/og-image-generation) > > To use it in Next.js, take a look at the [Open Graph Image Generation examples →](https://vercel.com/docs/og-image-generation/examples)\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, crates, layout.wasm, package.json, patches, playground, pnpm-lock.yaml, pnpm-workspace.yaml, release.config.cjs, scripts, src, test, tsconfig.json, tsup.config.ts, turbo.json, vitest.config.ts, vitest.jsx-runtime.config.ts\n\nUsage: Install with: npm install",
+    "tags": [
+      "css",
+      "image",
+      "image-generation",
+      "image-generator",
+      "jsx",
+      "opengraph-images",
+      "satori",
+      "svg",
+      "vercel"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 14226,
+    "license": "MPL-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T12:29:27.233066+00:00"
+  },
+  {
+    "name": "vercel/vercel",
+    "link": "https://github.com/vercel/vercel",
+    "installing": [
+      "npm i -g vercel",
+      "npm i -g @vercel/vc-native --force",
+      "npm i -g @vercel/vc-native-darwin-x64 --force",
+      "git clone https://github.com/vercel/vercel",
+      "pnpm install",
+      "pip install .",
+      "npm install",
+      "cargo build"
+    ],
+    "description": "Problem: Vercel Develop. Preview. Ship. Documentation · Changelog · Templates · CLI\n\nMain modules: Top-level directories and files: AGENTS.md, Cargo.lock, Cargo.toml, DEVELOPING_A_RUNTIME.md, LICENSE, README.md, RELEASE.md, api, biome.jsonc, crates, errors, examples, fx-diff-test.txt, internals, package.json, packages, patches, pnpm-lock.yaml, pnpm-workspace.yaml, pyproject.toml, python, scripts, skills, test, test-cursor-detection.js\n\nUsage: Install with: pip install .; npm install; cargo build",
+    "tags": [
+      "cli",
+      "cloud",
+      "command",
+      "hosting",
+      "jamstack",
+      "ship",
+      "vercel"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 16692,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T12:29:25.688424+00:00"
+  },
+  {
+    "name": "vercel/turborepo",
+    "link": "https://github.com/vercel/turborepo",
+    "installing": [
+      "npm install",
+      "cargo build"
+    ],
+    "description": "Problem: Turborepo Turborepo is the build system for coding agents.\n\nMain modules: Top-level directories and files: AGENTS.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, Cargo.lock, Cargo.toml, LICENSE, README.md, RELEASE.md, SECURITY.md, apps, clippy.toml, crates, deny.toml, docs, examples, lockfile-tests, package.json, packages, plans, pnpm-lock.yaml, pnpm-workspace.yaml, rust-toolchain.toml, scripts, skills, socket.yaml\n\nUsage: Visit https://turborepo.dev to get started with Turborepo.",
+    "tags": [
+      "build-system",
+      "build-tool",
+      "javascript",
+      "monorepo",
+      "typescript"
+    ],
+    "category": "other",
+    "language": "Rust",
+    "stars": 31399,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T12:29:24.268324+00:00"
+  },
+  {
+    "name": "vercel/swr",
+    "link": "https://github.com/vercel/swr",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: [](https://swr.vercel.app)\n\nMain modules: Top-level directories and files: LICENSE, README.md, _internal, examples, immutable, infinite, jest.config.build.js, jest.config.js, mutation, package.json, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, src, subscription, test, tsconfig.json, vercel.json\n\nUsage: ```js import useSWR from 'swr' function Profile() { const { data, error, isLoading } = useSWR('/api/user', fetcher) if (error) return failed to load if (isLoading) return loading... return hello {data.name}! } ``` In this example, the React Hook `useSWR` accepts a `key` and a `fetcher` function. The `key` is a unique identifier of the request, normally the URL of the API. And the `fetcher` accepts `key` as its parameter and returns the data asynchronously. `useSWR` also returns 3 values: `data`, `isLoading` and `error`. When the request (fetcher) is not yet finished, `data` will be `undefined` and `isLoading` will be `true`. When we get a response, it sets `data` and `error` based on the result of `fetcher`, `isLoading` to false and rerenders the component. Note that `fetcher` can be any asynchronous function, you can use your favourite data-fetching library to handle that part. --- **View full documentation and examples on [swr.vercel.app](https://swr.vercel.app).**",
+    "tags": [
+      "cache",
+      "data",
+      "data-fetching",
+      "fetch",
+      "hook",
+      "hooks",
+      "nextjs",
+      "react",
+      "react-native",
+      "stale-while-revalidate"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 32497,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T12:29:22.951176+00:00"
+  },
+  {
     "name": "vercel/next.js",
     "link": "https://github.com/vercel/next.js",
     "installing": [
