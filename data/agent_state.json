@@ -71,19 +71,28 @@
     "https://github.com/mui/base-ui",
     "https://github.com/akveo/react-native-ui-kitten",
     "https://github.com/grommet/grommet",
-    "https://github.com/unovue/reka-ui"
+    "https://github.com/unovue/reka-ui",
+    "https://github.com/chakra-ui/panda",
+    "https://github.com/arco-design/arco-design",
+    "https://github.com/nateherkai/scroll-craft",
+    "https://github.com/system-ui/theme-ui",
+    "https://github.com/alibaba-fusion/next",
+    "https://github.com/pinterest/gestalt",
+    "https://github.com/dembrandt/dembrandt",
+    "https://github.com/vercel/next.js"
   ],
-  "last_run": "2026-11-29T03:33:52.340685+00:00",
-  "last_run_id": "run-2527cf600964",
+  "last_run": "2026-11-29T09:21:24.616609+00:00",
+  "last_run_id": "run-c49caa89c690",
   "last_counts": {
     "saved": 8,
-    "skipped": 71,
-    "failed": 11,
+    "skipped": 80,
+    "failed": 12,
     "run": 8,
     "day": 8,
     "per_category": {
-      "design": 8
+      "coding": 2,
+      "design": 6
     }
   },
-  "runs": 9
+  "runs": 10
 }

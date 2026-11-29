@@ -1,5 +1,222 @@
 [
   {
+    "name": "vercel/next.js",
+    "link": "https://github.com/vercel/next.js",
+    "installing": [
+      "npm install",
+      "cargo build"
+    ],
+    "description": "Problem: Next.js\n\nMain modules: Top-level directories and files: AGENTS.md, CODE_OF_CONDUCT.md, Cargo.lock, Cargo.toml, REVIEW.md, UPGRADING.md, apps, bench, conductor.json, contributing, contributing.md, crates, docs, errors, eslint.cli.config.mjs, eslint.config.mjs, evals, examples, jest.config.js, jest.config.turbopack.js, license.md, lint-staged.config.js, package.json, packages, patches\n\nUsage: Used by some of the world's largest companies, Next.js enables you to create full-stack web applications by extending the latest React features, and integrating powerful Rust-based JavaScript tooling for the fastest builds. - Visit our [Learn Next.js](https://nextjs.org/learn) course to get started with Next.js. - Visit the [Next.js Showcase](https://nextjs.org/showcase) to see more sites built with Next.js.",
+    "tags": [
+      "blog",
+      "browser",
+      "compiler",
+      "components",
+      "hybrid",
+      "nextjs",
+      "node",
+      "react",
+      "server-rendering",
+      "ssg"
+    ],
+    "category": "coding",
+    "language": "JavaScript",
+    "stars": 143830,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T09:21:24.609689+00:00"
+  },
+  {
+    "name": "dembrandt/dembrandt",
+    "link": "https://github.com/dembrandt/dembrandt",
+    "installing": [
+      "npm install -g dembrandt",
+      "npm install"
+    ],
+    "description": "Problem: Extract any website’s design system into tokens in seconds: logo, colors, typography, borders & more. One command.\n\nMain modules: Top-level directories and files: CHANGELOG.md, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, DEVELOPMENT.md, LICENSE, README.md, SECURITY.md, action.yml, docs, eslint.config.js, examples, glama.json, index.ts, lib, mcp-server.ts, package-lock.json, package.json, server.json, test, tools, tsconfig.json\n\nUsage: ```bash npm install -g dembrandt dembrandt dembrandt.com ``` The first run downloads the matching Chromium once, into a shared Playwright cache. The MCP server does not: run `npx dembrandt install-browser` before its first extraction. Or use npx without installing: `npx dembrandt dembrandt.com`. Requires Node.js 20+ Or install the MCP server straight into your editor and let the agent run it: [](cursor://anysphere.cursor-deeplink/mcp/install?name=dembrandt&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsImRlbWJyYW5kdCIsIm1jcCJdfQ==) [](https://insiders.vscode.dev/redirect/mcp/install?name=dembrandt&config=%7B%22command%22%3A%22npx%22%2C%22args%22%3A%5B%22-y%22%2C%22dembrandt%22%2C%22mcp%22%5D%7D)",
+    "tags": [
+      "brand-audits",
+      "claude-code",
+      "cli",
+      "css",
+      "design-engineering",
+      "design-md",
+      "design-ops",
+      "design-system",
+      "design-systems",
+      "design-to-code"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 4104,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T09:21:23.001039+00:00"
+  },
+  {
+    "name": "pinterest/gestalt",
+    "link": "https://github.com/pinterest/gestalt",
+    "installing": [
+      "npm i gestalt --save",
+      "npm i gestalt-charts --save",
+      "npm i gestalt-datepicker --save",
+      "yarn add gestalt",
+      "yarn add gestalt-charts",
+      "yarn add gestalt-datepicker",
+      "npm install"
+    ],
+    "description": "Problem: [](http://unmaintained.tech/) > [!WARNING] > ## ⚠️ This Repository Is Deprecated > > **This project is no longer actively maintained and has reached end of life.** > > We are no longer accepting issues, pull requests, or providing support. > The code remains available for archival and reference purposes only. > > ➡️ **Please migrate to:** [new-repo-name](https://github.com/your-org/new-repo) > > _Last supported version: `v177.0.13` — Deprecated as of November 2025._\n\nMain modules: Top-level directories and files: CHANGELOG.md, CODE_OF_CONDUCT.md, LICENSE, README.md, babel.config.js, docs, netlify.toml, package.json, packages, playwright, rfcs, scripts, tsconfig.json, types, yarn.lock\n\nUsage: The package can be installed via npm: ```bash npm i gestalt --save npm i gestalt-charts --save npm i gestalt-datepicker --save ``` Or via yarn: ```bash yarn add gestalt yarn add gestalt-charts yarn add gestalt-datepicker ```",
+    "tags": [
+      "design-system",
+      "javascript",
+      "react"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 4389,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T09:21:21.428797+00:00"
+  },
+  {
+    "name": "alibaba-fusion/next",
+    "link": "https://github.com/alibaba-fusion/next",
+    "installing": [
+      "npm install @alifd/next --save",
+      "npm install"
+    ],
+    "description": "Problem: English | [简体中文](./README.zh-cn.md) An enterprise-class UI solution for backend system, aimed at settling the problems like cooperation between designers and front-developers, consistency of product experience and development efficiency. --- You can customize your own DesignSystem via [Collaboration Platform](https://fusion.design).💖 Designers will receive design materials by [Fusion Cool](https://fusion.design/tool?from=github) - an easy to use plugin on sketch. Developers will get code fragment on [IceWorks](https://fusion.design/tool?from=github). At the same time, the consistency between code and visual manuscript is guaranteed. 😍\n\nMain modules: Top-level directories and files: CHANGELOG.md, LATESTLOG.md, LICENSE, README.md, README.zh-cn.md, TESTING.md, a11y.eslintrc, components, components.scss, cypress, cypress.config.ts, docs, global.d.ts, index-noreset.css, index-noreset.scss, index-with-locales.js, index.css, index.js, index.scss, package-lock.json, package.json, reset.css, reset.scss, scripts, site\n\nUsage: Install with: npm install",
+    "tags": [
+      "component",
+      "design-system",
+      "fusion",
+      "fusion-design",
+      "next",
+      "react",
+      "ui"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 4679,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T09:21:19.890702+00:00"
+  },
+  {
+    "name": "system-ui/theme-ui",
+    "link": "https://github.com/system-ui/theme-ui",
+    "installing": [
+      "npm install theme-ui @emotion/react",
+      "npm install"
+    ],
+    "description": "Problem: Theme UI The Design Graph Framework &nbsp; \\ Theme UI is a library for creating themeable user interfaces based on constraint-based design principles. Build custom component libraries, design systems, web applications, Gatsby themes, and more with a flexible API for best-in-class developer ergonomics. **[stable] docs**: https://theme-ui.com \\ **[develop] (prerelease) docs**: https://dev.theme-ui.com [stable]: https://github.com/system-ui/theme-ui/tree/stable [develop]: https://github.com/system-ui/theme-ui/tree/develop --- Built for design systems, white-labels, themes, and other applications where customizing colors, typography, and layout are treated as first-class citizens and based on a standard [Theme Specification][], Theme UI is intended to work in a variety of applications, libraries, and other UI components. Colors, typography, and layout styles derived from customizable theme-based design scales help you build UI rooted in constraint-based design principles. - The next evolution of Styled System - From the creators of utility-based, atomic CSS methodologies - Theme-based styling with the `sx` prop - Compatible with virtually any UI component library - Works with existing [Styled System][] components - Quick mobile-first responsive styles - Built-in support for dark modes - Primitive page layout components - Completely customizable with robust theming - Built with a standard [Theme Specification][] for interoperability - Built with [Emotion][] for scoped styles - Plugin for use in [Gatsby][] sites and themes - Style [MDX][] content with a simple, expressive API - Works with [Typography.js][] themes [emotion]: https://emotion.sh [mdx]: https://mdxjs.com [styled system]: https://styled-system.com [gatsby]: https://gatsbyjs.org [theme specification]: https://syste\n\nMain modules: Top-level directories and files: CHANGELOG.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE.md, MIGRATING.md, README.md, auto.config.ts, babel.config.js, examples, jest-preprocess.js, jest.config.ts, lint-staged.config.js, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, prettier.config.js, scripts, tsconfig.json, tsconfig.options.json, tsconfig.test.json, vercel.json\n\nUsage: ```sh npm install theme-ui @emotion/react ``` _If you don't need color modes or components you can install [**@theme-ui/core**](https://github.com/system-ui/theme-ui/tree/develop/packages/core)_. Any styles in your app can reference values from the global `theme` object. To provide the theme in context, wrap your application with the `ThemeUIProvider` component and pass in a custom `theme` object. ```jsx // basic usage import { ThemeUIProvider } from 'theme-ui' import theme from './theme' export default (props) => ( {props.children} ) ``` The `theme` object follows the System UI [Theme Specification](https://theme-ui.com/theme-spec/), which lets you define custom color palettes, typographic scales, fonts, and more. Read more about [theming](https://theme-ui.com/theming). ```js // example theme.js export default { fonts: { body: 'system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", sans-serif', heading: '\"Avenir Next\", sans-serif', monospace: 'Menlo, monospace', }, colors: { text: '#000', background: '#fff', primary: '#33e', }, } ```",
+    "tags": [
+      "color",
+      "design",
+      "design-system",
+      "design-tokens",
+      "emotion",
+      "layout",
+      "mdx",
+      "react",
+      "style",
+      "theme"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 5413,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T09:21:18.379668+00:00"
+  },
+  {
+    "name": "nateherkai/scroll-craft",
+    "link": "https://github.com/nateherkai/scroll-craft",
+    "installing": [],
+    "description": "Problem: An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.\n\nMain modules: Top-level directories and files: EXAMPLES.md, LICENSE, README.md, media, plugins\n\nUsage: A 50-second walkthrough of several approved sites, showing their layered heroes, pointer response, and scroll transitions. https://github.com/user-attachments/assets/d193073b-5af9-45de-93ae-95bf7c6934d5 - Plan independent depth planes, contact anchors, and opening/midpoint/exit states. - Use authentic brand assets and verified product details before generating imagery. - Choose photographic compositing or real 3D rendering to suit the subject. - Give each site its own navigation, information order, useful controls, and ending. - Art-direct phones separately and verify actual scroll frames, fallbacks, and packages. - Honor explicit creative delegation without forcing a redundant interview. Read the [worked examples and production workflow](plugins/nateherk-design/skills/scroll-craft/references/approved-collection.md) and the [hero-depth guide](plugins/nateherk-design/skills/scroll-craft/references/hero-depth.md). These examples describe design behavior; client assets and private form data are not bundled. The existing engine and video compatibility fixes are preserved.",
+    "tags": [
+      "accessibility",
+      "agent-skills",
+      "ai-web-design",
+      "anthropic",
+      "claude-code",
+      "claude-code-plugin",
+      "creative-coding",
+      "design-system",
+      "frontend",
+      "interaction-design"
+    ],
+    "category": "design",
+    "language": "JavaScript",
+    "stars": 5566,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T09:21:15.355950+00:00"
+  },
+  {
+    "name": "arco-design/arco-design",
+    "link": "https://github.com/arco-design/arco-design",
+    "installing": [
+      "npm install @arco-design/web-react",
+      "yarn add @arco-design/web-react",
+      "npm install"
+    ],
+    "description": "Problem: Arco Design A comprehensive React UI components library based on the [Arco Design](https://arco.design/) system. [](https://github.com/arco-design/arco-design/blob/main/LICENSE) [](https://github.com/arco-design/awesome-arco) English | [简体中文](./README.zh-CN.md) https://user-images.githubusercontent.com/19399269/141435899-e453cf75-d50f-4549-b8d0-37daebe46c36.mp4\n\nMain modules: Top-level directories and files: CODE_OF_CONDUCT.md, CONTRIBUTING.md, CONTRIBUTING.zh-CN.md, LICENSE, README.md, README.zh-CN.md, components, hooks, icon, netlify.toml, package.json, scripts, site, stories, tests, tsconfig.json, tsdoc.json, yarn.lock\n\nUsage: Available as an [npm package](https://www.npmjs.com/package/@arco-design/web-react) ```bash // with npm npm install @arco-design/web-react // with yarn yarn add @arco-design/web-react ```",
+    "tags": [
+      "arco-design",
+      "component-library",
+      "customize",
+      "design-system",
+      "react",
+      "ui",
+      "ui-library"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 5778,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T09:21:13.826249+00:00"
+  },
+  {
+    "name": "chakra-ui/panda",
+    "link": "https://github.com/chakra-ui/panda",
+    "installing": [
+      "npm i -D @pandacss/dev",
+      "npm install",
+      "cargo build"
+    ],
+    "description": "Problem: Panda is a universal styling solution for the modern web &mdash; build time, type safe, and scalable CSS-in-JS\n\nMain modules: - ⚡️ Write style objects or style props, extract them at build time - ✨ Modern CSS output — cascade layers `@layer`, css variables and more - 🦄 Works with most JavaScript frameworks - 🚀 Recipes and Variants - Just like Stitches™️ ✨ - 🎨 High-level design tokens support for simultaneous themes - 💪 Type-safe styles and autocomplete (via codegen) --- 🐼 Get a taste of Panda. Try it out for yourself in&nbsp; StackBlitz ---\n\nUsage: The **recommended** way to install the latest version of Panda is by running the command below: ```bash npm i -D @pandacss/dev ``` To scaffold the panda config and postcss ```bash npx panda init -p ``` Setup and import the entry CSS file ```css @layer reset, base, tokens, recipes, utilities; ``` ```jsx import 'path/to/entry.css' ``` Start the dev server of your project ```bash npm run dev ``` Start using panda ```jsx import { css } from '../styled-system/css' import { stack, vstack, hstack } from '../styled-system/patterns' function Example() { return ( Box 1 Box 2 ) } ```",
+    "tags": [
+      "atomic-css",
+      "compiler",
+      "css",
+      "css-in-js",
+      "design-system",
+      "design-tokens",
+      "engine",
+      "framework-agnostic",
+      "jit-compiler",
+      "postcss"
+    ],
+    "category": "coding",
+    "language": "Rust",
+    "stars": 6262,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-29T09:21:12.228198+00:00"
+  },
+  {
     "name": "unovue/reka-ui",
     "link": "https://github.com/unovue/reka-ui",
     "installing": [
