@@ -1,5 +1,176 @@
 [
   {
+    "name": "langchain-ai/deepagentsjs",
+    "link": "https://github.com/langchain-ai/deepagentsjs",
+    "installing": [
+      "npm install deepagents",
+      "pnpm add deepagents",
+      "yarn add deepagents",
+      "npm install"
+    ],
+    "description": "Problem: The batteries-included agent harness. Deep Agents is an agent harness. An opinionated, ready-to-run agent out of the box. Instead of wiring prompts, tools, and context management yourself, you get a working agent immediately and customize what you need. **What's included:** - **Planning** — `write_todos` for task breakdown and progress tracking - **Filesystem** — `read_file`, `write_file`, `edit_file`, `ls`, `glob`, `grep` for working memory - **Sub-agents** — `task` for delegating work with isolated context windows - **Smart defaults** — built-in prompt and middleware that make these tools useful out of the box - **Context management** — file-based workflows to keep long tasks manageable > [!NOTE] > Looking for the Python package? See [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents).\n\nMain modules: Top-level directories and files: AGENTS.md, LICENSE, README.md, evals, examples, internal, libs, package.json, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, tsconfig.json\n\nUsage: ```bash npm install deepagents",
+    "tags": [
+      "ai",
+      "deepagents",
+      "langchain",
+      "langgraph"
+    ],
+    "category": "ai",
+    "language": "TypeScript",
+    "stars": 1655,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T06:14:29.790046+00:00"
+  },
+  {
+    "name": "langchain-ai/langchain-nextjs-template",
+    "link": "https://github.com/langchain-ai/langchain-nextjs-template",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: LangChain + Next.js starter template\n\nMain modules: Top-level directories and files: LICENSE, README.md, app, components, components.json, data, eslint.config.mjs, next.config.js, package.json, postcss.config.js, public, tailwind.config.js, tsconfig.json, utils, yarn.lock\n\nUsage: First, clone this repo and download it locally. Next, you'll need to set up environment variables in your repo's `.env.local` file. Copy the `.env.example` file to `.env.local`. To start with the basic examples, you'll just need to add your OpenAI API key. Because this app is made to run in serverless Edge functions, make sure you've set the `LANGCHAIN_CALLBACKS_BACKGROUND` environment variable to `false` to ensure tracing finishes if you are using [LangSmith tracing](https://docs.smith.langchain.com/). Next, install the required packages using your preferred package manager (e.g. `yarn`). Now you're ready to run the development server: ```bash yarn dev ``` Open [http://localhost:3000](http://localhost:3000) with your browser to see the result! Ask the bot something and you'll see a streamed response: You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file. Backend logic lives in `app/api/chat/route.ts`. From here, you can change the prompt and model, or add other modules and logic.",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 2553,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T06:14:27.034504+00:00"
+  },
+  {
+    "name": "langchain-ai/social-media-agent",
+    "link": "https://github.com/langchain-ai/social-media-agent",
+    "installing": [
+      "git clone https://github.com/langchain-ai/social-media-agent.git",
+      "yarn install",
+      "pip install langgraph-cli",
+      "pip install .",
+      "npm install"
+    ],
+    "description": "Problem: 📲 An agent for sourcing, curating, and scheduling social media posts with human-in-the-loop.\n\nMain modules: Top-level directories and files: FEATURES.md, LICENSE, README.md, eslint.config.js, jest.config.js, jest.setup.cjs, langgraph.json, memory-v2, package.json, pyproject.toml, scripts, slack-messaging, src, static, tsconfig.json, uv.lock, yarn.lock\n\nUsage: > [!TIP] > 🎥 For a visual guide, check out our [step-by-step video tutorial](https://youtu.be/TmTl5FMgkCQ) that walks you through the account setup process and project configuration. This quickstart covers how to setup the Social Media Agent in a basic setup mode. This is the quickest way to get up and running, however it will lack some of the features of the full setup mode. See [here](#advanced-setup) for the full setup guide. Running in basic setup mode will lack the following features: - Parsing content from GitHub, Twitter or YouTube URLs - Ingesting data from Slack, or sending updates to Slack - Image selection & uploads To get started, you'll need the following API keys/software: - [Anthropic API](https://console.anthropic.com/) - General LLM - [LangSmith](https://smith.langchain.com/) - LangSmith API key required to run the LangGraph server locally (free) - [FireCrawl API](https://www.firecrawl.dev/) - Web scraping. New users get 500 credits for free - [Arcade](https://www.arcade.dev/) - Easy authentication for reading & writing to social media platforms",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 3067,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T06:14:25.618090+00:00"
+  },
+  {
+    "name": "langchain-ai/langgraphjs",
+    "link": "https://github.com/langchain-ai/langgraphjs",
+    "installing": [
+      "npm install @langchain/langgraph @langchain/core",
+      "npm install"
+    ],
+    "description": "Problem: Low-level orchestration framework for building stateful agents. LangGraph — used by Replit, Uber, LinkedIn, GitLab and more — is a low-level orchestration framework for building controllable agents. While langchain provides integrations and composable components to streamline LLM application development, the LangGraph library enables agent orchestration — offering customizable architectures, long-term memory, and human-in-the-loop to reliably handle complex tasks. ```bash npm install @langchain/langgraph @langchain/core ``` > [!TIP] > If you're looking to quickly build agents, check out **[Deep Agents](https://docs.langchain.com/oss/javascript/deepagents/overview)** — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks. For an equivalent Python library, check out [LangGraph](https://github.com/langchain-ai/langgraph) and the [Python docs](https://docs.langchain.com/oss/python/langgraph/overview).\n\nMain modules: Top-level directories and files: AGENTS.md, CONTRIBUTING.md, LICENSE, README.md, deno.json, docs, examples, int-test-deps-docker-compose.yml, internal, libs, package.json, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, socket.yml, tsconfig.json, turbo.json\n\nUsage: Install with: npm install",
+    "tags": [
+      "agents",
+      "ai",
+      "artificial-intelligence",
+      "generative-ai",
+      "llm",
+      "node",
+      "typescript"
+    ],
+    "category": "ai",
+    "language": "TypeScript",
+    "stars": 3431,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T06:14:24.039152+00:00"
+  },
+  {
+    "name": "langchain-ai/chat-langchain",
+    "link": "https://github.com/langchain-ai/chat-langchain",
+    "installing": [
+      "git clone https://github.com/langchain-ai/chat-langchain.git",
+      "uv sync",
+      "pip install -e .",
+      "npm ci",
+      "pip install ."
+    ],
+    "description": "Problem: This is a documentation assistant agent that helps answer questions about LangChain, LangGraph, and LangSmith. It demonstrates how to build a production-ready agent using: - **Managed Deep Agents** - For managed deployment, identity, and connectors - **LangChain Agents** - For agent creation with middleware support - **Guardrails** - To keep conversations on-topic The repo also includes a Next.js frontend in `frontend/` for the public chat UI.\n\nMain modules: - **Documentation Search** - Searches official LangChain docs via managed MCP - **Support KB** - Searches the Pylon knowledge base for known issues - **Link Validation** - Verifies URLs before including in responses - **Guardrails** - Filters off-topic queries\n\nUsage: ```bash",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 6479,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T06:14:22.678337+00:00"
+  },
+  {
+    "name": "langchain-ai/local-deep-researcher",
+    "link": "https://github.com/langchain-ai/local-deep-researcher",
+    "installing": [
+      "git clone https://github.com/langchain-ai/local-deep-researcher.git",
+      "pip install -e .",
+      "pip install -U \"langgraph-cli[inmem]\"",
+      "docker build -t local-deep-researcher .",
+      "docker run --rm -it -p 2024:2024 \\",
+      "pip install ."
+    ],
+    "description": "Problem: Fully local web research and report writing assistant\n\nMain modules: Top-level directories and files: Dockerfile, LICENSE, README.md, langgraph.json, pyproject.toml, src\n\nUsage: Clone the repository: ```shell git clone https://github.com/langchain-ai/local-deep-researcher.git cd local-deep-researcher ``` Then edit the `.env` file to customize the environment variables according to your needs. These environment variables control the model selection, search tools, and other configuration settings. When you run the application, these values will be automatically loaded via `python-dotenv` (because `langgraph.json` point to the \"env\" file). ```shell cp .env.example .env ```",
+    "tags": [],
+    "category": "coding",
+    "language": "Python",
+    "stars": 9429,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T06:14:21.305189+00:00"
+  },
+  {
+    "name": "langchain-ai/openwiki",
+    "link": "https://github.com/langchain-ai/openwiki",
+    "installing": [
+      "npm install -g openwiki",
+      "npm install"
+    ],
+    "description": "Problem: OpenWiki is a CLI that writes and maintains agent documentation for your codebase.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, CONTRIBUTING.md, DEVELOPMENT.md, LICENSE, README.md, eslint.config.js, evals, examples, integrations, openwiki, package.json, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, skills, src, static, test, tsconfig.client.json, tsconfig.eslint.json, tsconfig.json, vitest.config.ts\n\nUsage: The easiest way to get started is inside the coding agent you already use. OpenWiki uses that agent's authenticated model session and repository tools, so there is no separate model provider to configure.",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 18172,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T06:14:18.312701+00:00"
+  },
+  {
+    "name": "langchain-ai/langchainjs",
+    "link": "https://github.com/langchain-ai/langchainjs",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: The agent engineering platform. [](https://opensource.org/licenses/MIT) [](https://x.com/langchain_js) LangChain is a framework for building LLM-powered applications. It helps you chain together interoperable components and third-party integrations to simplify AI application development — all while future-proofing decisions as the underlying technology evolves. > [!TIP] > Just getting started? Check out **[Deep Agents](http://docs.langchain.com/oss/javascript/deepagents/)** — a higher-level package built on LangChain for agents that have built-in capabilities for common usage patterns such as planning, subagents, file system usage, and more. **Documentation**: To learn more about LangChain, check out [the docs](https://docs.langchain.com/oss/javascript/langchain/overview). If you're looking for more advanced customization or agent orchestration, check out [LangGraph.js](https://docs.langchain.com/oss/javascript/langgraph/overview), our framework for building agents and controllable workflows. For an equivalent Python library, check out [LangChain](https://github.com/langchain-ai/langchain). To help you ship LangChain apps to production faster, check out [LangSmith](https://smith.langchain.com), a unified developer platform for building, testing, and monitoring LLM applications.\n\nMain modules: Top-level directories and files: AGENTS.md, CONTRIBUTING.md, LICENSE, README.md, deno.json, dependency_range_tests, docs, environment_tests, examples, internal, libs, package.json, pnpm-lock.yaml, pnpm-workspace.yaml, turbo.json\n\nUsage: You can use npm, pnpm, or yarn to install LangChain.js `npm install -S langchain` or `pnpm install langchain` or `yarn add langchain`",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 18378,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T06:14:16.433344+00:00"
+  },
+  {
     "name": "langchain-ai/deepagents",
     "link": "https://github.com/langchain-ai/deepagents",
     "installing": [
