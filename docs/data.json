@@ -1,5 +1,226 @@
 [
   {
+    "name": "boringmarketer/boring-marketing-skills",
+    "link": "https://github.com/boringmarketer/boring-marketing-skills",
+    "installing": [],
+    "description": "Problem: 32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.\n\nMain modules: Top-level directories and files: CHANGELOG.md, LICENSE, README.md, SYSTEM-GUIDE.md, TOOLS.md, _system, agents, automations, skills, tests\n\nUsage: Any agent (Claude Code, Codex, Cursor and others): ```bash npx skills add boringmarketer/boring-marketing-skills ``` Claude Code plugin: ``` /plugin marketplace add boringmarketer/boring-marketing-skills /plugin install boring-marketing@boring-marketing-skills ``` Then type `/start-here` and name the business. It reads the site and the reviews, writes the brand files every other skill uses, and tells you which skill to run next. The first run takes about 3 minutes.",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "copywriting",
+      "local-seo",
+      "marketing",
+      "seo"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 920,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T08:33:30.007230+00:00"
+  },
+  {
+    "name": "indranilbanerjee/digital-marketing-pro",
+    "link": "https://github.com/indranilbanerjee/digital-marketing-pro",
+    "installing": [
+      "git clone --depth=1 https://github.com/indranilbanerjee/digital-marketing-pro.git",
+      "npm install"
+    ],
+    "description": "Problem: Most AI marketing tools generate isolated outputs — a campaign brief here, an email there. No canonical sequence, no shared state, no enforced structure. Result: inconsistent depth, missed dependencies, outputs that don't compound. **DM Pro runs every brand through the same 12 parts, producing the same files in the same order, with explicit dependency rules between them.** That's the whole product. Everything else — the 164 skills, 24 agents, 2026 compliance updates, Cowork persistence — exists to make that 12-Part Flow ship cleanly across real marketing operations. | What this gives you that ad-hoc prompts don't | Why it matters | |---|---| | **Canonical 12-Part Strategy Flow** producing the Four Core Documents (61 explicit steps) | Every engagement looks the same, so handoffs work and quality is auditable | | **Two-Views Model** (v1 unbiased + v2 client-validated) | You never lose the original market view when the client pushes back | | **Decision Matrix** — maps validation responses to re-runs | Stops over-running (wasted hours) and under-running (broken strategy) | | **Living Project Instruction File** — single source of truth per engagement | All skills read it first; corrections propagate automatically | | **EU AI Act Article 50 compliance** built in | C2PA provenance signing, deepfake disclosure, final Article 50 Guidelines + Code of Practice (10 June 2026) in compliance | | **6-platform AEO/GEO audit** (incl. Google AI Mode) | Treats AI Mode as a distinct surface from AI Overviews | ---\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CODE_OF_CONDUCT.md, CONNECTORS.md, CONTRIBUTING.md, LICENSE, PRIVACY.md, README.md, SECURITY.md, SPONSORS.md, SUBMISSION.md, TESTING-GUIDE.md, UPGRADE-GUIDE.md, __init__.py, agents, assets, commands, docs, evals, gemini-extension.json, hooks, openclaw.plugin.json, package.json, plugin.json, plugin.yaml\n\nUsage: claude plugin install digital-marketing-pro --marketplace indranilbanerjee/neels-plugins ``` Older Claude Code, or inside a session: `/plugin marketplace add indranilbanerjee/neels-plugins`, then `/plugin install digital-marketing-pro@neels-plugins`. > If this saves you time, [give it a star ⭐](https://github.com/indranilbanerjee/digital-marketing-pro/stargazers) — it's the single thing that helps other marketers find it.",
+    "tags": [
+      "aeo",
+      "agent-skills",
+      "ai-marketing",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "content-marketing",
+      "cursor-plugin",
+      "digital-marketing",
+      "digital-marketing-agency"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 991,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T08:33:28.389163+00:00"
+  },
+  {
+    "name": "warmbly/warmbly",
+    "link": "https://github.com/warmbly/warmbly",
+    "installing": [
+      "git clone https://github.com/warmbly/warmbly && cd warmbly",
+      "make dev",
+      "make up",
+      "go mod download",
+      "make"
+    ],
+    "description": "Problem: The open-source agentic cold email and warmup platform. Features · How it works · Quick start · Self-hosting · Docs · Community · Support ⭐ Help us reach more senders and grow the Warmbly community. Star this repo!\n\nMain modules: - **Campaigns** - multi-step sequences with per-mailbox caps and spacing - **Unified inbox** - every mailbox and reply in one place - **CRM** - contacts, pipelines, deals, tasks, meetings - **Warmup** - a pool of monitored mailboxes, not throwaway accounts - **Deliverability** - bounces, complaints, suppression, inbox placement - **Automations** - visual reply playbooks with AI steps - **Integrations** - HubSpot, Slack, Zapier, REST API, webhooks - **Realtime** - live presence and edits across your team\n\nUsage: You need Docker, Go 1.25, and pnpm. ```bash git clone https://github.com/warmbly/warmbly && cd warmbly make dev ``` Open `http://localhost:5173` and log in with `dev@warmbly.com` / `password123`; the login code lands in Mailpit at `http://localhost:18025`. Every make target, the native services, and how seeding works are in the [local development guide](https://docs.warmbly.com/development/local-development/). > [!WARNING] > `make dev` and `make up` share one database, and seeded fixture accounts claim > the instance. Planning to self-host from the same machine? Read > [first run](https://docs.warmbly.com/development/first-run/) first.",
+    "tags": [
+      "cold-email",
+      "cold-outreach",
+      "deliverability",
+      "email",
+      "email-marketing",
+      "email-sender",
+      "email-warmup",
+      "marketing",
+      "marketing-automation",
+      "sales"
+    ],
+    "category": "marketing",
+    "language": "Go",
+    "stars": 1123,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T08:33:26.716729+00:00"
+  },
+  {
+    "name": "dansugc/reverse-engineer-marketing",
+    "link": "https://github.com/dansugc/reverse-engineer-marketing",
+    "installing": [
+      "git clone https://github.com/dansugc/reverse-engineer-marketing && cd reverse-engineer-marketing",
+      "npm install"
+    ],
+    "description": "Problem: Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CONTRIBUTING.md, LICENSE, README.md, SECURITY.md, evals, examples, harness, package-lock.json, package.json, skills, src, tests, tsconfig.build.json, tsconfig.json, web\n\nUsage: Try it with zero setup, no keys: a recorded Cal AI teardown opens in the web app. ```bash npx reverse-engineer-marketing demo ``` Then run it on any company: ```bash npx reverse-engineer-marketing linear.app ``` That works with **no API keys**: website, tracking pixels (including pixels hidden inside Google Tag Manager containers), SEO/sitemaps, AI-crawler stance, Wayback positioning history, App Store/Google Play and Hacker News. Add keys to unlock the rest: ```bash export SCRAPECREATORS_API_KEY=... # ad libraries, social stats, founders, Reddit (~25–50 credits per run) export ANTHROPIC_API_KEY=... # the written strategy report (Claude) npx reverse-engineer-marketing calai.app ``` Output goes to `./rem-reports/ - /`: `report.md` plus `evidence.json` (the raw evidence bundle). It also accepts App Store and Google Play links: `rem https://apps.apple.com/us/app/…/id123`. ``` rem [--no-ai] [--json] [--only paid,social,seo] [--handle tiktok=name] [--out dir] rem web # local web app (Claude Code / Codex subscription) rem demo # recorded Cal AI teardown in the web app, no keys rem diff # what changed since the last run: new/killed ads, growth, repositioning rem setup # connect REM to Claude Code / Codex (shows the plan, asks before changing anything) rem doctor # which sources your keys unlock rem mcp # run the MCP server ```",
+    "tags": [
+      "ad-library",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "competitor-analysis",
+      "growth",
+      "marketing",
+      "mcp",
+      "mcp-server",
+      "reddit"
+    ],
+    "category": "marketing",
+    "language": "TypeScript",
+    "stars": 1234,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T08:33:24.874124+00:00"
+  },
+  {
+    "name": "pymc-labs/pymc-marketing",
+    "link": "https://github.com/pymc-labs/pymc-marketing",
+    "installing": [
+      "pip install pymc-marketing",
+      "pip install pymc-marketing[dag]  # causal identification tooling",
+      "pip install pymc-marketing[pie]  # Predicted Incrementality by Experimentation (PIE), requires pymc-bart",
+      "pip install pymc-marketing[var]  # VAR baseline for long-term brand effects, requires impulso",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: ---- [](https://codecov.io/gh/pymc-labs/pymc-marketing) [](https://github.com/astral-sh/ruff) [](https://www.pymc-marketing.io/en/stable/) [](https://pypi.python.org/pypi/pymc-marketing) [](https://opensource.org/licenses/Apache-2.0) [](https://doi.org/10.21105/joss.10805) [](https://pepy.tech/project/pymc-marketing) [](https://pepy.tech/project/pymc-marketing) [](https://pepy.tech/project/pymc-marketing)\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, Makefile, README.md, codecov.yml, data, docs, examples, locales, paper, pymc_marketing, pyproject.toml, scripts, skills, streamlit, tests, uv.lock\n\nUsage: PyMC-Marketing is built on top of **PyMC >= 6.0** and **ArviZ >= 1.2** (with [arviz-plots](https://arviz-plots.readthedocs.io/) for visualization), bringing the latest Bayesian sampling and plotting stack to marketing analytics. PyMC-Marketing requires Python >= 3.12. Install PyMC-Marketing with pip: ```bash pip install pymc-marketing ``` Some features are available as optional extras: ```bash pip install pymc-marketing[dag] # causal identification tooling pip install pymc-marketing[pie] # Predicted Incrementality by Experimentation (PIE), requires pymc-bart pip install pymc-marketing[var] # VAR baseline for long-term brand effects, requires impulso ``` For a comprehensive installation guide, refer to the [installation documentation](https://www.pymc-marketing.io/en/stable/getting_started/installation/index.html).",
+    "tags": [
+      "btyd",
+      "buy-till-you-die",
+      "clv",
+      "customer-lifetime-value",
+      "data-science",
+      "marketing",
+      "marketing-mix-modeling",
+      "media-mix-modeling",
+      "mmm",
+      "python"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 1316,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T08:33:23.086517+00:00"
+  },
+  {
+    "name": "eliasdabbas/advertools",
+    "link": "https://github.com/eliasdabbas/advertools",
+    "installing": [
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: .. image:: https://img.shields.io/pypi/v/advertools.svg :target: https://pypi.python.org/pypi/advertools .. image:: https://readthedocs.org/projects/advertools/badge/?version=latest :target: https://advertools.readthedocs.io/en/latest/?badge=latest :alt: Documentation Status .. image:: https://static.pepy.tech/badge/advertools :target: http://pepy.tech/project/advertools .. image:: https://deepwiki.com/badge.svg :target: https://deepwiki.com/eliasdabbas/advertools New release is out v0.18.0, `learn more about Claude SERP analytics `_ ``advertools``: productivity & analysis tools to scale your online marketing ============================================================================ | A digital marketer is a data scientist. | Your job is to manage, manipulate, visualize, communicate, understand, and make decisions based on data. You might be doing basic stuff, like copying and pasting text on spread sheets, you might be running large scale automated platforms with sophisticated algorithms, or somewhere in between. In any case your job is all about working with data. As a data scientist you don't spend most of your time producing cool visualizations or finding great insights. The majority of your time is spent wrangling with URLs, figuring out how to stitch together two tables, hoping that the dates, won't break, without you knowing, or trying to generate the next 124,538 keywords for an upcoming campaign, by the end of the week! ``advertools`` is a Python package that can hopefully make that part of your job a little easier. Installation ------------ .. code:: bash python3 -m pip install advertools Philosophy/approach ------------------- It's very easy to learn how to use advertools. There are two main reasons for that. First, it is essentially a set of independent fu\n\nMain modules: Top-level directories and files: HISTORY.rst, LICENSE, Makefile, README.rst, _make_cli_docs.sh, _make_cli_docs_md.sh, advertools, docs, pyproject.toml, requirements_dev.txt, search_engine_marketing_cheat_sheet.pdf, setup.cfg, setup.py, tests, tox.ini\n\nUsage: Install with: pip install .; make",
+    "tags": [
+      "advertising",
+      "adwords",
+      "digital-marketing",
+      "google-ads",
+      "keywords",
+      "log-analysis",
+      "logfile-parser",
+      "marketing",
+      "online-marketing",
+      "python"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 1508,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T08:33:21.200107+00:00"
+  },
+  {
+    "name": "elvisun/newsjack",
+    "link": "https://github.com/elvisun/newsjack",
+    "installing": [
+      "npm i -g newsjack@latest",
+      "npm install"
+    ],
+    "description": "Problem: The open-source skills that turn your agent into a full PR team.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, CONTRIBUTING.md, ETHICS.md, LICENSE, README.md, SECURITY.md, TRADEMARK.md, apps, bin, demos, docs, eval, fixtures, harness, install.sh, package-lock.json, package.json, plugins, scripts, skills\n\nUsage: Four problems, separate lanes. Each capability is a skill. Invoke it by name — `/angle-generator`, `/fact-check` — or just describe what you want and your agent picks the right one.",
+    "tags": [
+      "agents",
+      "marketing",
+      "productivity",
+      "skills"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 1740,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T08:33:19.305614+00:00"
+  },
+  {
+    "name": "gitcoffee-os/postbot",
+    "link": "https://github.com/gitcoffee-os/postbot",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: PostBot 内容同步助手 v1.4.2 一款开源的多平台内容同步分发生产力工具。 支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。 正在持续迭代中... 基于开源生态内的开源项目 Magio 平台开发（内置免费模型） Magio 面向全应用端的全链路 AI 开发平台与全场景智能体工作空间 > [!WARNING] > 当前为快速迭代日常开发版，供开源社区贡献者快速协作与迭代。 > 开发者如需本地开发运行时，请访问稳定版 [PostBot v1.1.20](https://github.com/gitcoffee-os/postbot/tree/1.1.20)。\n\nMain modules: Top-level directories and files: LICENSE, README.md, assets, package.json, pnpm-lock.yaml, postcss.config.js, src, tailwind.config.js, tsconfig.json\n\nUsage: Install with: npm install",
+    "tags": [
+      "article",
+      "audio",
+      "automation",
+      "blog",
+      "cms",
+      "content",
+      "html",
+      "image-text",
+      "markdown",
+      "marketing"
+    ],
+    "category": "marketing",
+    "language": "TypeScript",
+    "stars": 1742,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T08:33:17.544156+00:00"
+  },
+  {
     "name": "aaron-he-zhu/aaron-marketing-skills",
     "link": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
     "installing": [],
