@@ -1,5 +1,206 @@
 [
   {
+    "name": "aaron-he-zhu/aaron-marketing-skills",
+    "link": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+    "installing": [],
+    "description": "Problem: 120 marketing skills as an AI marketing staff — plugin, portable skills, or an 8-bot team across 7 disciplines (narrative, SEO/GEO, social, email, paid, influencer, launch) on one contract, with 8 auditor gates: TALE · CORE-EEAT · CITE · ECHO · SEND · ROAS · STAR · RAMP.\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CODE_OF_CONDUCT.md, CONNECTORS.md, CONTRIBUTING.md, LICENSE, PRIVACY.md, README.md, SECURITY.md, VERSIONS.md, ad, badges, commands, docs, email, evals, hooks, influencer, launch, marketplace.json, memory, narrative, openclaw.plugin.json, protocol, references\n\nUsage: | Host | Install | |------|---------| | **Claude Code** | `/plugin marketplace add aaron-he-zhu/aaron-marketing-skills` then `/plugin install aaron-marketing@aaron` | | **Codex · Cursor · OpenCode · Antigravity · Gemini CLI · Copilot CLI · OpenClaw · Hermes · [70+ hosts](https://github.com/vercel-labs/skills#supported-agents)** | `npx skills add aaron-he-zhu/aaron-marketing-skills` | | **Agent Plugins v1 clients · Portable Lite** | Download `aaron-marketing-skills-20.2.0-agent-plugin-v1-lite.tar.gz` from the [v20.2.0 release](https://github.com/aaron-he-zhu/aaron-marketing-skills/releases/tag/v20.2.0), unpack it, and install the extracted plugin directory | | **Grok Bot · Hermes Bot Mode (AI Staff)** | Generate, then install: Hermes = `profile install`; Grok = semi-manual cards. See [AI Staff](#ai-staff--8-named-bots) | | **[SkillHub.cn](https://skillhub.cn) (中文社区)** | `skillhub install ` | | **Any host** | `git clone https://github.com/aaron-he-zhu/aaron-marketing-skills` | Claude Code: `marketplace add` only registers the catalog — run `/plugin install aaron-marketing@aaron` to enable skills and commands. Single skill: `npx skills add aaron-he-zhu/aaron-marketing-skills -s keyword-research`. Per-agent quirks: [docs/agent-compatibility.md](docs/agent-compatibility.md) (verified 120/120 installable, 2026-07). The plugin adds **nothing** to `/mcp` — [`docs/mcp-catalog.json`](docs/mcp-catalog.json) is a copy-paste reference only. The repo root is the authoring SSOT, **not** an Agent Plugins v1 install root. Use the Portable Lite release asset ([boundary](docs/agent-plugins-v1.md)).",
+    "tags": [
+      "aaron-marketing",
+      "agent-skills",
+      "ai-staff",
+      "brand-messaging",
+      "brand-narrative",
+      "content-optimization",
+      "email-marketing",
+      "generative-engine-optimization",
+      "geo",
+      "grok"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 3219,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T07:29:40.335789+00:00"
+  },
+  {
+    "name": "leaperone/MultiPost-Extension",
+    "link": "https://github.com/leaperone/MultiPost-Extension",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: A browser extension that helps users publish content to multiple social media platforms with one click.\n\nMain modules: - 一键发布内容（文本、图片、视频等）到多个平台。（支持知乎、微博、小红书、抖音等10多个主流平台）无需登录、无需注册、无需API Key。完全免费！ Post your content (text, images, videos, etc.) to multiple platforms with one click. (Over 10 mainstream platforms including TikTok, YouTube Zhihu, Weibo, Xiaohongshu, TikTok, etc.) No login, no registration, no API Key required. Free! - 两种API接口 / 2 types of API Interface: - 扩展API：在您自己的Web应用中调用扩展的API发布内容。 Extension API: Calling the extension's API to publish content in your own web app. - RESTful API：在脚本或服务器中调用RESTful API发布内容。 RESTful API: Calling the RESTful API to publish content in your script or server. 该扩展解决了内容创作者在多平台发布时的痛点。通过一次编辑，内容可以同步到所有平台，大大提高工作效率。 This extension solves the pain points of content creators when publishing across multiple platforms. Through a single edit, content can be synchronized to all platforms, greatly improving work efficiency.\n\nUsage: Install with: npm install",
+    "tags": [
+      "article",
+      "automation",
+      "content-platform",
+      "marketing",
+      "marketing-automation",
+      "social-media"
+    ],
+    "category": "marketing",
+    "language": "TypeScript",
+    "stars": 3961,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T07:29:38.844757+00:00"
+  },
+  {
+    "name": "nexscope-ai/eCommerce-Skills",
+    "link": "https://github.com/nexscope-ai/eCommerce-Skills",
+    "installing": [],
+    "description": "Problem: These skills use publicly available data and proven frameworks — no API key, no paid subscription, no setup friction. Install and go. These skills give your AI agent e-commerce expertise — but skills alone can't access live marketplace data. **Need live marketplace data?** Browse Nexscope MCP tools for product, keyword, competitor, and review research. Connect a compatible AI assistant and check each tool’s access requirements and credit cost before running it. [Browse MCP tools](https://www.nexscope.ai/mcp?co-from=github&utm_source=github&utm_medium=referral&utm_campaign=github_mcp_launch&utm_content=ecommerce-skills_readme_tools) · [Connection guide](https://www.nexscope.ai/mcp-map?co-from=github&utm_source=github&utm_medium=referral&utm_campaign=github_mcp_launch&utm_content=ecommerce-skills_readme_setup) **[Nexscope](https://www.nexscope.ai/?co-from=github)** is an ecommerce data and creative platform. Its marketplace intelligence tools and Data APIs support product, keyword, competitor, pricing, review, seller, sourcing, and store research, while its online image and video generators and Creative APIs support ecommerce content production. ---\n\nMain modules: Top-level directories and files: LICENSE, README.md, affiliate-marketing-strategy, api-monitoring, banner.png, brand-monitoring, brand-protection, competitive-pricing-strategy, competitor-price-analysis, competitor-price-tracker, conversion-rate-optimization, cross-border-ecommerce, customer-feedback-analysis, domain-monitoring, dropshipping-product-research, dynamic-pricing-ecommerce, ebay-advertising, ebay-product-research, ebay-seller-guide, ebay-seller-tools, ebay-seo, ecommerce-ab-testing, ecommerce-branding, ecommerce-business-plan, ecommerce-checkout-optimization\n\nUsage: Install the collection: ```bash npx skills add nexscope-ai/eCommerce-Skills -g ``` Or install a specific skill: ```bash npx skills add nexscope-ai/eCommerce-Skills --skill -g ``` Example — install the growth strategy skill: ```bash npx skills add nexscope-ai/eCommerce-Skills --skill ecommerce-growth-strategy -g ``` Then just ask your AI assistant naturally: > *\"I sell pet clothes on Shopify doing $8K/month. How do I get to $20K in 6 months?\"* ---",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-agent-skills",
+      "ai-agents",
+      "amazon-seller-tools",
+      "claude-code-skills",
+      "claude-skills",
+      "ecommerce",
+      "openclaw-skills",
+      "shopify-tools"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1581,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T07:29:34.973192+00:00"
+  },
+  {
+    "name": "langchain-ai/agentevals",
+    "link": "https://github.com/langchain-ai/agentevals",
+    "installing": [
+      "pip install agentevals",
+      "npm install agentevals @langchain/core",
+      "pip install openai",
+      "npm install openai"
+    ],
+    "description": "Problem: Readymade evaluators for agent trajectories\n\nMain modules: Top-level directories and files: LICENSE, README.md, js, python, scripts, static, uv.lock\n\nUsage: To get started, install `agentevals`: Python ```bash pip install agentevals ``` TypeScript ```bash npm install agentevals @langchain/core ``` This quickstart will use an evaluator powered by OpenAI's `o3-mini` model to judge your results, so you'll need to set your OpenAI API key as an environment variable: ```bash export OPENAI_API_KEY=\"your_openai_api_key\" ``` Once you've done this, you can run your first trajectory evaluator. We represent the agent's trajectory as a list of OpenAI-style messages: Python ```python from agentevals.trajectory.llm import create_trajectory_llm_as_judge, TRAJECTORY_ACCURACY_PROMPT trajectory_evaluator = create_trajectory_llm_as_judge( prompt=TRAJECTORY_ACCURACY_PROMPT, model=\"openai:o3-mini\", )",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 766,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T07:29:31.990902+00:00"
+  },
+  {
+    "name": "langchain-ai/design-agent",
+    "link": "https://github.com/langchain-ai/design-agent",
+    "installing": [
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: Distribute Content Studio to your team → · Try it locally, no keys needed · How we built it · Docs English · 简体中文 · 日本語 **Content Studio is the design agent LangChain runs, now open source.** Add your brand and deploy it to your team's Slack with Managed Deep Agents. Anyone can ask it like they'd ask a designer, attach what they have, and get finished, on-brand files back, from a resized ad to a launch film. Since August it has shipped over 3,000 assets for us, posts with its work drew about 4.5M views on X, and three in four requests come from outside marketing. [How we built it](https://www.langchain.com/blog/design-agent?utm_source=github&utm_medium=readme&utm_campaign=design-agent) goes deeper into each part.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, Makefile, NOTICE.md, OPERATIONS.md, README.ja.md, README.md, README.zh-CN.md, SECURITY.md, agent.py, channels, config, deploy, docs, examples, fonts, identity.py, install.sh, instructions.md, licenses, llms.txt\n\nUsage: | Building it yourself | Starting here | | --- | --- | | Months on a harness, a sandbox, skills and a Slack UX | Fork it, add your brand, deploy with one command | | Polished work that looks like a hundred others | Work that follows your brand, checked on every render | | Design requests wait in a queue | Anyone asks in Slack: a graphic in minutes, a long deck overnight | | Every team fixes the same mistakes | Fix a skill once, and every asset after it follows | Prefer to watch? [The 5-minute walkthrough](https://www.youtube.com/watch?v=emId9_O2sU8) deploys it in three steps, then makes a launch card and a launch film in Slack. This repository is a [Managed Deep Agents](https://docs.langchain.com/langsmith/python/managed-deep-agents-overview?utm_source=github&utm_medium=readme&utm_campaign=design-agent) project, so it deploys to your LangSmith workspace as it is. You need a LangSmith account (Managed Deep Agents is in public beta on LangSmith Cloud) and a model key: ```bash curl -fsSL https://raw.githubusercontent.com/langchain-ai/design-agent/main/install.sh | bash cd design-agent uv run design-agent config set LANGSMITH_API_KEY ANTHROPIC_API_KEY # type each key; it stays hidden uv run mda deploy --agent-server-type dedicated # the agent, its computer and its Slack app ``` The installer gets [uv](https://docs.astral.sh/uv/) if you don't have it, clones the repository and installs its dependencies; `git clone` and `uv sync` do the same. `mda deploy` builds the Linux machine every thread works on from `sandbox/setup.sh` the first time (10-15 minutes), then gives each thread its own copy; it rebuilds only when the recipe changes. A dedicated Agent Server keeps running between requests, which the agent's background helpers need; `mda deploy` would otherwise create a server",
+    "tags": [
+      "agent",
+      "agents",
+      "ai-agent",
+      "deepagents",
+      "design",
+      "hyperframes",
+      "langgraph",
+      "managed-agents",
+      "motion-graphics",
+      "paper"
+    ],
+    "category": "design",
+    "language": "JavaScript",
+    "stars": 781,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T07:29:30.525583+00:00"
+  },
+  {
+    "name": "langchain-ai/react-agent",
+    "link": "https://github.com/langchain-ai/react-agent",
+    "installing": [
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: LangGraph template for a simple ReAct agent\n\nMain modules: Top-level directories and files: LICENSE, Makefile, README.md, langgraph.json, pyproject.toml, src, static, tests, uv.lock\n\nUsage: Assuming you have already [installed LangGraph Studio](https://github.com/langchain-ai/langgraph-studio?tab=readme-ov-file#download), to set up: 1. Create a `.env` file. ```bash cp .env.example .env ``` 2. Define required API keys in your `.env` file. The primary [search tool](./src/react_agent/tools.py) [^1] used is [Tavily](https://tavily.com/). Create an API key [here](https://app.tavily.com/sign-in).",
+    "tags": [
+      "langgraph",
+      "langgraph-python",
+      "langgraph-template"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 863,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T07:29:29.051827+00:00"
+  },
+  {
+    "name": "langchain-ai/openevals",
+    "link": "https://github.com/langchain-ai/openevals",
+    "installing": [
+      "pip install openevals",
+      "npm install openevals @langchain/core",
+      "pip install openai",
+      "npm install openai",
+      "pip install langchain-anthropic",
+      "npm install @langchain/anthropic",
+      "pip install pyright",
+      "pip install mypy",
+      "npm install typescript",
+      "pip install openevals[\"e2b-code-interpreter\"]",
+      "npm install @e2b/code-interpreter"
+    ],
+    "description": "Problem: Readymade evaluators for your LLM apps\n\nMain modules: Top-level directories and files: LICENSE, README.md, js, python, sandbox, scripts, static, uv.lock\n\nUsage: > [!TIP] > If you'd like to follow along with a video walkthrough, click the image below: > [](https://www.youtube.com/watch?v=J-F30jRyhoA) To get started, install `openevals`: Python ```bash pip install openevals ``` TypeScript ```bash npm install openevals @langchain/core ``` This quickstart will use an evaluator powered by OpenAI's `gpt-5.6-sol` model to judge your results, so you'll need to set your OpenAI API key as an environment variable: ```bash export OPENAI_API_KEY=\"your_openai_api_key\" ``` Once you've done this, you can run your first eval: Python ```python from openevals.llm import create_llm_as_judge from openevals.prompts import CONCISENESS_PROMPT conciseness_evaluator = create_llm_as_judge( # CONCISENESS_PROMPT is just an f-string prompt=CONCISENESS_PROMPT, model=\"openai:gpt-5.6-sol\", ) inputs = \"How is the weather in San Francisco?\"",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1263,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T07:29:27.660490+00:00"
+  },
+  {
+    "name": "langchain-ai/langgraph-swarm-py",
+    "link": "https://github.com/langchain-ai/langgraph-swarm-py",
+    "installing": [
+      "pip install langgraph-swarm",
+      "pip install langgraph-swarm langchain-openai",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: For your multi-agent needs\n\nMain modules: - 🤖 **Multi-agent collaboration** - Enable specialized agents to work together and hand off context to each other - 🛠️ **Customizable handoff tools** - Built-in tools for communication between agents This library is built on top of [LangGraph](https://github.com/langchain-ai/langgraph), a powerful framework for building agent applications, and comes with out-of-box support for [streaming](https://langchain-ai.github.io/langgraph/how-tos/#streaming), [short-term and long-term memory](https://langchain-ai.github.io/langgraph/concepts/memory/) and [human-in-the-loop](https://langchain-ai.github.io/langgraph/concepts/human_in_the_loop/)\n\nUsage: ```bash pip install langgraph-swarm ```",
+    "tags": [
+      "agents",
+      "langgraph",
+      "llms",
+      "multiagent",
+      "multiagent-systems",
+      "python"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1601,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T07:29:24.577602+00:00"
+  },
+  {
     "name": "langchain-ai/deepagentsjs",
     "link": "https://github.com/langchain-ai/deepagentsjs",
     "installing": [
