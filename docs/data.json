@@ -1,5 +1,218 @@
 [
   {
+    "name": "langchain-ai/deepagents",
+    "link": "https://github.com/langchain-ai/deepagents",
+    "installing": [
+      "uv add deepagents"
+    ],
+    "description": "Problem: The batteries-included agent harness. Deep Agents is an open source agent harness — an opinionated agent that runs out of the box. Extend, override, or replace any piece. **Principles:** - **Opinionated** — defaults tuned for long-horizon, multi-step work - **Extensible** — override or replace any piece without forking - **Model-agnostic** — works with any LLM that supports tool calling: frontier, open-weight, or local - **Production-ready** — built on LangGraph (streaming, persistence, checkpointing) with first-class tracing, evaluation, and deployment via LangSmith **Features include:** - **Sub-agents** — delegate tasks to agents with isolated context windows - **Filesystem** — read, write, edit, or search over pluggable local, sandboxed, or remote backends - **Context management** — summarize long threads and offload tool outputs to disk - **Shell access** — run commands in your sandbox of choice - **Persistent memory** — pluggable state and store backends for cross-session recall - **Human-in-the-loop** — approve, edit, or reject tool calls before they run - **Skills** — reusable behaviors the agent can load on demand - **Tools** — bring your own functions or any MCP server Deep Agents is available as a JavaScript/TypeScript library — see [deepagents.js](https://github.com/langchain-ai/deepagentsjs). > [!NOTE] > **Deep Agents Code** — a pre-built coding agent in your terminal, similar to Claude Code or Cursor, powered by any LLM. Install with `curl -LsSf https://langch.in/dcode | bash`. See the [documentation](https://docs.langchain.com/deepagents-code) for the full feature set.\n\nMain modules: Top-level directories and files: ACTION.md, AGENTS.md, LICENSE, README.md, action.yml, examples, libs, openwiki, release-please-config.json\n\nUsage: ```bash uv add deepagents ``` ```python from deepagents import create_deep_agent agent = create_deep_agent( model=\"openai:gpt-6-astra\", system_prompt=\"You are a research assistant.\", ) result = agent.invoke({\"messages\": \"Research LangGraph and write a summary\"}) ``` The agent can plan, read/write files, and manage its own context. Add your own tools, swap models, customize prompts, configure sub-agents, and more. See the [documentation](https://docs.langchain.com/oss/python/deepagents/overview) for full details. > [!TIP] > For developing, debugging, and deploying AI agents and LLM applications, see [LangSmith](https://docs.langchain.com/langsmith/home).",
+    "tags": [
+      "ai",
+      "deepagents",
+      "harness",
+      "harness-engineering",
+      "langchain",
+      "langgraph",
+      "python",
+      "typescript"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 31673,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T03:13:11.353718+00:00"
+  },
+  {
+    "name": "langchain-ai/langgraph",
+    "link": "https://github.com/langchain-ai/langgraph",
+    "installing": [
+      "pip install -U langgraph",
+      "make"
+    ],
+    "description": "Problem: Low-level orchestration framework for building stateful agents. Trusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents. ```bash pip install -U langgraph ``` > [!TIP] > If you're looking to quickly build agents, check out **[Deep Agents](https://docs.langchain.com/oss/python/deepagents/overview)** — a higher-level package built on LangGraph for agents that can plan, use subagents, and leverage file systems for complex tasks. For an equivalent JS/TS library, check out [LangGraph.js](https://github.com/langchain-ai/langgraphjs) and the [JS docs](https://docs.langchain.com/oss/javascript/langgraph/overview).\n\nMain modules: Top-level directories and files: AGENTS.md, LICENSE, Makefile, README.md, docs, examples, libs\n\nUsage: Install with: make",
+    "tags": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 45588,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T03:13:09.715140+00:00"
+  },
+  {
+    "name": "langchain-ai/langchain",
+    "link": "https://github.com/langchain-ai/langchain",
+    "installing": [
+      "uv add langchain"
+    ],
+    "description": "Problem: The agent engineering platform. LangChain is a framework for building agents and LLM-powered applications. It helps you chain together interoperable components and third-party integrations to simplify AI application development — all while future-proofing decisions as the underlying technology evolves. > [!TIP] > Just getting started? Check out **[Deep Agents](https://docs.langchain.com/oss/python/deepagents/)** — a higher-level package built on LangChain for agents that have built-in capabilities for common usage patterns such as planning, subagents, file system usage, and more.\n\nMain modules: Top-level directories and files: AGENTS.md, CITATION.cff, LICENSE, README.md, libs, openwiki\n\nUsage: ```bash uv add langchain ``` ```python from langchain.chat_models import init_chat_model model = init_chat_model(\"openai:gpt-5.5\") result = model.invoke(\"Hello, world!\") ``` If you're looking for more advanced customization or agent orchestration, check out [LangGraph](https://github.com/langchain-ai/langgraph), our framework for building controllable agent workflows. For an equivalent JS/TS library, check out [LangChain.js](https://github.com/langchain-ai/langchainjs). > [!TIP] > For developing, debugging, and deploying AI agents and LLM applications, see [LangSmith](https://docs.langchain.com/langsmith/home).",
+    "tags": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 150161,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T03:13:08.100107+00:00"
+  },
+  {
+    "name": "xszyou/Fay",
+    "link": "https://github.com/xszyou/Fay",
+    "installing": [
+      "pip install -r requirements.txt"
+    ],
+    "description": "Problem: FAY Fay数字人框架 ！！重要通知：我们已经把Fay的三个版本合并成1个，并致力提供更稳定更全面的功能。 我们致力于思考面向终端的数字人落地应用，并通过完整代码把思考结果呈现给大家。Fay数字人框架，向上适配各种数字人模型技术，向下接入各式大语言模型，并且便于更换诸如TTS、ASR等模型，为单片机、app、网站提供全面的数字人应用接口。 更新日志：https://qqk9ntwbcit.feishu.cn/wiki/UlbZwfAXgiKSquk52AkcibhHngg 文档：https://qqk9ntwbcit.feishu.cn/wiki/JzMJw7AghiO8eHktMwlcxznenIg\n\nMain modules: Top-level directories and files: LICENSE, README.md, ai_module, asr, cache_data, config, config.json, core, docs, done.bat, favicon.ico, fay.spec, fay_booter.py, fay_player_knowledge, faymcp, genagents, gui, icon.png, llm, logs, main.py, mcp_servers, memory, packaging, qa.csv\n\nUsage: Install with: pip install -r requirements.txt",
+    "tags": [
+      "ai",
+      "android",
+      "api",
+      "python",
+      "ue5",
+      "unity3d",
+      "wav2lip"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 13662,
+    "license": "GPL-3.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T03:13:06.535851+00:00"
+  },
+  {
+    "name": "gotenberg/gotenberg",
+    "link": "https://github.com/gotenberg/gotenberg",
+    "installing": [
+      "docker run --rm -p 3000:3000 gotenberg/gotenberg:9",
+      "npm install",
+      "go mod download",
+      "make"
+    ],
+    "description": "Problem: Gotenberg A Docker-based API for PDF Documentation &#183; Live Demo &#183; Community --- **Gotenberg** is a Docker-based API for PDF. It converts web pages and office documents to PDF, then merges, stamps and signs them, makes them archival or accessible, and delivers them. Trusted in production by thousands of companies, and adopted by notable open-source projects. Send your files via `multipart/form-data`, get a PDF back. No need to manage Chromium, LibreOffice, or fonts yourself.\n\nMain modules: - **HTML, URL, Markdown to PDF** via Headless Chromium - **Office documents to PDF** via LibreOffice (100+ formats) - **Merge, split, select, rotate, stamp** PDFs, and **fill or flatten** their forms - **PDF/A and PDF/UA**: validate, then remediate until the PDF conforms, Factur-X included - **Sign, timestamp, encrypt, redact, optimize** PDFs - **Render pages as images**, and screenshots of URLs and HTML - **Read and write metadata, bookmarks and attachments** See the [full documentation](https://gotenberg.dev/docs).\n\nUsage: ```bash docker run --rm -p 3000:3000 gotenberg/gotenberg:9 ``` Convert a URL to PDF: ```bash curl \\ --request POST http://localhost:3000/forms/chromium/convert/url \\ --form url=https://sparksuite.github.io/simple-html-invoice-template/ \\ -o invoice.pdf ``` Make it a PDF/A-2b in the same request: ```bash curl \\ --request POST http://localhost:3000/forms/chromium/convert/url \\ --form url=https://sparksuite.github.io/simple-html-invoice-template/ \\ --form 'stages=[{\"op\":\"remediate\",\"profile\":\"PDF/A-2b\"}]' \\ -o invoice.pdf ``` Coming from Gotenberg 8? `gotenberg/gotenberg:8` stays available, and the [upgrade guide](https://gotenberg.dev/docs/getting-started/upgrade) maps every route, field and flag to its Gotenberg 9 counterpart.",
+    "tags": [
+      "api",
+      "chrome",
+      "chromium",
+      "convert-to-pdf",
+      "docker",
+      "docx-to-pdf",
+      "excel",
+      "exiftool",
+      "html-to-pdf",
+      "libreoffice"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 13677,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T03:13:04.838356+00:00"
+  },
+  {
+    "name": "jsdoc/jsdoc",
+    "link": "https://github.com/jsdoc/jsdoc",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: An API documentation generator for JavaScript.\n\nMain modules: Top-level directories and files: CHANGES.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, Herebyfile.js, LICENSE, README.md, eslint.config.js, lerna.json, package-lock.json, package.json, packages\n\nUsage: JSDoc supports stable versions of Node.js 8.15.0 and later. You can install JSDoc globally or in your project's `node_modules` folder. To install the latest version on npm globally (might require `sudo`; [learn how to fix this](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally)): npm install -g jsdoc To install the latest version on npm locally and save it in your package's `package.json` file: npm install --save-dev jsdoc **Note**: By default, npm adds your package using the caret operator in front of the version number (for example, `^3.6.3`). We recommend using the tilde operator instead (for example, `~3.6.3`), which limits updates to the most recent patch-level version. See [this Stack Overflow answer](https://stackoverflow.com/questions/22343224) for more information about the caret and tilde operators. If you installed JSDoc locally, the JSDoc command-line tool is available in `./node_modules/.bin`. To generate documentation for the file `yourJavaScriptFile.js`: ./node_modules/.bin/jsdoc yourJavaScriptFile.js If you installed JSDoc globally, run the `jsdoc` command: jsdoc yourJavaScriptFile.js By default, the generated documentation is saved in a directory named `out`. You can use the `--destination` (`-d`) option to specify another directory. Run `jsdoc --help` for a complete list of command-line options.",
+    "tags": [
+      "api",
+      "docs",
+      "documentation",
+      "javascript",
+      "jsdoc"
+    ],
+    "category": "coding",
+    "language": "JavaScript",
+    "stars": 15475,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T03:13:03.301245+00:00"
+  },
+  {
+    "name": "FlareSolverr/FlareSolverr",
+    "link": "https://github.com/FlareSolverr/FlareSolverr",
+    "installing": [
+      "docker run -d \\",
+      "docker run -d --name=flaresolverr -p 127.0.0.1:8191:8191 -e LOG_LEVEL=info --restart unless-stopped ghcr.io/flaresolverr/flaresolverr:latest",
+      "pip install -r requirements.txt",
+      "npm install"
+    ],
+    "description": "Problem: Proxy server to bypass Cloudflare protection\n\nMain modules: Top-level directories and files: CHANGELOG.md, Dockerfile, LICENSE, README.md, SECURITY.md, docker-compose.yml, flaresolverr.service, html_samples, package.json, requirements.txt, resources, src, test-requirements.txt\n\nUsage: Example Bash request: ```bash curl -L -X POST 'http://localhost:8191/v1' \\ -H 'Content-Type: application/json' \\ --data-raw '{ \"cmd\": \"request.get\", \"url\": \"http://www.google.com/\", \"maxTimeout\": 60000 }' ``` Example Python request: ```py import requests url = \"http://localhost:8191/v1\" headers = {\"Content-Type\": \"application/json\"} data = { \"cmd\": \"request.get\", \"url\": \"http://www.google.com/\", \"maxTimeout\": 60000 } response = requests.post(url, headers=headers, json=data) print(response.text) ``` Example PowerShell request: ```ps1 $body = @{ cmd = \"request.get\" url = \"http://www.google.com/\" maxTimeout = 60000 } | ConvertTo-Json irm -UseBasicParsing 'http://localhost:8191/v1' -Headers @{\"Content-Type\"=\"application/json\"} -Method Post -Body $body ```",
+    "tags": [
+      "api",
+      "chrome",
+      "chromium",
+      "cloudflare",
+      "docker",
+      "hacktoberfest",
+      "proxy",
+      "puppeteer",
+      "rest",
+      "server"
+    ],
+    "category": "coding",
+    "language": "Python",
+    "stars": 16354,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T03:13:01.754753+00:00"
+  },
+  {
+    "name": "scalar/scalar",
+    "link": "https://github.com/scalar/scalar",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: [](https://github.com/scalar/scalar/actions/workflows/main.yml) [](https://github.com/scalar/scalar/graphs/contributors) [](https://github.com/scalar/scalar/blob/main/LICENSE) [](https://x.com/scalar) [](https://discord.gg/scalar) Scalar\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CITATION.cff, CLAUDE.md, CODEOWNERS, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, README.md, RELEASE.md, SECURITY.md, biome.json, documentation, eslint.config.mjs, examples, integrations, knip.jsonc, lefthook.yml, oss-pledge.json, package.json, packages, patches, pnpm-lock.yaml, pnpm-workspace.yaml, projects\n\nUsage: Install with: npm install",
+    "tags": [
+      "api",
+      "api-client",
+      "docs",
+      "http-client",
+      "openapi",
+      "openapi3",
+      "reference",
+      "rest-api",
+      "swagger",
+      "vue"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 16476,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-11-30T03:13:00.206922+00:00"
+  },
+  {
     "name": "rmyndharis/OpenWA",
     "link": "https://github.com/rmyndharis/OpenWA",
     "installing": [

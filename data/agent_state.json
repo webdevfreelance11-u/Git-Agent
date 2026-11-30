@@ -119,19 +119,28 @@
     "https://github.com/wwebjs/whatsapp-web.js",
     "https://github.com/mswjs/msw",
     "https://github.com/JoeanAmier/TikTokDownloader",
-    "https://github.com/rmyndharis/OpenWA"
+    "https://github.com/rmyndharis/OpenWA",
+    "https://github.com/scalar/scalar",
+    "https://github.com/FlareSolverr/FlareSolverr",
+    "https://github.com/jsdoc/jsdoc",
+    "https://github.com/gotenberg/gotenberg",
+    "https://github.com/xszyou/Fay",
+    "https://github.com/langchain-ai/langchain",
+    "https://github.com/langchain-ai/langgraph",
+    "https://github.com/langchain-ai/deepagents"
   ],
-  "last_run": "2026-11-29T20:50:08.093101+00:00",
-  "last_run_id": "run-e6c400b4c94e",
+  "last_run": "2026-11-30T03:13:11.359353+00:00",
+  "last_run_id": "run-a8aa8cc21d4a",
   "last_counts": {
     "saved": 8,
-    "skipped": 120,
+    "skipped": 128,
     "failed": 22,
     "run": 8,
     "day": 8,
     "per_category": {
-      "coding": 8
+      "coding": 4,
+      "ai": 4
     }
   },
-  "runs": 15
+  "runs": 16
 }
