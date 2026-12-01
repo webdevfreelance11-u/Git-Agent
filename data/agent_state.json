@@ -167,21 +167,27 @@
     "https://github.com/deepchem/deepchem",
     "https://github.com/NVIDIA/physicsnemo",
     "https://github.com/NVIDIAGameWorks/kaolin",
-    "https://github.com/facebookresearch/pytorchvideo"
+    "https://github.com/facebookresearch/pytorchvideo",
+    "https://github.com/shenweichen/DeepCTR",
+    "https://github.com/open-mmlab/mmengine",
+    "https://github.com/pyt-team/TopoModelX",
+    "https://github.com/openvinotoolkit/open_model_zoo",
+    "https://github.com/aleximmer/Laplace",
+    "https://github.com/aeon-toolkit/aeon",
+    "https://github.com/hpcaitech/ColossalAI",
+    "https://github.com/datalab-to/marker"
   ],
-  "last_run": "2026-12-01T03:59:26.134551+00:00",
-  "last_run_id": "run-999bec7612c1",
+  "last_run": "2026-12-01T05:44:10.468801+00:00",
+  "last_run_id": "run-6af096d2ce84",
   "last_counts": {
     "saved": 8,
-    "skipped": 167,
+    "skipped": 175,
     "failed": 35,
     "run": 8,
     "day": 8,
     "per_category": {
-      "design": 1,
-      "coding": 1,
-      "ai": 6
+      "ai": 8
     }
   },
-  "runs": 21
+  "runs": 22
 }

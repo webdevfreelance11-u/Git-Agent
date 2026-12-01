@@ -1,5 +1,238 @@
 [
   {
+    "name": "datalab-to/marker",
+    "link": "https://github.com/datalab-to/marker",
+    "installing": [
+      "pip install marker-pdf",
+      "pip install marker-pdf[full]",
+      "brew install llama.cpp     # macOS",
+      "pip install -U uvicorn fastapi python-multipart",
+      "pip install ."
+    ],
+    "description": "Problem: Datalab State of the Art models for Document Intelligence\n\nMain modules: Top-level directories and files: CLA.md, LICENSE, MODEL_LICENSE, README.md, benchmarks, convert.py, convert_single.py, data, examples, marker, marker_app.py, marker_server.py, pyproject.toml, pytest.ini, signatures, static, tests, uv.lock\n\nUsage: | PDF | File type | Markdown | JSON | |-----|-----------|------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------| | [Think Python](https://greenteapress.com/thinkpython/thinkpython.pdf) | Textbook | [View](https://github.com/datalab-to/marker/blob/master/data/examples/markdown/thinkpython/thinkpython.md) | [View](https://github.com/datalab-to/marker/blob/master/data/examples/json/thinkpython.json) | | [Switch Transformers](https://arxiv.org/pdf/2101.03961.pdf) | arXiv paper | [View](https://github.com/datalab-to/marker/blob/master/data/examples/markdown/switch_transformers/switch_trans.md) | [View](https://github.com/datalab-to/marker/blob/master/data/examples/json/switch_trans.json) | | [Multi-column CNN](https://arxiv.org/pdf/1804.07821.pdf) | arXiv paper | [View](https://github.com/datalab-to/marker/blob/master/data/examples/markdown/multicolcnn/multicolcnn.md) | [View](https://github.com/datalab-to/marker/blob/master/data/examples/json/multicolcnn.json) |",
+    "tags": [
+      "deep-learning",
+      "document-conversion",
+      "document-parsing",
+      "docx",
+      "epub",
+      "llm",
+      "markdown",
+      "ocr",
+      "pdf",
+      "pdf-converter"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 41141,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T05:44:10.458564+00:00"
+  },
+  {
+    "name": "hpcaitech/ColossalAI",
+    "link": "https://github.com/hpcaitech/ColossalAI",
+    "installing": [
+      "pip install colossalai",
+      "pip install colossalai-nightly",
+      "git clone https://github.com/hpcaitech/ColossalAI.git",
+      "pip install .",
+      "docker build -t colossalai ./docker",
+      "docker run -ti --gpus all --rm --ipc=host colossalai bash"
+    ],
+    "description": "Problem: Prof. James Demmel (UC Berkeley): Colossal-AI makes training AI models efficient, easy, and scalable. ( back to top )\n\nMain modules: Colossal-AI provides a collection of parallel components for you. We aim to support you to write your distributed deep learning models just like how you write your model on your laptop. We provide user-friendly tools to kickstart distributed training and inference in a few lines. - Parallelism strategies - Data Parallelism - Pipeline Parallelism - 1D, [2D](https://arxiv.org/abs/2104.05343), [2.5D](https://arxiv.org/abs/2105.14500), [3D](https://arxiv.org/abs/2105.14450) Tensor Parallelism - [Sequence Parallelism](https://arxiv.org/abs/2105.13120) - [Zero Redundancy Optimizer (ZeRO)](https://arxiv.org/abs/1910.02054) - [Auto-Parallelism](https://arxiv.org/abs/2302.02599) - Heterogeneous Memory Management - [PatrickStar](https://arxiv.org/abs/2108.05818) - Friendly Usage - Parallelism based on the configuration file ( back to top )\n\nUsage: Requirements: - 2.2 = 3.10 and = 11.0 - [NVIDIA GPU Compute Capability](https://developer.nvidia.com/cuda-gpus) >= 7.0 (V100/RTX20 and higher) - Linux OS If you encounter any problem with installation, you may want to raise an [issue](https://github.com/hpcaitech/ColossalAI/issues/new/choose) in this repository.",
+    "tags": [
+      "ai",
+      "big-model",
+      "data-parallelism",
+      "deep-learning",
+      "distributed-computing",
+      "foundation-models",
+      "heterogeneous-training",
+      "hpc",
+      "inference",
+      "large-scale"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 41427,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T05:44:08.476952+00:00"
+  },
+  {
+    "name": "aeon-toolkit/aeon",
+    "link": "https://github.com/aeon-toolkit/aeon",
+    "installing": [
+      "pip install aeon",
+      "pip install aeon[all_extras]",
+      "pip install ."
+    ],
+    "description": "Problem: Time series machine learning, built by the researchers behind the algorithms. `aeon` is a scikit-learn compatible Python library for learning from time series. It covers classification, regression, clustering, forecasting, anomaly detection, distances, segmentation, similarity search, transformations and benchmarking. Many implementations in `aeon` are contributed and maintained by the researchers who developed the original methods. These include state-of-the-art models for forecasting, classification, regression, and clustering, including deep learning approaches. [Documentation](https://www.aeon-toolkit.org/) · [Examples](https://www.aeon-toolkit.org/en/stable/examples.html) · [API reference](https://www.aeon-toolkit.org/en/stable/api_reference.html) · [Getting started](https://www.aeon-toolkit.org/en/stable/getting_started.html) · [Discussions](https://github.com/aeon-toolkit/aeon/discussions) · [Discord](https://discord.gg/D6rzqHGKRJ) > 📄 Published in the **Journal of Machine Learning Research** (2024) — > [aeon: a Python Toolkit for Learning from Time Series](http://jmlr.org/papers/v25/23-1444.html) | Overview | | |-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------\n\nMain modules: Top-level directories and files: AGENTS.md, AI_POLICY.md, CHANGELOG.md, CITATION.cff, CODEOWNERS, CODE_OF_CONDUCT.md, CONTRIBUTING.md, CONTRIBUTORS.md, GOVERNANCE.md, LICENSE, MANIFEST.in, README.md, aeon, conftest.py, docs, examples, pyproject.toml\n\nUsage: `aeon` is developed in close contact with the time series research community. Many of its algorithms are contributed or maintained by their original authors, and the same team behind `aeon` runs the [benchmarks](https://timeseriesclassification.com/) that the field uses to evaluate new methods. That means: - **Faithful implementations.** Algorithms reflect what the papers actually describe. - **State of the art, sooner.** New methods often land in `aeon` alongside publication. - **Evidence-based defaults.** What's included — and what's recommended — is grounded in published comparative studies. A selection of algorithms available in `aeon` written by `aeon` core developers or contributors: | Method | Reference | Task | |-----------------------|-------------------------------------------------------------------------------------------|------------------------| | **InceptionTime** | [Ismail-Fawaz et al., 2020](https://link.springer.com/article/10.1007/s10618-020-00710-y) | Classification | | **Hydra-MultiRocket** | [Dempster et al., 2023](https://link.springer.com/article/10.1007/s10618-023-00939-3) | Classification | | **HIVE-COTEv2.0** | [Middlehurst et al., 2021](https://link.springer.com/article/10.1007/s10994-021-06057-9) | Classification | | **SETAR-Tree** | [Godahewa et al., 2023](https://link.springer.com/article/10.1007/s10994-023-06316-x) | Forecasting | | **KASBA** | [Holder et al., 2026](https://link.springer.com/article/10.1007/s10618-026-01189-9) | Clustering | | **CLASP** | [Ermshaus et al., 2023](https://link.springer.com/article/10.1007/s10618-023-00923-x) | Segmentation | | **DrCIF** | [Guijo-Rubio et al., 2024](https://link.springer.com/article/10.1007/s10618-024-01027-w) | Regression | | **TDE** | [Guijo-Rubio et al., 2025](https://ieeexplore.ieee.org/",
+    "tags": [
+      "aeon",
+      "ai",
+      "artificial-intelligence",
+      "data-mining",
+      "data-science",
+      "deep-learning",
+      "forecasting",
+      "machine-learning",
+      "neural-network",
+      "scikit-learn"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1486,
+    "license": "BSD-3-Clause",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T05:44:06.622565+00:00"
+  },
+  {
+    "name": "aleximmer/Laplace",
+    "link": "https://github.com/aleximmer/Laplace",
+    "installing": [
+      "pip install laplace-torch",
+      "pip install -e .",
+      "pip install \"laplace-torch[asdl]\"      # AsdlGGN, AsdlEF, AsdlHessian",
+      "pip install \"laplace-torch[backpack]\"  # BackPackGGN, BackPackEF",
+      "pip install \"laplace-torch[all]\"       # both",
+      "pip install git+https://git@github.com/wiseodd/asdl@asdfghjkl",
+      "pip install ."
+    ],
+    "description": "Problem: [📖 Documentation \\& API reference](https://aleximmer.github.io/Laplace) The `laplace` package facilitates the application of Laplace approximations for entire neural networks, subnetworks of neural networks, or just their last layer. The package enables posterior approximations, marginal-likelihood estimation, and various posterior predictive computations. It includes both weight-space and function-space Laplace approximations. There is also a corresponding paper, [_Laplace Redux — Effortless Bayesian Deep Learning_](https://arxiv.org/abs/2106.14806), which introduces the library, provides an introduction to the Laplace approximation, reviews its use in deep learning, and empirically demonstrates its versatility and competitiveness. Please consider referring to the paper when using our library: ```bibtex @inproceedings{laplace2021, title={Laplace Redux--Effortless {B}ayesian Deep Learning}, author={Erik Daxberger and Agustinus Kristiadi and Alexander Immer and Runa Eschenhagen and Matthias Bauer and Philipp Hennig}, booktitle={{N}eur{IPS}}, year={2021} } ``` The [code](https://github.com/runame/laplace-redux) to reproduce the experiments in the paper is also publicly available; it provides examples of how to use our library for predictive uncertainty quantification, model selection, and continual learning. > [!IMPORTANT] > As a user, one should not expect Laplace to work automatically. > That is, one should experiment with different Laplace's options > (hessian_factorization, prior precision tuning method, predictive method, backend, > etc!). Try looking at various papers that use Laplace for references on how to > set all those options depending on the applications/problems at hand.\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, LICENSE.txt, README.md, docs, examples, laplace, logo, makefile, mkdocs.yml, mkdocs_hooks.py, pyproject.toml, tests, uv.lock\n\nUsage: To install laplace with `pip`, run the following: ```bash pip install laplace-torch ``` To use changes in this repository before they appear in a published release, clone the repository and install it from the checkout: ```bash pip install -e . ``` The default backend, Curvlinops, is always installed. The ASDL and BackPACK backends are optional extras: ```bash pip install \"laplace-torch[asdl]\" # AsdlGGN, AsdlEF, AsdlHessian pip install \"laplace-torch[backpack]\" # BackPackGGN, BackPackEF pip install \"laplace-torch[all]\" # both ``` Extras can be combined, e.g. `pip install \"laplace-torch[asdl,backpack]\"`. Curvlinops currently depends on BackPACK, so a plain install still pulls it in. The old `asdfghjkl` backend, which `LowRankLaplace` needs, is not on PyPI. Install it via: ```bash pip install git+https://git@github.com/wiseodd/asdl@asdfghjkl ```",
+    "tags": [
+      "approximate-bayesian-inference",
+      "deep-learning",
+      "laplace-approximation",
+      "neural-network"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 555,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T05:44:04.804107+00:00"
+  },
+  {
+    "name": "openvinotoolkit/open_model_zoo",
+    "link": "https://github.com/openvinotoolkit/open_model_zoo",
+    "installing": [],
+    "description": "Problem: Pre-trained Deep Learning models and demos (high quality and extremely fast)\n\nMain modules: * [Intel Pre-Trained Models](models/intel/index.md) * [Public Pre-Trained Models](models/public/index.md) * [Model Downloader](tools/model_tools/README.md) and other automation tools * [Demos](demos/README.md) that demonstrate models usage with OpenVINO™ Toolkit * [Accuracy Checker](tools/accuracy_checker/README.md) tool for models accuracy validation\n\nUsage: * [Open Visual Cloud](https://www.intel.com/content/www/us/en/developer/articles/technical/open-visual-cloud.html) * [Tutorial: Running AD Insertion on Public Cloud](https://github.com/OpenVisualCloud/Ad-Insertion-Sample/wiki/Tutorial:-Running-AD-Insertion-on-Public-Cloud) * [GitHub Repo for Ad Insertion Sample](https://github.com/OpenVisualCloud/Ad-Insertion-Sample) * [OpenVINO for Smart City](https://github.com/incluit/OpenVino-For-SmartCity) * [OpenVINO Driver Behavior](https://github.com/incluit/OpenVino-Driver-Behaviour) * [OpenVINO Python\\* Notebooks](https://github.com/openvinotoolkit/openvino_notebooks/blob/main/README.md)",
+    "tags": [
+      "caffemodel",
+      "cnn-model",
+      "deep-learning-models",
+      "demo",
+      "inference",
+      "model",
+      "model-zoo",
+      "models",
+      "onnx-models",
+      "openvino"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 4445,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T05:44:02.313176+00:00"
+  },
+  {
+    "name": "pyt-team/TopoModelX",
+    "link": "https://github.com/pyt-team/TopoModelX",
+    "installing": [
+      "pip install topomodelx",
+      "pip install torch==2.0.1 --extra-index-url https://download.pytorch.org/whl/${CUDA}",
+      "pip install torch-scatter torch-sparse -f https://data.pyg.org/whl/torch-2.0.1+${CUDA}.html",
+      "pip install torch-cluster -f https://data.pyg.org/whl/torch-2.0.0+${CUDA}.html",
+      "git clone git@github.com:pyt-team/TopoModelX.git",
+      "pip install -e '.[all]'",
+      "pip install ."
+    ],
+    "description": "Problem: Building Topological Neural Networks for Topological Deep Learning Contributing to TMX • References [](https://github.com/pyt-team/torch_topo/actions/workflows/test_codebase.yml) [](https://github.com/pyt-team/torch_topo/actions/workflows/test_tutorials.yml) [](https://github.com/pyt-team/torch_topo/actions/workflows/lint.yml) [](https://app.codecov.io/gh/pyt-team/TopoModelX) [](https://pyt-team.github.io/topomodelx/index.html) [](https://www.python.org/) [](https://github.com/pyt-team/TopoNetX/blob/main/LICENSE) [](https://doi.org/10.5281/zenodo.7958513) `TopoModelX` (TMX) is a Python module for topological deep learning. It offers simple and efficient tools to implement topological neural networks for science and engineering. `TopoModelX` is a part of [TopoX](https://pyt-team.github.io/). _**Note:** TMX is still under development._\n\nMain modules: laplacian_down = from_sparse(karate_club_complex.down_laplacian_matrix(rank=1)) laplacian_up = from_sparse(karate_club_complex.up_laplacian_matrix(rank=1)) incidence_0_1 = from_sparse(karate_club_complex.incidence_matrix(rank=1)) x_0 = torch.tensor(np.stack(list(karate_club_complex.get_simplex_attributes(\"node_feat\").values()))) x_1 = torch.tensor(np.stack(list(karate_club_complex.get_simplex_attributes(\"edge_feat\").values()))) x = x_1 + torch.sparse.mm(incidence_0_1.T, x_0)\n\nUsage: `TopoModelX` is available on PyPI and can be installed using `pip`. Run the following command: ```bash pip install topomodelx ``` Then install torch, torch-scatter, torch-sparse with or without CUDA depending on your needs. ```bash pip install torch==2.0.1 --extra-index-url https://download.pytorch.org/whl/${CUDA} pip install torch-scatter torch-sparse -f https://data.pyg.org/whl/torch-2.0.1+${CUDA}.html pip install torch-cluster -f https://data.pyg.org/whl/torch-2.0.0+${CUDA}.html ``` where `${CUDA}` should be replaced by either `cpu`, `cu102`, `cu113`, or `cu115` depending on your PyTorch installation (`torch.version.cuda`).",
+    "tags": [
+      "cell-complex-networks",
+      "cell-complex-neural-networks",
+      "cell-neural-networks",
+      "cellular-message-passing",
+      "cw-complex",
+      "cw-networks",
+      "cxn",
+      "graph-neural-networks",
+      "higher-order-message-passing",
+      "higher-order-models"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 351,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T05:44:00.122131+00:00"
+  },
+  {
+    "name": "open-mmlab/mmengine",
+    "link": "https://github.com/open-mmlab/mmengine",
+    "installing": [
+      "pip install -U openmim",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: &nbsp; OpenMMLab website HOT &nbsp;&nbsp;&nbsp;&nbsp; OpenMMLab platform TRY IT OUT &nbsp; [](https://pypi.org/project/mmengine/) [](#installation) [](https://pypi.org/project/mmengine) [](https://github.com/open-mmlab/mmengine/blob/main/LICENSE) [Introduction](#introduction) | [Installation](#installation) | [Get Started](#get-started) | [📘Documentation](https://mmengine.readthedocs.io/en/latest/) | [🤔Reporting Issues](https://github.com/open-mmlab/mmengine/issues/new/choose) English | [简体中文](README_zh-CN.md)\n\nMain modules: Top-level directories and files: CITATION.cff, CONTRIBUTING.md, CONTRIBUTING_zh-CN.md, LICENSE, MANIFEST.in, README.md, README_zh-CN.md, docker, docs, examples, mmengine, pytest.ini, requirements, requirements.txt, setup.cfg, setup.py, tests\n\nUsage: Supported PyTorch Versions | MMEngine | PyTorch | Python | | ------------------ | ------------ | -------------- | | main | >=1.6 \\ =3.8, \\ =0.9.0, \\ =1.6 \\ =3.8, \\ Before installing MMEngine, please ensure that PyTorch has been successfully installed following the [official guide](https://pytorch.org/get-started/locally/). Install MMEngine ```bash pip install -U openmim mim install mmengine ``` Verify the installation ```bash python -c 'from mmengine.utils.dl_utils import collect_env;print(collect_env())' ```",
+    "tags": [
+      "ai",
+      "computer-vision",
+      "deep-learning",
+      "machine-learning",
+      "python",
+      "pytorch"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1503,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T05:43:58.191214+00:00"
+  },
+  {
+    "name": "shenweichen/DeepCTR",
+    "link": "https://github.com/shenweichen/DeepCTR",
+    "installing": [
+      "pip install tensorflow",
+      "pip install deepctr",
+      "pip install ."
+    ],
+    "description": "Problem: Easy-to-use,Modular and Extendible package of deep-learning based CTR models .\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, deepctr, docs, examples, setup.cfg, setup.py, tests\n\nUsage: DeepCTR does not pin or install TensorFlow for you. Install a TensorFlow build that matches your Python, NumPy, CPU/GPU, and operating system first, then install DeepCTR: ```bash pip install tensorflow pip install deepctr ``` For Python `>=3.9`, DeepCTR allows modern `h5py` releases with `h5py>=3.7.0`. If TensorFlow reports a NumPy conflict, follow the TensorFlow requirement for your selected TensorFlow release, for example using `numpy<2` when required by TensorFlow. Use public `tensorflow.keras` APIs in your own code and examples. Avoid mixing `tensorflow.python.keras` with `tensorflow.keras`, because `tensorflow.python.*` is private TensorFlow API and can break model serialization or optimizer/metric loading across TensorFlow versions. Some related projects: - DeepMatch: https://github.com/shenweichen/DeepMatch - DeepCTR-Torch: https://github.com/shenweichen/DeepCTR-Torch Let's [**Get Started!**](https://deepctr-doc.readthedocs.io/en/latest/Quick-Start.html)([Chinese Introduction](https://zhuanlan.zhihu.com/p/53231955)) and [welcome to join us!](./CONTRIBUTING.md)",
+    "tags": [
+      "autoint",
+      "click-through-rate",
+      "ctr",
+      "deep-learning",
+      "deepcross",
+      "deepfm",
+      "deepinterestevolutionnetwork",
+      "deepinterestnetwork",
+      "dien",
+      "din"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 8050,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T05:43:56.477505+00:00"
+  },
+  {
     "name": "facebookresearch/pytorchvideo",
     "link": "https://github.com/facebookresearch/pytorchvideo",
     "installing": [
