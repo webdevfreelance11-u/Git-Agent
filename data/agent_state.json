@@ -159,22 +159,29 @@
     "https://github.com/vercel-labs/marketing-team-eve-template",
     "https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool",
     "https://github.com/proxy-intell/facebook-ads-library-mcp",
-    "https://github.com/shadcn-ui/ui"
+    "https://github.com/shadcn-ui/ui",
+    "https://github.com/shadcn-ui/lint",
+    "https://github.com/shadcn-ui/chatbot-template",
+    "https://github.com/catalyst-team/catalyst",
+    "https://github.com/apple/axlearn",
+    "https://github.com/deepchem/deepchem",
+    "https://github.com/NVIDIA/physicsnemo",
+    "https://github.com/NVIDIAGameWorks/kaolin",
+    "https://github.com/facebookresearch/pytorchvideo"
   ],
-  "last_run": "2026-11-30T15:02:15.066446+00:00",
-  "last_run_id": "run-7f09fa4e493c",
+  "last_run": "2026-12-01T03:59:26.134551+00:00",
+  "last_run_id": "run-999bec7612c1",
   "last_counts": {
     "saved": 8,
-    "skipped": 159,
-    "failed": 30,
+    "skipped": 167,
+    "failed": 35,
     "run": 8,
     "day": 8,
     "per_category": {
-      "design": 2,
-      "marketing": 4,
+      "design": 1,
       "coding": 1,
-      "ai": 1
+      "ai": 6
     }
   },
-  "runs": 20
+  "runs": 21
 }

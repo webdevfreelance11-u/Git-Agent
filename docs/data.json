@@ -1,5 +1,212 @@
 [
   {
+    "name": "facebookresearch/pytorchvideo",
+    "link": "https://github.com/facebookresearch/pytorchvideo",
+    "installing": [
+      "pip install pytorchvideo",
+      "pip install ."
+    ],
+    "description": "Problem: A deep learning library for video understanding research. Check the website for more information. | | |:-------------------------------:|:--------------------------------------------------:| | A PyTorchVideo-accelerated X3D model running on a Samsung Galaxy S10 phone. The model runs ~8x faster than real time, requiring roughly 130 ms to process one second of video.| A PyTorchVideo-based SlowFast model performing video action detection.|\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, INSTALL.md, LICENSE, MANIFEST.in, README.md, dev, docs, hubconf.py, projects, pytorchvideo, pytorchvideo_trainer, setup.cfg, setup.py, tests, tutorials, website\n\nUsage: Install PyTorchVideo inside a conda environment(Python >=3.7) with ```shell pip install pytorchvideo ``` For detailed instructions please refer to [INSTALL.md](INSTALL.md).",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 3570,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T03:59:26.124466+00:00"
+  },
+  {
+    "name": "NVIDIAGameWorks/kaolin",
+    "link": "https://github.com/NVIDIAGameWorks/kaolin",
+    "installing": [
+      "pip install kaolin==0.18.0 -f https://nvidia-kaolin.s3.us-east-2.amazonaws.com/torch-{TORCH_VERSION}_cu{CUDA_VERSION}.html",
+      "pip install kaolin==0.18.0 -f https://nvidia-kaolin.s3.us-east-2.amazonaws.com/torch-2.8.0_cu128.html",
+      "pip install .",
+      "npm install"
+    ],
+    "description": "Problem: A PyTorch Library for Accelerating 3D Deep Learning Research\n\nMain modules: **Physics (Simplicits)** Simulate meshes, splats, and point clouds with collisions. Warp-accelerated, representation-agnostic. [Docs](https://kaolin.readthedocs.io/en/latest/notes/simplicits.html) · [Mesh](examples/tutorial/physics/simplicits_mesh.ipynb) · [Splat](examples/tutorial/physics/simplicits_gaussians_splatting.ipynb) · [3DGRUT](examples/tutorial/physics/simulatable_3dgrut.ipynb) **3D Gaussian Splats** `GaussianSplatModel`, PLY/USD I/O, densification, gsplat camera converters. [Tutorial](examples/tutorial/working_with_gaussians.ipynb) · [Simulate](examples/tutorial/physics/simplicits_gaussians_splatting.ipynb) · [Interactive viz](examples/tutorial/nerfstudio_gsplat_interactive_visualizer.ipynb) **Differentiable Rendering** DIB-R, nvdiffrast, `easy_render` PBR, spherical harmonics and spherical gaussians lighting. [Docs](https://kaolin.readthedocs.io/en/latest/notes/diff_render.html) · [DIB-R](examples/tutorial/dibr_tutorial.ipynb) · [Easy render](examples/tutorial/easy_mesh_render.ipynb) · [Camera](examples/tutorial/camera_and_rasterization.ipynb) · [Lighting](https://kaolin.readthedocs.io/en/latest/notes/differentiable_lighting.html) **Structured Point Clouds** GPU octree acceleration structure with ray tracing and feature grids. [Docs](https://kaolin.readthedocs.io/en/latest/notes/spc_summary.html) · [Tutorial](examples/tutorial/understanding_spcs_tutorial.ipynb) · [API](https://kaolin.readthedocs.io/en/latest/modules/kaolin.ops.spc.html) **USD Pipeline** Import/export meshes, point clouds, gaussians, and physics materials with Kaolin's custom schema. [API](https://kaolin.readthedocs.io/en/latest/modules/kaolin.io.usd.html) · [Checkpoints](https://kaolin.readthedocs.io/en/latest/notes/checkpoints.html) · [GLTF viz](examples/tutorial/gltf_viz.ipynb) **Visualiz\n\nUsage: Starting with v0.12.0, Kaolin supports installation with pre-built wheels: ```bash",
+    "tags": [
+      "3d-deep-learning",
+      "artificial-intelligence",
+      "camera-api",
+      "cuda",
+      "differentiable-lighting",
+      "differentiable-rendering",
+      "gaussian-splatting",
+      "interactive-visualizations",
+      "neural-networks",
+      "nvidia-warp"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 5204,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T03:59:22.707730+00:00"
+  },
+  {
+    "name": "NVIDIA/physicsnemo",
+    "link": "https://github.com/NVIDIA/physicsnemo",
+    "installing": [
+      "pip install \"nvidia-physicsnemo[cu13]\"",
+      "pip install \"nvidia-physicsnemo[cu12]\" \\",
+      "pip install nvidia-physicsnemo",
+      "pip install \"nvidia-physicsnemo[cu13,gnns]\"",
+      "git clone https://github.com/NVIDIA/physicsnemo.git",
+      "uv sync --extra cu13",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: NVIDIA PhysicsNeMo Build, train, and scale physics AI models with PyTorch. Documentation · Examples · Models · Blog · Discussions · Contributing NVIDIA PhysicsNeMo is an open-source PyTorch framework for physics machine learning (physics ML), scientific machine learning (SciML), and AI for science and engineering. It provides reusable library components and end-to-end training recipes. ```bash pip install \"nvidia-physicsnemo[cu13]\" ``` For CUDA 12, a basic install, optional features, or source setup, refer to [installation options](#installation-options).\n\nMain modules: Top-level directories and files: CHANGELOG.md, CITATION.cff, CODE_OF_CONDUCT.md, CODING_STANDARDS, CONTRIBUTING.md, Dockerfile, FAQ.md, LICENSE.txt, Makefile, README.md, SECURITY.md, THIRD_PARTY_NOTICES.md, asv.conf.json, benchmarks, codecov.yml, deps, docker, docs, examples, greptile.json, physicsnemo, pyproject.toml, skills, sonar-project.properties, test\n\nUsage: Refer to [`pyproject.toml`](https://github.com/NVIDIA/physicsnemo/blob/main/pyproject.toml) for currently supported Python versions, optional dependency groups, and exact dependency constraints. The command at the top of this README selects the CUDA 13 backend. Use the CUDA 12 backend instead with: ```bash pip install \"nvidia-physicsnemo[cu12]\" \\ --extra-index-url https://download.pytorch.org/whl/cu129 ``` Specify the CUDA 12.9 PyTorch index because pip does not read the index settings in `pyproject.toml`. The CUDA 12 backend is Linux-only and uses PyTorch 2.13, the newest release with CUDA 12.9 wheels. For a basic installation that uses PyPI's default PyTorch distribution and does not install the CUDA-specific RAPIDS packages: ```bash pip install nvidia-physicsnemo ``` Optional features compose with either backend, for example: ```bash pip install \"nvidia-physicsnemo[cu13,gnns]\" ``` To work from a source checkout with [uv](https://docs.astral.sh/uv/): ```bash git clone https://github.com/NVIDIA/physicsnemo.git cd physicsnemo uv sync --extra cu13 ```",
+    "tags": [
+      "deep-learning",
+      "machine-learning",
+      "nvidia-gpu",
+      "nvidia-warp",
+      "physics",
+      "pytorch"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 3494,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T03:59:21.008795+00:00"
+  },
+  {
+    "name": "deepchem/deepchem",
+    "link": "https://github.com/deepchem/deepchem",
+    "installing": [
+      "pip install deepchem",
+      "conda install -c conda-forge deepchem",
+      "pip install deepchem[tensorflow]",
+      "pip install deepchem[torch]",
+      "pip install deepchem[jax]",
+      "pip install --pre deepchem",
+      "pip install ."
+    ],
+    "description": "Problem: ﻿# DeepChem [](https://anaconda.org/conda-forge/deepchem) [](https://pypi.org/project/deepchem/) [](https://deepchem.readthedocs.io/en/latest/?badge=latest) [](https://github.com/deepchem/deepchem/actions?query=workflow%3A%22Test+for+DeepChem+Core%22) [](https://github.com/deepchem/deepchem/actions?query=workflow%3A%22Test+for+documents%22) [](https://github.com/deepchem/deepchem/actions?query=workflow%3A%22Test+for+build+scripts%22) [](https://codecov.io/gh/deepchem/deepchem) [Website](https://deepchem.io/) | [Documentation](https://deepchem.readthedocs.io/en/latest/) | [Colab Tutorial](https://github.com/deepchem/deepchem/tree/master/examples/tutorials) | [Discussion Forum](https://forum.deepchem.io/) | [Discord](https://discord.gg/cGzwCdrUqS) | [Model Wishlist](https://github.com/deepchem/deepchem/issues/2680) | [Tutorial Wishlist](https://github.com/deepchem/deepchem/issues/2907) DeepChem aims to provide a high quality open-source toolchain that democratizes the use of deep-learning in drug discovery, materials science, quantum chemistry, and biology.\n\nMain modules: Top-level directories and files: CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, README.md, contrib, datasets, deepchem, docker, docs, examples, notes, requirements, scripts, setup.cfg, setup.py\n\nUsage: The DeepChem project maintains an extensive collection of [tutorials](https://github.com/deepchem/deepchem/tree/master/examples/tutorials). All tutorials are designed to be run on Google colab (or locally if you prefer). Tutorials are arranged in a suggested learning sequence which will take you from beginner to proficient at molecular machine learning and computational biology more broadly. After working through the tutorials, you can also go through other [examples](https://github.com/deepchem/deepchem/tree/master/examples). To apply `deepchem` to a new problem, try starting from one of the existing examples or tutorials and modifying it step by step to work with your new use-case. If you have questions or comments you can raise them on our [gitter](https://gitter.im/deepchem/Lobby).",
+    "tags": [
+      "biology",
+      "deep-learning",
+      "drug-discovery",
+      "hacktoberfest",
+      "materials-science",
+      "quantum-chemistry"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 7172,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T03:59:19.285923+00:00"
+  },
+  {
+    "name": "apple/axlearn",
+    "link": "https://github.com/apple/axlearn",
+    "installing": [
+      "pip install ."
+    ],
+    "description": "Problem: AXLearn is a library built on top of [JAX](https://jax.readthedocs.io/) and [XLA](https://www.tensorflow.org/xla) to support the development of large-scale deep learning models. AXLearn takes an object-oriented approach to the software engineering challenges that arise from building, iterating, and maintaining models. The configuration system of the library lets users compose models from reusable building blocks and integrate with other libraries such as [Flax](https://flax.readthedocs.io/) and [Hugging Face transformers](https://github.com/huggingface/transformers). AXLearn is built to scale. It supports the training of models with up to hundreds of billions of parameters across thousands of accelerators at high utilization. It is also designed to run on public clouds and provides tools to deploy and manage jobs and data. Built on top of [GSPMD](https://arxiv.org/abs/2105.04663), AXLearn adopts a global computation paradigm to allow users to describe computation on a virtual global computer rather than on a per-accelerator basis. AXLearn supports a wide range of applications, including natural language processing, computer vision, and speech recognition and contains baseline configurations for training state-of-the-art models. Please see [Concepts](docs/02-concepts.md) for more details on the core components and design of AXLearn, or [Getting Started](docs/01-start.md) if you want to get your hands dirty.\n\nMain modules: Top-level directories and files: ACKNOWLEDGEMENTS.md, BUILD.bazel, CHANGELOG.md, CODEOWNERS, CONTRIBUTING.md, Dockerfile, LICENSE, MODULE.bazel, README.md, axlearn, conftest.py, docs, gazelle_python.yaml, golden_config.bzl, pyproject.toml, requirements.in, requirements_lock.txt\n\nUsage: Install with: pip install .",
+    "tags": [
+      "deep-learning",
+      "jax"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 2387,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T03:59:17.540569+00:00"
+  },
+  {
+    "name": "catalyst-team/catalyst",
+    "link": "https://github.com/catalyst-team/catalyst",
+    "installing": [
+      "pip install -U catalyst",
+      "pip install catalyst[ml]         # installs ML-based Catalyst",
+      "pip install catalyst[cv]         # installs CV-based Catalyst",
+      "pip install git+https://github.com/catalyst-team/catalyst@master --upgrade",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: [](https://github.com/catalyst-team/catalyst) **Accelerated Deep Learning R&D** [](https://www.codefactor.io/repository/github/catalyst-team/catalyst) [](https://pypi.org/project/catalyst/) [](https://catalyst-team.github.io/catalyst/index.html) [](https://hub.docker.com/r/catalystteam/catalyst/tags) [](https://pepy.tech/project/catalyst) [](https://twitter.com/CatalystTeam) [](https://t.me/catalyst_team) [](https://join.slack.com/t/catalyst-team-devs/shared_invite/zt-d9miirnn-z86oKDzFMKlMG4fgFdZafw) [](https://github.com/catalyst-team/catalyst/graphs/contributors) [](https://github.com/catalyst-team/catalyst/workflows/catalyst/badge.svg?branch=master&event=push) [](https://github.com/catalyst-team/catalyst/workflows/catalyst/badge.svg?branch=master&event=push) [](https://github.com/catalyst-team/catalyst/workflows/catalyst/badge.svg?branch=master&event=push) [](https://github.com/catalyst-team/catalyst/workflows/catalyst/badge.svg?branch=master&event=push) [](https://github.com/catalyst-team/catalyst/workflows/catalyst/badge.svg?branch=master&event=push) [](https://github.com/catalyst-team/catalyst/workflows/catalyst/badge.svg?branch=master&event=push) Catalyst is a PyTorch framework for Deep Learning Research and Development. It focuses on reproducibility, rapid experimentation, and codebase reuse so you can create something new rather than write yet another train loop. Break the cycle – use the Catalyst! - [Project Manifest](https://github.com/catalyst-team/catalyst/blob/master/MANIFEST.md) - [Framework architecture](https://miro.com/app/board/o9J_lxBO-2k=/) - [Catalyst at AI Landscape](https://landscape.lfai.foundation/selected=catalyst) - Part of the [PyTorch Ecosystem](https://pytorch.org/ecosystem/) Catalyst at PyTorch Ecosystem Day 2021 [](https://github.com/cat\n\nMain modules: Top-level directories and files: CHANGELOG.md, CITATION, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, MANIFEST.md, Makefile, README.md, bin, catalyst, docker, docs, examples, pyproject.toml, requirements, setup.cfg, setup.py, tests\n\nUsage: ```bash pip install -U catalyst ``` ```python import os from torch import nn, optim from torch.utils.data import DataLoader from catalyst import dl, utils from catalyst.contrib.datasets import MNIST model = nn.Sequential(nn.Flatten(), nn.Linear(28 * 28, 10)) criterion = nn.CrossEntropyLoss() optimizer = optim.Adam(model.parameters(), lr=0.02) loaders = { \"train\": DataLoader(MNIST(os.getcwd(), train=True), batch_size=32), \"valid\": DataLoader(MNIST(os.getcwd(), train=False), batch_size=32), } runner = dl.SupervisedRunner( input_key=\"features\", output_key=\"logits\", target_key=\"targets\", loss_key=\"loss\" )",
+    "tags": [
+      "computer-vision",
+      "deep-learning",
+      "distributed-computing",
+      "image-classification",
+      "image-processing",
+      "image-segmentation",
+      "information-retrieval",
+      "infrastructure",
+      "machine-learning",
+      "metric-learning"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 3389,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T03:59:15.605406+00:00"
+  },
+  {
+    "name": "shadcn-ui/chatbot-template",
+    "link": "https://github.com/shadcn-ui/chatbot-template",
+    "installing": [
+      "pnpm install",
+      "npm install"
+    ],
+    "description": "Problem: A minimal chatbot template built with Next.js, AI SDK, shadcn/ui, shadcn/react, shadcn/typeset. It runs on the Vercel AI Gateway.\n\nMain modules: - Streaming chat with markdown rendering and shadcn/typeset - Tool calling example - Web search via each provider's built-in search tool - Human-in-the-loop questionnaire. The model can ask clarifying questions, answered with the shadcn questionnaire component\n\nUsage: Install with: npm install",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 1215,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T03:59:08.033488+00:00"
+  },
+  {
+    "name": "shadcn-ui/lint",
+    "link": "https://github.com/shadcn-ui/lint",
+    "installing": [
+      "npm install -D @shadcn/lint eslint @typescript-eslint/parser",
+      "npm install -D @shadcn/lint oxlint",
+      "npm install -D @shadcn/lint eslint @typescript-eslint/parser vue-eslint-parser",
+      "npm install -D @shadcn/lint eslint @typescript-eslint/parser svelte-eslint-parser",
+      "npm install"
+    ],
+    "description": "Problem: A linter is [programmable](#programmable). You can write rules for your design system without changing your components. You define what’s allowed and what to use instead. Agents run your lint command to check their work. - **Ship the same components with different rules.** Each project can define its own contracts without changing the component code. - **Use components you don’t own.** Apply rules to components from third-party packages. No forks. No wrappers. - **Share rules across projects.** Keep a shared configuration for your design system and let projects add their own rules. Your components stay flexible. You decide how they should be used.\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, SETUP.md, docs, eslint.config.mjs, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, prettier.config.cjs\n\nUsage: Give your coding agent this prompt: ```text Read https://github.com/shadcn-ui/lint/blob/main/SETUP.md and set up @shadcn/lint in this project. ``` Once installed, [choose your rules](#rules) and configure what’s allowed in your design system. Prefer to configure it yourself? See [Get started](#get-started).",
+    "tags": [
+      "agents",
+      "ai",
+      "design",
+      "design-system",
+      "design-tools",
+      "shadcn",
+      "shadcn-ui",
+      "tailwindcss"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 3805,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T03:59:04.328153+00:00"
+  },
+  {
     "name": "shadcn-ui/ui",
     "link": "https://github.com/shadcn-ui/ui",
     "installing": [
