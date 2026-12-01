@@ -175,19 +175,29 @@
     "https://github.com/aleximmer/Laplace",
     "https://github.com/aeon-toolkit/aeon",
     "https://github.com/hpcaitech/ColossalAI",
-    "https://github.com/datalab-to/marker"
+    "https://github.com/datalab-to/marker",
+    "https://github.com/OpenClaudia/openclaudia-skills",
+    "https://github.com/huggingface/diffusers",
+    "https://github.com/JaidedAI/EasyOCR",
+    "https://github.com/HumanSignal/label-studio",
+    "https://github.com/deezer/spleeter",
+    "https://github.com/SYSTRAN/faster-whisper",
+    "https://github.com/huggingface/pytorch-image-models",
+    "https://github.com/huggingface/smolagents"
   ],
-  "last_run": "2026-12-01T05:44:10.468801+00:00",
-  "last_run_id": "run-6af096d2ce84",
+  "last_run": "2026-12-01T09:45:28.177782+00:00",
+  "last_run_id": "run-652e8ef3a0ea",
   "last_counts": {
     "saved": 8,
-    "skipped": 175,
+    "skipped": 182,
     "failed": 35,
     "run": 8,
     "day": 8,
     "per_category": {
-      "ai": 8
+      "marketing": 1,
+      "ai": 6,
+      "coding": 1
     }
   },
-  "runs": 22
+  "runs": 23
 }

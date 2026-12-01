@@ -1,5 +1,244 @@
 [
   {
+    "name": "huggingface/smolagents",
+    "link": "https://github.com/huggingface/smolagents",
+    "installing": [
+      "pip install \"smolagents[toolkit]\"",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: --> Agents that think in code! `smolagents` is a library that enables you to run powerful agents in a few lines of code. It offers: ✨ **Simplicity**: the logic for agents fits in ~1,000 lines of code (see [agents.py](https://github.com/huggingface/smolagents/blob/main/src/smolagents/agents.py)). We kept abstractions to their minimal shape above raw code! 🧑‍💻 **First-class support for Code Agents**. Our [`CodeAgent`](https://huggingface.co/docs/smolagents/reference/agents#smolagents.CodeAgent) writes its actions in code (as opposed to \"agents being used to write code\"). To make it secure, we support executing in sandboxed environments via [Blaxel](https://blaxel.ai), [E2B](https://e2b.dev/), [Modal](https://modal.com/), or Docker. 🤗 **Hub integrations**: you can [share/pull tools or agents to/from the Hub](https://huggingface.co/docs/smolagents/reference/tools#smolagents.Tool.from_hub) for instant sharing of the most efficient agents! 🌐 **Model-agnostic**: smolagents supports any LLM. It can be a local `transformers` or `ollama` model, one of [many providers on the Hub](https://huggingface.co/blog/inference-providers), or any model from OpenAI, Anthropic and many others via our [LiteLLM](https://www.litellm.ai/) integration. 👁️ **Modality-agnostic**: Agents support text, vision, video, even audio inputs! Cf [this tutorial](https://huggingface.co/docs/smolagents/examples/web_browser) for vision. 🛠️ **Tool-agnostic**: you can use tools from any [MCP server](https://huggingface.co/docs/smolagents/reference/tools#smolagents.ToolCollection.from_mcp), from [LangChain](https://huggingface.co/docs/smolagents/reference/tools#smolagents.Tool.from_langchain), you can even use a [Hub Space](https://huggingface.co/docs/smolagents/reference/tools#smolagents.Tool.from_space) as a tool.\n\nMain modules: Top-level directories and files: AGENTS.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, Makefile, README.md, SECURITY.md, docs, e2b.toml, examples, pyproject.toml, src, tests\n\nUsage: Install with: pip install .; make",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 30610,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T09:45:28.167239+00:00"
+  },
+  {
+    "name": "huggingface/pytorch-image-models",
+    "link": "https://github.com/huggingface/pytorch-image-models",
+    "installing": [
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: Py**T**orch **Im**age **M**odels (`timm`) is a collection of image models, layers, utilities, optimizers, schedulers, data-loaders / augmentations, and reference training / validation scripts that aim to pull together a wide variety of SOTA models with ability to reproduce ImageNet training results. The work of many others is present here. I've tried to make sure all source material is acknowledged via links to github, arxiv papers, etc in the README, documentation, and code docstrings. Please let me know if I missed anything.\n\nMain modules: Top-level directories and files: AGENTS.md, CITATION.cff, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, MANIFEST.in, README.md, UPGRADING.md, avg_checkpoints.py, benchmark.py, bulk_runner.py, class_weights.py, clean_checkpoint.py, convert, distributed_train.sh, hfdocs, hubconf.py, inference.py, legacy_distributed_train.sh, legacy_train.py, onnx_export.py, onnx_validate.py, pyproject.toml, requirements-dev.txt\n\nUsage: The official documentation can be found at https://huggingface.co/docs/hub/timm. Documentation contributions are welcome. [Getting Started with PyTorch Image Models (timm): A Practitioner’s Guide](https://towardsdatascience.com/getting-started-with-pytorch-image-models-timm-a-practitioners-guide-4e77b4bf9055-2/) by [Chris Hughes](https://github.com/Chris-hughes10) is an extensive blog post covering many aspects of `timm` in detail. [timmdocs](http://timm.fast.ai/) is an alternate set of documentation for `timm`. A big thanks to [Aman Arora](https://github.com/amaarora) for his efforts creating timmdocs. [paperswithcode](https://paperswithcode.com/lib/timm) is a good resource for browsing the models within `timm`.",
+    "tags": [
+      "augmix",
+      "convnext",
+      "distributed-training",
+      "efficientnet",
+      "image-classification",
+      "imagenet",
+      "maxvit",
+      "mixnet",
+      "mobile-deep-learning",
+      "mobilenet-v2"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 37317,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T09:45:26.067949+00:00"
+  },
+  {
+    "name": "SYSTRAN/faster-whisper",
+    "link": "https://github.com/SYSTRAN/faster-whisper",
+    "installing": [
+      "pip install nvidia-cublas-cu12 nvidia-cudnn-cu12==9.*",
+      "pip install faster-whisper",
+      "pip install --force-reinstall \"faster-whisper @ https://github.com/SYSTRAN/faster-whisper/archive/refs/heads/master.tar.gz\"",
+      "pip install --force-reinstall \"faster-whisper @ https://github.com/SYSTRAN/faster-whisper/archive/a4f1cc8f11433e454c3934442b5e1a4ed5e865c3.tar.gz\"",
+      "pip install \"transformers[torch]>=4.23\"",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: [](https://github.com/SYSTRAN/faster-whisper/actions?query=workflow%3ACI) [](https://badge.fury.io/py/faster-whisper)\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, MANIFEST.in, README.md, benchmark, docker, faster_whisper, requirements.conversion.txt, requirements.txt, setup.cfg, setup.py, tests\n\nUsage: On Linux these libraries can be installed with `pip`. Note that `LD_LIBRARY_PATH` must be set before launching Python. ```bash pip install nvidia-cublas-cu12 nvidia-cudnn-cu12==9.* export LD_LIBRARY_PATH=$(python3 -c 'import os, nvidia.cublas, nvidia.cudnn; print(os.path.dirname(nvidia.cublas.__path__[0]) + \"/cublas/lib:\" + os.path.dirname(nvidia.cudnn.__path__[0]) + \"/cudnn/lib\")') ```",
+    "tags": [
+      "deep-learning",
+      "inference",
+      "openai",
+      "quantization",
+      "speech-recognition",
+      "speech-to-text",
+      "transformer",
+      "whisper"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 27145,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T09:45:23.843209+00:00"
+  },
+  {
+    "name": "deezer/spleeter",
+    "link": "https://github.com/deezer/spleeter",
+    "installing": [
+      "conda install -c conda-forge ffmpeg libsndfile",
+      "pip install spleeter",
+      "git clone https://github.com/Deezer/spleeter && cd spleeter",
+      "pip install poetry",
+      "poetry install",
+      "pip install ."
+    ],
+    "description": "Problem: [](https://github.com/deezer/spleeter/actions) [](https://badge.fury.io/py/spleeter) [](https://anaconda.org/deezer-research/spleeter) [](https://hub.docker.com/r/deezer/spleeter) [](https://colab.research.google.com/github/deezer/spleeter/blob/master/spleeter.ipynb) [](https://gitter.im/spleeter/community) [](https://joss.theoj.org/papers/259e5efe669945a343bad6eccb89018b) > :warning: [Spleeter 2.1.0](https://pypi.org/project/spleeter/) release introduces some breaking changes, including new CLI option naming for input, and the drop > of dedicated GPU package. Please read [CHANGELOG](CHANGELOG.md) for more details.\n\nMain modules: spleeter separate -p spleeter:2stems -o output audio_example.mp3 ``` > :warning: Note that we no longer recommend using `conda` for installing spleeter. > ⚠️ There are known issues with Apple M1 chips, mostly due to TensorFlow compatibility. Until these are fixed, you can use [this workaround](https://github.com/deezer/spleeter/issues/607#issuecomment-1021669444). You should get two separated audio files (`vocals.wav` and `accompaniment.wav`) in the `output/audio_example` folder. For a detailed documentation, please check the [repository wiki](https://github.com/deezer/spleeter/wiki/1.-Installation)\n\nUsage: Want to try it out but don't want to install anything ? We have set up a [Google Colab](https://colab.research.google.com/github/deezer/spleeter/blob/master/spleeter.ipynb). Ready to dig into it ? In a few lines you can install **Spleeter** and separate the vocal and accompaniment parts from an example audio file. You need first to install `ffmpeg` and `libsndfile`. It can be done on most platform using [Conda](https://github.com/deezer/spleeter/wiki/1.-Installation#using-conda): ```bash",
+    "tags": [
+      "audio-processing",
+      "bass",
+      "deep-learning",
+      "deezer",
+      "drums",
+      "model",
+      "pretrained-models",
+      "python",
+      "tensorflow",
+      "vocals"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 28545,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T09:45:21.668376+00:00"
+  },
+  {
+    "name": "HumanSignal/label-studio",
+    "link": "https://github.com/HumanSignal/label-studio",
+    "installing": [
+      "docker run -it -p 8080:8080 -v $(pwd)/mydata:/label-studio/data heartexlabs/label-studio:latest",
+      "docker run -it -p 8080:8080 -v $(pwd)/mydata:/label-studio/data heartexlabs/label-studio:latest label-studio --log-level DEBUG",
+      "docker build -t heartexlabs/label-studio:latest .",
+      "docker compose -f docker-compose.yml -f docker-compose.minio.yml up -d",
+      "pip install label-studio",
+      "pip install poetry",
+      "conda install psycopg2",
+      "poetry install",
+      "pip install -U pip",
+      "pip install lxml‑4.5.0‑cp38‑cp38‑win_amd64.whl",
+      "poetry install --with test",
+      "make build-testing-image",
+      "make docker-testing-shell",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: [Website](https://labelstud.io/) • [Docs](https://labelstud.io/guide/) • [Join Slack Community ](https://slack.labelstud.io/?source=github-1)\n\nMain modules: pip install lxml‑4.5.0‑cp38‑cp38‑win_amd64.whl\n\nUsage: Official Label Studio docker image is [here](https://hub.docker.com/r/heartexlabs/label-studio) and it can be downloaded with `docker pull`. Run Label Studio in a Docker container and access it at `http://localhost:8080`. ```bash docker pull heartexlabs/label-studio:latest docker run -it -p 8080:8080 -v $(pwd)/mydata:/label-studio/data heartexlabs/label-studio:latest ``` You can find all the generated assets, including SQLite3 database storage `label_studio.sqlite3` and uploaded files, in the `./mydata` directory.",
+    "tags": [
+      "annotation",
+      "annotation-tool",
+      "annotations",
+      "boundingbox",
+      "computer-vision",
+      "data-labeling",
+      "dataset",
+      "datasets",
+      "deep-learning",
+      "image-annotation"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 28800,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T09:45:19.194396+00:00"
+  },
+  {
+    "name": "JaidedAI/EasyOCR",
+    "link": "https://github.com/JaidedAI/EasyOCR",
+    "installing": [
+      "pip install easyocr",
+      "pip install git+https://github.com/JaidedAI/EasyOCR.git",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: Ready-to-use OCR with 80+ supported languages and all popular writing scripts including Latin, Chinese, Arabic, Devanagari, Cyrillic and etc.\n\nMain modules: Top-level directories and files: Dockerfile, LICENSE, MANIFEST.in, README.md, custom_model.md, easyocr, examples, releasenotes.md, requirements.txt, scripts, setup.cfg, setup.py, trainer, unit_test\n\nUsage: Install using `pip` For the latest stable release: ``` bash pip install easyocr ``` For the latest development release: ``` bash pip install git+https://github.com/JaidedAI/EasyOCR.git ``` Note 1: For Windows, please install torch and torchvision first by following the official instructions here https://pytorch.org. On the pytorch website, be sure to select the right CUDA version you have. If you intend to run on CPU mode only, select `CUDA = None`. Note 2: We also provide a Dockerfile [here](https://github.com/JaidedAI/EasyOCR/blob/master/Dockerfile). Note 3: The optional DBNet detector (`detect_network='dbnet18'`) compiles its C++/CUDA ops on first use, which needs the Ninja build tool. To install it along with EasyOCR, use `pip install \"easyocr[dbnet]\"`.",
+    "tags": [
+      "cnn",
+      "crnn",
+      "data-mining",
+      "deep-learning",
+      "easyocr",
+      "image-processing",
+      "information-retrieval",
+      "lstm",
+      "machine-learning",
+      "ocr"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 30184,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T09:45:16.812734+00:00"
+  },
+  {
+    "name": "huggingface/diffusers",
+    "link": "https://github.com/huggingface/diffusers",
+    "installing": [
+      "pip install --upgrade diffusers[torch]",
+      "conda install -c conda-forge diffusers",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: 🤗 Diffusers is the go-to library for state-of-the-art pretrained diffusion models for generating images, audio, and even 3D structures of molecules. Whether you're looking for a simple inference solution or training your own diffusion models, 🤗 Diffusers is a modular toolbox that supports both. Our library is designed with a focus on [usability over performance](https://huggingface.co/docs/diffusers/conceptual/philosophy#usability-over-performance), [simple over easy](https://huggingface.co/docs/diffusers/conceptual/philosophy#simple-over-easy), and [customizability over abstractions](https://huggingface.co/docs/diffusers/conceptual/philosophy#tweakable-contributorfriendly-over-abstraction). 🤗 Diffusers offers three core components: - State-of-the-art [diffusion pipelines](https://huggingface.co/docs/diffusers/api/pipelines/overview) that can be run in inference with just a few lines of code. - Interchangeable noise [schedulers](https://huggingface.co/docs/diffusers/api/schedulers/overview) for different diffusion speeds and output quality. - Pretrained [models](https://huggingface.co/docs/diffusers/api/models/overview) that can be used as building blocks, and combined with schedulers, for creating your own end-to-end diffusion systems.\n\nMain modules: Top-level directories and files: AGENTS.md, CITATION.cff, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, MANIFEST.in, Makefile, PHILOSOPHY.md, README.md, SECURITY.md, _typos.toml, benchmarks, docker, docs, examples, pyproject.toml, scripts, setup.py, src, tests, utils\n\nUsage: We recommend installing 🤗 Diffusers in a virtual environment from PyPI or Conda. For more details about installing [PyTorch](https://pytorch.org/get-started/locally/), please refer to their official documentation.",
+    "tags": [
+      "deep-learning",
+      "diffusion",
+      "flux",
+      "image-generation",
+      "image2image",
+      "image2video",
+      "latent-diffusion-models",
+      "pytorch",
+      "qwen-image",
+      "score-based-generative-modeling"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 34994,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T09:45:14.292564+00:00"
+  },
+  {
+    "name": "OpenClaudia/openclaudia-skills",
+    "link": "https://github.com/OpenClaudia/openclaudia-skills",
+    "installing": [],
+    "description": "Problem: OpenClaudia The open-source marketing toolkit for AI coding agents. 78 modular skills that turn your AI coding agent into a full marketing department. Website · Quick Start · Usage Guide · Skills · Issues · Contributing ---\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CONTRIBUTING.md, LICENSE, README.md, USAGE.md, assets, cli, docs, launch-card-text.png, reddit-post-ropenclaudia.md, skills, tools\n\nUsage: **Prerequisites:** [Claude Code](https://docs.anthropic.com/en/docs/claude-code) installed and authenticated. ```bash",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "ai-seo",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "content-marketing",
+      "geo",
+      "google-ads",
+      "growth-marketing"
+    ],
+    "category": "marketing",
+    "language": "JavaScript",
+    "stars": 754,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T09:44:58.428940+00:00"
+  },
+  {
     "name": "datalab-to/marker",
     "link": "https://github.com/datalab-to/marker",
     "installing": [
