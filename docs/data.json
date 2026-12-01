@@ -1,5 +1,209 @@
 [
   {
+    "name": "huggingface/sentence-transformers",
+    "link": "https://github.com/huggingface/sentence-transformers",
+    "installing": [
+      "pip install -U sentence-transformers",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: [](https://huggingface.co/models?library=sentence-transformers) [][#github-license] [][#pypi-package] [][#pypi-package] [][#docs-package]\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, Makefile, NOTICE.txt, README.md, SECURITY.md, docs, examples, index.rst, pyproject.toml, sentence_transformers, skills, tests\n\nUsage: We recommend **Python 3.10+**, **[PyTorch 2.2+](https://pytorch.org/get-started/locally/)**, and **[transformers v5.0+](https://github.com/huggingface/transformers)**. ``` pip install -U sentence-transformers ``` See [Installation](https://www.sbert.net/docs/installation.html) in the docs for uv, conda, source, and editable installs, CUDA setup, and extras (`[image]`, `[audio]`, `[video]`, `[train]`, `[onnx]`, `[openvino]`, `[dev]`).",
+    "tags": [],
+    "category": "coding",
+    "language": "Python",
+    "stars": 19321,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T19:03:35.040035+00:00"
+  },
+  {
+    "name": "huggingface/trl",
+    "link": "https://github.com/huggingface/trl",
+    "installing": [
+      "pip install trl",
+      "pip install git+https://github.com/huggingface/trl.git",
+      "git clone https://github.com/huggingface/trl.git",
+      "pip install -e .[dev]",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: TRL is a cutting-edge library designed for post-training foundation models using advanced techniques like Supervised Fine-Tuning (SFT), Group Relative Policy Optimization (GRPO), and Direct Preference Optimization (DPO). Built on top of the [🤗 Transformers](https://github.com/huggingface/transformers) ecosystem, TRL supports a variety of model architectures and modalities, and can be scaled-up across various hardware setups.\n\nMain modules: Top-level directories and files: AGENTS.md, CITATION.cff, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, MANIFEST.in, MIGRATION.md, Makefile, README.md, RELEASE.md, SECURITY.md, VERSION, assets, docker, docs, examples, pyproject.toml, scripts, skills, tests, trl\n\nUsage: For more flexibility and control over training, TRL provides dedicated trainer classes to post-train language models or PEFT adapters on a custom dataset. Each trainer in TRL is a light wrapper around the 🤗 Transformers trainer and natively supports distributed training methods like DDP, DeepSpeed ZeRO, and FSDP.",
+    "tags": [],
+    "category": "coding",
+    "language": "Python",
+    "stars": 19884,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T19:03:32.937341+00:00"
+  },
+  {
+    "name": "huggingface/candle",
+    "link": "https://github.com/huggingface/candle",
+    "installing": [
+      "apt-get install -y curl git ca-certificates;",
+      "cargo build",
+      "make"
+    ],
+    "description": "Problem: Candle's core goal is to *make serverless inference possible*. Full machine learning frameworks like PyTorch are very large, which makes creating instances on a cluster slow. Candle allows deployment of lightweight binaries. Secondly, Candle lets you *remove Python* from production workloads. Python overhead can seriously hurt performance, and the [GIL](https://www.backblaze.com/blog/the-python-gil-past-present-and-future/) is a notorious source of headaches. Finally, Rust is cool! A lot of the HF ecosystem already has Rust crates, like [safetensors](https://github.com/huggingface/safetensors) and [tokenizers](https://github.com/huggingface/tokenizers).\n\nMain modules: - Simple syntax, looks and feels like PyTorch. - Model training. - Embed user-defined ops/kernels, such as [flash-attention v2](https://github.com/huggingface/candle/blob/89ba005962495f2bfbda286e185e9c3c7f5300a3/candle-flash-attn/src/lib.rs#L152). - Backends. - Optimized CPU backend with optional MKL support for x86 and Accelerate for macs. - CUDA backend for efficiently running on GPUs, multiple GPU distribution via NCCL. - WASM support, run your models in a browser. - Included models. - Language Models. - LLaMA v1, v2, and v3 with variants such as SOLAR-10.7B. - Falcon. - StarCoder, StarCoder2. - Phi 1, 1.5, 2, and 3. - Mamba, Minimal Mamba - Gemma v1 2b and 7b+, v2 2b and 9b. - Mistral 7b v0.1. - Mixtral 8x7b v0.1. - StableLM-3B-4E1T, StableLM-2-1.6B, Stable-Code-3B. - Replit-code-v1.5-3B. - Bert. - Yi-6B and Yi-34B. - Qwen1.5, Qwen1.5 MoE, Qwen3 MoE. - RWKV v5 and v6. - Quantized LLMs. - Llama 7b, 13b, 70b, as well as the chat and code variants. - Mistral 7b, and 7b instruct. - Mixtral 8x7b. - Zephyr 7b a and b (Mistral-7b based). - OpenChat 3.5 (Mistral-7b based). - Qwen3 MoE (16B-A3B, 32B-A3B) - Text to text. - T5 and its variants: FlanT5, UL2, MADLAD400 (translation), CoEdit (Grammar correction). - Marian MT (Machine Translation). - Text to image. - Stable Diffusion v1.5, v2.1, XL v1.0. - Wurstchen v2. - Image to text. - BLIP. - TrOCR. - Audio. - Whisper, multi-lingual speech-to-text. - EnCodec, audio compression model. - MetaVoice-1B, text-to-speech model. - Parler-TTS, text-to-speech model. - Computer Vision Models. - DINOv2, ConvMixer, EfficientNet, ResNet, ViT, VGG, RepVGG, ConvNeXT, ConvNeXTv2, MobileOne, EfficientVit (MSRA), MobileNetv4, Hiera, FastViT. - yolo-v3, yolo-v8. - Segment-Anything Model (SAM). - SegFormer. - File formats: load models from safeten\n\nUsage: These online demos run entirely in your browser: - [yolo](https://huggingface.co/spaces/lmz/candle-yolo): pose estimation and object recognition. - [whisper](https://huggingface.co/spaces/lmz/candle-whisper): speech recognition. - [LLaMA2](https://huggingface.co/spaces/lmz/candle-llama2): text generation. - [T5](https://huggingface.co/spaces/radames/Candle-T5-Generation-Wasm): text generation. - [Phi-1.5, and Phi-2](https://huggingface.co/spaces/radames/Candle-Phi-1.5-Wasm): text generation. - [Segment Anything Model](https://huggingface.co/spaces/radames/candle-segment-anything-wasm): Image segmentation. - [BLIP](https://huggingface.co/spaces/radames/Candle-BLIP-Image-Captioning): image captioning. We also provide some command line based examples using state of the art models: - [LLaMA v1, v2, and v3](./candle-examples/examples/llama/): general LLM, includes the SOLAR-10.7B variant. - [Falcon](./candle-examples/examples/falcon/): general LLM. - [Codegeex4](./candle-examples/examples/codegeex4-9b/): Code completion, code interpreter, web search, function calling, repository-level - [GLM4](./candle-examples/examples/glm4/): Open Multilingual Multimodal Chat LMs by THUDM - [Gemma v1 and v2](./candle-examples/examples/gemma/): 2b and 7b+/9b general LLMs from Google Deepmind. - [RecurrentGemma](./candle-examples/examples/recurrent-gemma/): 2b and 7b Griffin based models from Google that mix attention with a RNN like state. - [Phi-1, Phi-1.5, Phi-2, and Phi-3](./candle-examples/examples/phi/): 1.3b, 2.7b, and 3.8b general LLMs with performance on par with 7b models. - [StableLM-3B-4E1T](./candle-examples/examples/stable-lm/): a 3b general LLM pre-trained on 1T tokens of English and code datasets. Also supports StableLM-2, a 1.6b LLM trained on 2T tokens, as well as the code",
+    "tags": [],
+    "category": "ai",
+    "language": "Rust",
+    "stars": 21464,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T19:03:31.041632+00:00"
+  },
+  {
+    "name": "huggingface/peft",
+    "link": "https://github.com/huggingface/peft",
+    "installing": [
+      "pip install peft",
+      "pip install -r requirements.txt",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: 🤗 PEFT State-of-the-art Parameter-Efficient Fine-Tuning (PEFT) methods Fine-tuning large pretrained models is often prohibitively costly due to their scale. Parameter-Efficient Fine-Tuning (PEFT) methods enable efficient adaptation of large pretrained models to various downstream applications by only fine-tuning a small number of (extra) model parameters instead of all the model's parameters. This significantly decreases the computational and storage costs. Recent state-of-the-art PEFT techniques achieve performance comparable to fully fine-tuned models. PEFT is integrated with Transformers for easy model training and inference, Diffusers for conveniently managing different adapters, and Accelerate for distributed training and inference for really big models. > [!TIP] > Visit the [PEFT](https://huggingface.co/PEFT) organization to read about the PEFT methods implemented in the library and to see notebooks demonstrating how to apply these methods to a variety of downstream tasks. Click the \"Watch repos\" button on the organization page to be notified of newly implemented methods and notebooks! Check the PEFT Adapters API Reference section for a list of supported PEFT methods, and read the [Adapters](https://huggingface.co/docs/peft/en/conceptual_guides/adapter), [Soft prompts](https://huggingface.co/docs/peft/en/conceptual_guides/prompting), and [IA3](https://huggingface.co/docs/peft/en/conceptual_guides/ia3) conceptual guides to learn more about how these methods work.\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CONTRIBUTING.md, LICENSE, Makefile, README.md, SECURITY.md, docker, docs, examples, method_comparison, pyproject.toml, requirements.txt, scripts, setup.py, src, tests\n\nUsage: Install PEFT from pip: ```bash pip install peft ``` Prepare a model for training with a PEFT method such as LoRA by wrapping the base model and PEFT configuration with `get_peft_model`. For the Qwen/Qwen2.5-3B-Instruct model, you're only training 0.1193% of the parameters! ```python import torch from transformers import AutoModelForCausalLM from peft import LoraConfig, TaskType, get_peft_model device = torch.accelerator.current_accelerator().type if hasattr(torch, \"accelerator\") else \"cuda\" model_id = \"Qwen/Qwen2.5-3B-Instruct\" model = AutoModelForCausalLM.from_pretrained(model_id, device_map=device) peft_config = LoraConfig( r=16, lora_alpha=32, task_type=TaskType.CAUSAL_LM, # target_modules=[\"q_proj\", \"v_proj\", ...] # optionally indicate target modules ) model = get_peft_model(model, peft_config) model.print_trainable_parameters()",
+    "tags": [
+      "adapter",
+      "diffusion",
+      "fine-tuning",
+      "llm",
+      "lora",
+      "parameter-efficient-learning",
+      "peft",
+      "python",
+      "pytorch",
+      "transformers"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 21937,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T19:03:29.227026+00:00"
+  },
+  {
+    "name": "huggingface/datasets",
+    "link": "https://github.com/huggingface/datasets",
+    "installing": [
+      "pip install datasets",
+      "pip install \"datasets @ git+https://github.com/huggingface/datasets.git\"",
+      "conda install -c huggingface -c conda-forge datasets",
+      "pip install datasets[audio]",
+      "pip install datasets[vision]",
+      "pip install datasets[pdfs,nibabel]",
+      "pip install datasets[torch,tensorflow,jax]",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: 🤗 Datasets is a lightweight library providing **two** main features: - **one-line dataloaders for many public datasets**: one-liners to download and pre-process any of the major public datasets (image datasets, audio datasets, text datasets in 467 languages and dialects, 3D medical images, video datasets, agent traces, etc.) provided on the [HuggingFace Datasets Hub](https://huggingface.co/datasets). With a simple command like `squad_dataset = load_dataset(\"rajpurkar/squad\")`, get any of these datasets ready to use in a dataloader for training/evaluating a ML model (Numpy/Pandas/PyTorch/TensorFlow/JAX/Polars), - **efficient data pre-processing**: simple, fast and reproducible data pre-processing for the public datasets as well as your own local datasets in CSV, JSON, JSONL, Parquet, HDF5, XML, text, PNG, JPEG, WAV, MP3, PDF, NIfTI, and more. With simple commands like `processed_dataset = dataset.map(process_example)`, efficiently prepare the dataset for inspection and ML model evaluation and training. [🎓 **Documentation**](https://huggingface.co/docs/datasets/) [🔎 **Find a dataset in the Hub**](https://huggingface.co/datasets) [🌟 **Share a dataset on the Hub**](https://huggingface.co/docs/datasets/share)\n\nMain modules: 🤗 Datasets is designed to let the community easily add and share new datasets, and provides powerful capabilities for data manipulation: | Feature | Description | |---------|-------------| | 📦 **One-line dataset loading** | Load AI-ready datasets from the [Hugging Face Hub](https://huggingface.co/datasets) or local files with `load_dataset()` | | 🔍 **Multiple formats** | Native support for CSV, JSON, JSONL, Parquet, Arrow, XML, Text, Webdataset, and more | | 🖼️ **Multi-modal data** | Built-in support for text, audio, image, video, PDF, and NIfTI (3D medical) data | | 🚀 **Streaming mode** | Stream datasets without downloading — iterate over data on-the-fly with `streaming=True` (now up to **100x faster** with Xet backend) | | 💾 **HF Storage Buckets** | Read and write directly from/to [Hugging Face Storage Buckets](https://huggingface.co/docs/hub/storage-buckets) for mutable, large-scale raw data | | 🧠 **AI Agent Traces** | Load and process AI agent traces (prompts, tool calls, responses) from the Hub | | ⚡ **Apache Arrow backend** | Zero-copy memory-mapped storage — datasets naturally free you from RAM limitations | | 🔄 **Smart caching** | Never wait for your data to process twice — cached results are automatically reused | | 📊 **Multi-framework interoperability** | Native conversion to/from NumPy, Pandas, Polars, Arrow, PyTorch, TensorFlow, JAX, and Spark | | 🏎️ **Multi-processing** | Fast parallel data processing with `map(num_proc=N)` | | 🔎 **Search & index** | Built-in FAISS and Elasticsearch index support for similarity search | | 📦 **JSON type** | Flexible JSON/structured data support with `Json()` feature type |\n\nUsage: 🤗 Datasets is made to be very simple to use — the API is centered around a single function, `datasets.load_dataset(dataset_name, **kwargs)`, that instantiates a dataset. Here is a quick example: ```python from datasets import load_dataset",
+    "tags": [
+      "ai",
+      "arrow",
+      "artificial-intelligence",
+      "audio",
+      "bioinformatics",
+      "computer-vision",
+      "datasets",
+      "deep-learning",
+      "huggingface",
+      "llm"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 22202,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T19:03:27.164995+00:00"
+  },
+  {
+    "name": "huggingface/open-r1",
+    "link": "https://github.com/huggingface/open-r1",
+    "installing": [
+      "uv pip install vllm==0.8.5.post1",
+      "uv pip install setuptools && uv pip install flash-attn --no-build-isolation",
+      "uv pip install -e '.[code]'",
+      "pip install morphcloud",
+      "make evaluate MODEL=deepseek-ai/DeepSeek-R1-Distill-Qwen-32B TASK=aime24",
+      "make evaluate MODEL=deepseek-ai/DeepSeek-R1-Distill-Qwen-32B TASK=aime24 PARALLEL=data NUM_GPUS=8",
+      "make evaluate MODEL=deepseek-ai/DeepSeek-R1-Distill-Qwen-32B TASK=aime24 PARALLEL=tensor NUM_GPUS=8",
+      "uv pip install \"distilabel[vllm]>=1.5.2\"",
+      "pip install https://wheels.vllm.ai/221d388cc5a836fa189305785ed7e887cea8b510/vllm-1.0.0.dev-cp38-abi3-manylinux1_x86_64.whl --extra-index-url https://download.pytorch.org/whl/cu121",
+      "uv pip install \"distilabel[vllm,ray,openai]>=1.5.2\"",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: The goal of this repo is to build the missing pieces of the R1 pipeline such that everybody can reproduce and build on top of it. The project is simple by design and mostly consists of: - `src/open_r1`: contains the scripts to train models as well as generate synthetic data: - `grpo.py`: trains a model with GRPO on a given dataset. - `sft.py`: performs a simple SFT of a model on a dataset. - `generate.py`: generates synthetic data from a model using [Distilabel](https://github.com/argilla-io/distilabel). - `Makefile`: contains easy-to-run commands for each step in the R1 pipeline leveraging the scripts above.\n\nMain modules: Top-level directories and files: LICENSE, Makefile, README.md, assets, logs, recipes, scripts, setup.cfg, setup.py, slurm, src, tests\n\nUsage: > [!CAUTION] > Libraries rely on CUDA 12.4. If you see errors related to segmentation faults, double check the version your system is running with `nvcc --version`. To run the code in this project, first, create a Python virtual environment using e.g. `uv`. To install `uv`, follow the [UV Installation Guide](https://docs.astral.sh/uv/getting-started/installation/). > [!NOTE] > As a shortcut, run `make install` to setup development libraries (spelled out below). Afterwards, if everything is setup correctly you can try out the Open-R1 models. ```shell uv venv openr1 --python 3.11 && source openr1/bin/activate && uv pip install --upgrade pip ``` > [!TIP] > For Hugging Face cluster users, add `export UV_LINK_MODE=copy` to your `.bashrc` to suppress cache warnings from `uv` Next, install vLLM and FlashAttention: ```shell uv pip install vllm==0.8.5.post1 uv pip install setuptools && uv pip install flash-attn --no-build-isolation ``` This will also install PyTorch `v2.6.0` and it is **very important** to use this version since the vLLM binaries are compiled for it. You can then install the remaining dependencies for your specific use case via `pip install -e .[LIST OF MODES]`. For most contributors, we recommend: ```shell GIT_LFS_SKIP_SMUDGE=1 uv pip install -e \".[dev]\" ``` Next, log into your Hugging Face and Weights and Biases accounts as follows: ```shell huggingface-cli login wandb login ``` Finally, check whether your system has Git LFS installed so that you can load and push models/datasets to the Hugging Face Hub: ```shell git-lfs --version ``` If it isn't installed, run: ```shell sudo apt-get install git-lfs ```",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 26496,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T19:03:25.009321+00:00"
+  },
+  {
+    "name": "huggingface/lerobot",
+    "link": "https://github.com/huggingface/lerobot",
+    "installing": [
+      "pip install lerobot",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: [](https://github.com/huggingface/lerobot/actions/workflows/latest_deps_tests.yml?query=branch%3Amain) [](https://github.com/huggingface/lerobot/actions/workflows/docker_publish.yml?query=branch%3Amain) [](https://www.python.org/downloads/) [](https://github.com/huggingface/lerobot/blob/main/LICENSE) [](https://pypi.org/project/lerobot/) [](https://pypi.org/project/lerobot/) [](https://github.com/huggingface/lerobot/blob/main/CODE_OF_CONDUCT.md) [](https://discord.gg/s3KuuzsPFb) **LeRobot** aims to provide models, datasets, and tools for real-world robotics in PyTorch. The goal is to lower the barrier to entry so that everyone can contribute to and benefit from shared datasets and pretrained models. 🤗 A hardware-agnostic, Python-native interface that standardizes control across diverse platforms, from low-cost arms (SO-100) to humanoids. 🤗 A standardized, scalable LeRobotDataset format (Parquet + MP4 or images) hosted on the Hugging Face Hub, enabling efficient storage, streaming and visualization of massive robotic datasets. 🤗 State-of-the-art policies that have been shown to transfer to the real-world ready for training and deployment. 🤗 Comprehensive support for the open-source ecosystem to democratize physical AI.\n\nMain modules: Top-level directories and files: AGENTS.md, AGENT_GUIDE.md, AI_POLICY.md, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, MANIFEST.in, Makefile, README.md, SECURITY.md, benchmarks, conftest.py, docker, docs, docs-requirements.txt, examples, media, pyproject.toml, scripts, setup.py, src, tests, utils, uv.lock\n\nUsage: LeRobot can be installed directly from PyPI. ```bash pip install lerobot lerobot-info ``` The base install is lightweight. Add the extras you need, for example `pip install 'lerobot[dataset]'` to load datasets, `'lerobot[training]'` to train policies, or `'lerobot[core_scripts,feetech]'` to record with an SO-101 arm. > [!IMPORTANT] > For detailed installation guide, please see the [Installation Documentation](https://huggingface.co/docs/lerobot/installation).",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 29195,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T19:03:23.163095+00:00"
+  },
+  {
+    "name": "Illyism/seo-skills",
+    "link": "https://github.com/Illyism/seo-skills",
+    "installing": [],
+    "description": "Problem: SEO Skills for Claude Code, Cursor &amp; AI Agents 32 open-source SKILL.md workflows that end in a merged PR or a file in your repo, not an audit PDF. Web catalog · Install · Skills · Workflows · MCP servers · Built by Ilias · FAQ\n\nMain modules: Top-level directories and files: LICENSE.md, README.md, assets, content, copywriting, gemini-extension.json, marketing, seo\n\nUsage: ```bash",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "ai-seo",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "content-marketing",
+      "copywriting",
+      "cursor",
+      "generative-engine-optimization"
+    ],
+    "category": "marketing",
+    "language": "JavaScript",
+    "stars": 2277,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-01T19:03:08.744906+00:00"
+  },
+  {
     "name": "huggingface/smolagents",
     "link": "https://github.com/huggingface/smolagents",
     "installing": [

@@ -183,21 +183,29 @@
     "https://github.com/deezer/spleeter",
     "https://github.com/SYSTRAN/faster-whisper",
     "https://github.com/huggingface/pytorch-image-models",
-    "https://github.com/huggingface/smolagents"
+    "https://github.com/huggingface/smolagents",
+    "https://github.com/Illyism/seo-skills",
+    "https://github.com/huggingface/lerobot",
+    "https://github.com/huggingface/open-r1",
+    "https://github.com/huggingface/datasets",
+    "https://github.com/huggingface/peft",
+    "https://github.com/huggingface/candle",
+    "https://github.com/huggingface/trl",
+    "https://github.com/huggingface/sentence-transformers"
   ],
-  "last_run": "2026-12-01T09:45:28.177782+00:00",
-  "last_run_id": "run-652e8ef3a0ea",
+  "last_run": "2026-12-01T19:03:35.049447+00:00",
+  "last_run_id": "run-a08605ef3839",
   "last_counts": {
     "saved": 8,
-    "skipped": 182,
-    "failed": 35,
+    "skipped": 190,
+    "failed": 34,
     "run": 8,
     "day": 8,
     "per_category": {
       "marketing": 1,
-      "ai": 6,
-      "coding": 1
+      "ai": 5,
+      "coding": 2
     }
   },
-  "runs": 23
+  "runs": 24
 }
