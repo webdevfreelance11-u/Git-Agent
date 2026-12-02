@@ -5627,3 +5627,337 @@ ON DUPLICATE KEY UPDATE profile = VALUES(profile), note = VALUES(note);
 INSERT INTO agent_state (id, state, paused, last_run, next_run) VALUES (1, 'active', 0, '2026-12-02 10:36:53', NULL)
 ON DUPLICATE KEY UPDATE state = 'active', paused = 0, last_run = VALUES(last_run);
 
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('kivy/kivy', 'https://github.com/kivy/kivy', '["pip install .","make"]', 'Problem: Kivy ==== [Kivy](https://www.kivy.org) is an open-source [Python](https://python.org) framework for developing GUI apps that work cross-platform, including desktop, mobile and embedded platforms. The aim is to allow for quick and easy interaction design and rapid prototyping whilst making your code reusable and deployable: Innovative user interfaces made easy. Kivy is written in Python and [Cython](https://cython.org/) and is built on [OpenGL ES 2.0](https://www.khronos.org/opengles/). It supports various input devices and has an extensive (and extensible) widget library. With the same codebase, you can target Windows, macOS, Linux (including Raspberry Pi OS), Android, and iOS. All Kivy widgets are built with multitouch support. Kivy is [MIT licensed](LICENSE), actively developed by a great community and is supported by many projects managed by the [Kivy Organization](https://www.kivy.org/about.html). [](#backers) [](#sponsors) [](CODE_OF_CONDUCT.md) [](https://github.com/kivy/kivy/graphs/contributors) [](https://github.com/kivy/kivy/actions?query=workflow%3A%22Windows+Unittests%22) [](https://github.com/kivy/kivy/actions?query=workflow%3A%22Ubuntu+Unittests%22) [](https://github.com/kivy/kivy/actions?query=workflow%3A%22OSX+Unittests%22) [](https://coveralls.io/r/kivy/kivy?branch=master) [](https://github.com/kivy/kivy/actions?query=workflow%3A%22Windows+wheels%22) [](https://github.com/kivy/kivy/actions?query=workflow%3A%22Manylinux+wheels%22) [](https://github.com/kivy/kivy/actions?query=workflow%3A%22RPi+wheels%22) [](https://github.com/kivy/kivy/actions?query=workflow%3A%22OSX+wheels%2Fapp%22) Installation, Documentation and Examples ---------------------------------------- Extensive installation instructions as well as tutorials and general documentation, includin\n\nMain modules: Top-level directories and files: AUTHORS, CODE_OF_CONDUCT.md, CONTACT.md, CONTRIBUTING.md, FAQ.md, LICENSE, MANIFEST.in, Makefile, README.md, doc, examples, kivy, packaging, pyproject.toml, renovate.json, setup.py, tools\n\nUsage: Install with: pip install .; make', '["android","app","framework","games-development","ios","kivy","linux","macos","python","ui"]', 'coding', 'Python', 19030, 'MIT', '[]', 864689466, '2026-12-02 13:45:06')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/kivy/kivy', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/kivy/kivy'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('youzan/vant-weapp', 'https://github.com/youzan/vant-weapp', '["npm i @vant/weapp -S --production","yarn add @vant/weapp --production","npm i vant-weapp -S --production","git clone https://github.com/youzan/vant-weapp.git","npm install"]', 'Problem: 轻量、可靠的小程序 UI 组件库 🔥 文档网站（国内） &nbsp; 🔥 文档网站（GitHub） &nbsp; 🚀 Vue 版 ---\n\nMain modules: Top-level directories and files: LICENSE, README.md, babel.config.js, build, dist, docs, example, jest.config.js, lib, package.json, packages, postcss.config.js, rsbuild.config.ts, tsconfig.example.json, tsconfig.json, tsconfig.lib.json, vant.config.mjs, yarn.lock\n\nUsage: Install with: npm install', '["miniprogram","ui","vant","weapp","weixin"]', 'design', 'JavaScript', 18493, 'MIT', '[]', 864689466, '2026-12-02 13:45:07')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/youzan/vant-weapp', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/youzan/vant-weapp'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('oblador/react-native-vector-icons', 'https://github.com/oblador/react-native-vector-icons', '["npm install @react-native-vector-icons/fontawesome-free-solid @react-native-vector-icons/lucide","npm install"]', 'Problem: [](https://npmjs.com/package/@react-native-vector-icons/common) [](https://npmjs.com/package/@react-native-vector-icons/common)\n\nMain modules: Top-level directories and files: CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, MIGRATION.md, README.md, TODO.md, apps, biome.jsonc, docs, lefthook.yml, nx.json, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, tsconfig.json\n\nUsage: 1. Install the packages for the icons you want to use ```sh npm install @react-native-vector-icons/fontawesome-free-solid @react-native-vector-icons/lucide ``` 2. Depending on the platform you''re targeting (iOS/Android/Windows), follow the appropriate setup instructions below. 3. If you are using one of the following fonts, refer to their guides for further instructions - [Fontello](packages/fontello/README.md) - [Icomoon](packages/icomoon/README.md)', '["icon","icon-pack","react-native","ui"]', 'design', 'TypeScript', 17936, 'MIT', '[]', 864689466, '2026-12-02 13:45:09')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/oblador/react-native-vector-icons', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/oblador/react-native-vector-icons'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('rjsf-team/react-jsonschema-form', 'https://github.com/rjsf-team/react-jsonschema-form', '["npm install"]', 'Problem: [![Build Status][build-shield]][build-url] [![Contributors][contributors-shield]][contributors-url] [![Apache 2.0 License][license-shield]][license-url] react-jsonschema-form A simple React component capable of using JSON Schema to declaratively build and customize web forms. Explore the docs » View Playground · Report Bug · Request Feature [](https://rjsf-team.github.io/react-jsonschema-form/)\n\nMain modules: Top-level directories and files: CHANGELOG.md, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE.md, PULL_REQUEST_TEMPLATE.md, README.md, SECURITY.md, knip.jsonc, netlify-ignore.sh, netlify.toml, nx.json, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, testing, tsconfig.base.json, tsconfig.json, tsconfig.typecheck-bundler.json, tsconfig.typecheck.json, tsdown.base.mts, vitest.config.mts\n\nUsage: Install with: npm install', '["data-validation","forms","json","json-schema","react","ui","web"]', 'design', 'TypeScript', 15952, 'Apache-2.0', '[]', 864689466, '2026-12-02 13:45:11')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/rjsf-team/react-jsonschema-form', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/rjsf-team/react-jsonschema-form'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('tamagui/tamagui', 'https://github.com/tamagui/tamagui', '["npm install"]', 'Problem: Style library, design system, composable components, and more. Tamagui is a bunch of libraries for building UIs that share code across React and React Native. - `@tamagui/core` - Universal style library for React. - `@tamagui/static` - Optimizing compiler that works with `core` and `tamagui`. - `tamagui` - UI kit that adapts to every platform. **See [tamagui.dev](https://tamagui.dev) for documentation.** Tamagui lets you share more code between web and native apps without sacrificing the two things that typically suffer when you do: performance and code quality. It does this with an optimizing compiler that outputs platform-specific optimizations - it turns styled components, even with complex logic or cross-module imports, into a simple `div` alongside atomic CSS on the web, or a View with its style objects hoisted on native. The entirety of Tamagui works at compile time and runtime, and can be set up gradually, with initial usage as simple as importing it and using the base views and styled function. We recommend checking out the starters with `npm create tamagui@latest`, they range from a simple learning example to a production-ready monorepo. The compiler optimizes most and ultimately flattens a majority of styled components. In the [~500px² responsive browser section](https://tamagui.dev) of the Tamagui website, 49 of the 55 or so [inline styled components](https://github.com/tamagui/tamagui/blob/main/code/tamagui.dev/components/HeroResponsive.tsx) are flattened to a `div`. The homepage gains nearly 15% on Lighthouse with the compiler on. [Learn more on the website](https://tamagui.dev/docs/intro/introduction). ---\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CONTRIBUTING.md, FUNDING.yml, LICENSE, README.md, SECURITY.md, assets, bun, bun.lock, bunfig.toml, code, docs, docs-version-picker-design.md, goals.md, knip.json, library, mise.toml, next.md, package.json, patches, plans, registry, scripts, skills\n\nUsage: Install with: npm install', '["atomic-css","css-in-js","optimizing-compiler","react","react-native","react-native-web","tailwind","typescript","ui","ui-components"]', 'design', 'TypeScript', 14326, 'MIT', '[]', 864689466, '2026-12-02 13:45:12')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/tamagui/tamagui', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/tamagui/tamagui'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('formkit/auto-animate', 'https://github.com/formkit/auto-animate', '["yarn add @formkit/auto-animate","npm install @formkit/auto-animate","pnpm add @formkit/auto-animate","npm install"]', 'Problem: A zero-config, drop-in animation utility that adds smooth transitions to your web app. You can use it with React, Vue, or any other JavaScript application.\n\nMain modules: Top-level directories and files: LICENSE, README.md, build, docs, marko.json, package.json, playwright.config.ts, pnpm-lock.yaml, rollup.config.js, src, tests, tsconfig.json, tsconfig.marko.json\n\nUsage: Install using your package manager of choice. ```bash', '["animation","javascript","react","ui","vue"]', 'design', 'TypeScript', 13986, 'MIT', '[]', 864689466, '2026-12-02 13:45:14')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/formkit/auto-animate', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/formkit/auto-animate'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('TomSchimansky/CustomTkinter', 'https://github.com/TomSchimansky/CustomTkinter', '["pip3 install customtkinter","pip install -r requirements.txt","pip install ."]', 'Problem: --- --- Official website: https://customtkinter.tomschimansky.com/ Tutorials: https://customtkinter.tomschimansky.com/tutorial/ CustomTkinter is a python UI-library based on Tkinter, which provides new, modern and fully customizable widgets. They are created and used like normal Tkinter widgets and can also be used in combination with normal Tkinter elements. The widgets and the window colors either adapt to the system appearance or the manually set mode (''light'', ''dark''), and all CustomTkinter widgets and windows support HighDPI scaling (Windows, macOS). With CustomTkinter you''ll get a consistent and modern look across all desktop platforms (Windows, macOS, Linux). | _`complex_example.py` on Windows 11 with dark mode and ''blue'' theme_ | _`complex_example.py` on macOS in light mode and standard ''blue'' theme_ ###\n\nMain modules: Top-level directories and files: CHANGELOG.md, CODEOWNERS, LICENSE, MANIFEST.in, Readme.md, customtkinter, dev-proces.md, documentation_images, examples, pyproject.toml, requirements.txt, setup.cfg, test\n\nUsage: Install the module with pip: ``` pip3 install customtkinter ``` **Update existing installation:** ```pip3 install customtkinter --upgrade```\\ (update as often as possible because this library is under active development)', '["custom","dark-mode","dark-theme","dpi-scaling","frontend-app","gui","highdpi","macos","modern","modern-ui"]', 'design', 'Python', 13632, 'MIT', '[]', 864689466, '2026-12-02 13:45:16')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/TomSchimansky/CustomTkinter', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/TomSchimansky/CustomTkinter'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('mayswind/AriaNg', 'https://github.com/mayswind/AriaNg', '["npm install"]', 'Problem: AriaNg is a modern web frontend making [aria2](https://github.com/aria2/aria2) easier to use. AriaNg is written in pure html & javascript, thus it does not need any compilers or runtime environment. You can just put AriaNg in your web server and open it in your browser. AriaNg uses responsive layout, and supports any desktop or mobile devices.\n\nMain modules: 1. Pure Html & Javascript, no runtime required 2. Responsive design, supporting desktop and mobile devices 3. User-friendly interface * Sort tasks (by name, size, progress, remaining time, download speed, etc.), files, bittorrent peers * Search tasks * Retry tasks * Adjust task order by dragging * More information of tasks (health percentage, client information of bt peers, etc.) * Filter files by specified file types (videos, audios, pictures, documents, applications, archives, etc.) or file extensions * Tree view for multi-directory task * Download / upload speed chart for aria2 or single task * Full support for aria2 settings 4. Dark theme 5. Url command line api support 6. Download finished notification 7. Multi-languages support 8. Multi aria2 RPC host support 9. Exporting and Importing settings support 10. Less bandwidth usage, only requesting incremental data\n\nUsage: AriaNg now provides three versions, standard version, all-in-one version and [AriaNg Native](https://github.com/mayswind/AriaNg-Native). Standard version is suitable for deployment in the web server, and provides on-demand loading. All-In-One version is suitable for local using, and you can download it and just open the only html file in browser. [AriaNg Native](https://github.com/mayswind/AriaNg-Native) is also suitable for local using, and is no need for browser.', '["aria2","ariang","download","gui","html","javascript","ui","web","web-frontend","webui"]', 'design', 'JavaScript', 13290, 'MIT', '[]', 864689466, '2026-12-02 13:45:18')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/mayswind/AriaNg', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/mayswind/AriaNg'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO agent_logs (run_id, repo_link, category, action, reason, timestamp)
+VALUES
+('run-0bb0d69f4c54', 'https://github.com/scikit-learn/scikit-learn', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/apache/tvm', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/onnx/onnx', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/stfc/qiskit-machine-learning', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/kubeflow/pipelines', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/replicate/cog', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/nabidalam/road-to-machine-learning', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/online-ml/river', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/lutzroeder/netron', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/trebornamor/tradingview-machine-learning-gui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/sktime/sktime', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/nvidia/cuml', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/rushter/mlalgorithms', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/skrub-data/skrub', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/yanshengjia/ml-road', NULL, 'skipped', 'excluded keyword (practice)', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/fastmachinelearning/hls4ml', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/nilearn/nilearn', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/transformers', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/rohitg00/ai-engineering-from-scratch', NULL, 'skipped', 'excluded keyword (tutorial)', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/labmlai/annotated_deep_learning_paper_implementations', NULL, 'skipped', 'excluded keyword (tutorial)', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/keras-team/keras', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/deepfakes/faceswap', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/ageitgey/face_recognition', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/roboflow/supervision', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/microsoft/qlib', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/paperless-ngx/paperless-ngx', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/apache/airflow', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/streamlit/streamlit', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/ray-project/ray', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/gradio-app/gradio', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/deepspeedai/deepspeed', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/itzcrazykns/vane', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/qdrant/qdrant', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/explosion/spacy', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/lightning-ai/pytorch-lightning', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/codex', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/whisper', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/codex-plugin-cc', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/gpt-oss', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/tiktoken', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/codex-security', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/openai-node', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/parameter-golf', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/openai-agents-js', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/openai-go', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/human-eval', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/chatkit-js', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/openai-cua-sample-app', NULL, 'skipped', 'excluded keyword (sample)', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/mcp-extensions', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openai/openai-cli', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/salesforce/design-system-react', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/carbon-design-system/carbon', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/strapi/design-system', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/tencent/tdesign', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/seek-oss/braid-design-system', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/meta/astryx', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/intuit/design-systems-cli', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/hashicorp/design-system', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/teradata/covalent', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/cloudscape-design/components', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/carbon-design-system/carbon-components-svelte', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/razorpay/blade', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/primer/react', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/uxpin/adele', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/cosscom/ui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/arvindrk/extract-design-system', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/digital-go-jp/design-system-example-components-react', NULL, 'skipped', 'does not match include terms, topics or owners', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/leonxlnx/taste-skill', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/mui/material-ui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/saadeghi/daisyui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/chakra-ui/chakra-ui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/onlook-dev/onlook', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/markmead/hyperui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/mui/base-ui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/akveo/react-native-ui-kitten', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/grommet/grommet', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/unovue/reka-ui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/chakra-ui/panda', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/arco-design/arco-design', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/nateherkai/scroll-craft', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/system-ui/theme-ui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/alibaba-fusion/next', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/pinterest/gestalt', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/next.js', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/swr', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/turborepo', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/vercel', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/satori', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/micro', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/serve', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/ncc', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/styled-jsx', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/eve', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/examples', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/next-app-router-playground', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/workflow', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/chat', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/nft', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/avatar', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/coddingtonbear/obsidian-local-rest-api', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/bbernhard/signal-cli-rest-api', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/tableau/rest-api-samples', NULL, 'skipped', 'excluded keyword (sample)', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/lukeautry/tsoa', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/plutov/paypal', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/theowni/damn-vulnerable-restaurant-api-game', NULL, 'skipped', 'does not match include terms, topics or owners', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/go-goyave/goyave', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/devlikeapro/waha', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/rs/rest-layer', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/medaziz11/uptime-kuma-web-api', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/oxidecomputer/dropshot', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/wp-api/node-wpapi', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/microsoft/restler-fuzzer', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/watscho/express-mongodb-rest-api-boilerplate', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/octokit/rest.js', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/fastapi/fastapi', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/hoppscotch/hoppscotch', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/mudler/localai', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/ccxt/ccxt', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/trpc/trpc', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/kong/insomnia', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/the-vibe-company/quivr', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/hasura/graphql-engine', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/go-chi/chi', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/wwebjs/whatsapp-web.js', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/mswjs/msw', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/joeanamier/tiktokdownloader', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/rmyndharis/openwa', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/scalar/scalar', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/flaresolverr/flaresolverr', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/jsdoc/jsdoc', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/gotenberg/gotenberg', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/xszyou/fay', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/langchain', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/langgraph', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/deepagents', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/langchainjs', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/openwiki', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/local-deep-researcher', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/chat-langchain', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/langgraphjs', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/social-media-agent', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/langchain-nextjs-template', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/deepagentsjs', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/langgraph-swarm-py', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/openevals', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/react-agent', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/design-agent', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/agentevals', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/nexscope-ai/ecommerce-skills', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/leaperone/multipost-extension', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/aaron-he-zhu/aaron-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/illyism/seo-skills', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/gitcoffee-os/postbot', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/elvisun/newsjack', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/eliasdabbas/advertools', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/dansugc/reverse-engineer-marketing', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/pymc-labs/pymc-marketing', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/warmbly/warmbly', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/indranilbanerjee/digital-marketing-pro', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/boringmarketer/boring-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/elmohq/elmo', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openclaudia/openclaudia-skills', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/bcms/cms', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/brianrwagner/ai-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/vercel-labs/marketing-team-eve-template', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/shadcn-ui/ui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/shadcn-ui/lint', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/shadcn-ui/chatbot-template', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/catalyst-team/catalyst', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/apple/axlearn', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/deepchem/deepchem', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/nvidia/physicsnemo', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/nvidiagameworks/kaolin', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/facebookresearch/pytorchvideo', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/shenweichen/deepctr', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/open-mmlab/mmengine', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/openvinotoolkit/open_model_zoo', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/pyt-team/topomodelx', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/aleximmer/laplace', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/aeon-toolkit/aeon', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/hpcaitech/colossalai', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/datalab-to/marker', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/diffusers', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/jaidedai/easyocr', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/humansignal/label-studio', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/deezer/spleeter', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/systran/faster-whisper', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/pytorch-image-models', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/smolagents', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/lerobot', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/open-r1', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/datasets', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/peft', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/candle', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/trl', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/sentence-transformers', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/transformers.js', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/speech-to-speech', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/tokenizers', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/chat-ui', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/accelerate', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/alignment-handbook', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/text-embeddings-inference', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/autotrain-advanced', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/react/react', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/storybookjs/storybook', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/unslothai/unsloth', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/dioxuslabs/dioxus', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/codex-team/editor.js', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/recharts/recharts', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/radix-ui/primitives', NULL, 'skipped', 'already saved', '2026-12-02 13:44:00'),
+('run-0bb0d69f4c54', 'https://github.com/automl/auto-sklearn', 'ai', 'failed', 'description has 47 words; minimum is 60', '2026-12-02 13:44:02'),
+('run-0bb0d69f4c54', 'https://github.com/rust-ml/linfa', 'ai', 'failed', 'description has 35 words; minimum is 60', '2026-12-02 13:44:04'),
+('run-0bb0d69f4c54', 'https://github.com/gunthercox/chatterbot', 'ai', 'failed', 'description has 57 words; minimum is 60', '2026-12-02 13:44:06'),
+('run-0bb0d69f4c54', 'https://github.com/openai/openai-python', 'coding', 'failed', 'description has 59 words; minimum is 60', '2026-12-02 13:44:08'),
+('run-0bb0d69f4c54', 'https://github.com/openai/openai-agents-python', 'ai', 'failed', 'description has 51 words; minimum is 60', '2026-12-02 13:44:09'),
+('run-0bb0d69f4c54', 'https://github.com/openai/php2shell-checker', 'other', 'failed', 'description has 17 words; minimum is 60; description is missing the problem section; description is missing the usage section', '2026-12-02 13:44:11'),
+('run-0bb0d69f4c54', 'https://github.com/openai/frontier-evals', 'coding', 'failed', 'description has 22 words; minimum is 60', '2026-12-02 13:44:13'),
+('run-0bb0d69f4c54', 'https://github.com/openai/codex-action', 'coding', 'failed', 'description has 32 words; minimum is 60; description is missing the problem section', '2026-12-02 13:44:14'),
+('run-0bb0d69f4c54', 'https://github.com/priceline/design-system', 'design', 'failed', 'description is missing the usage section', '2026-12-02 13:44:16'),
+('run-0bb0d69f4c54', 'https://github.com/daangn/seed-design', 'design', 'failed', 'description has 57 words; minimum is 60', '2026-12-02 13:44:17'),
+('run-0bb0d69f4c54', 'https://github.com/skeletonlabs/skeleton', 'design', 'failed', 'description has 41 words; minimum is 60', '2026-12-02 13:44:19'),
+('run-0bb0d69f4c54', 'https://github.com/chakra-ui/ark', 'design', 'failed', 'description has 38 words; minimum is 60', '2026-12-02 13:44:21'),
+('run-0bb0d69f4c54', 'https://github.com/dickwu/apple-design-skill', 'design', 'failed', 'description has 40 words; minimum is 60; description is missing the usage section', '2026-12-02 13:44:22'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/next-learn', 'design', 'failed', 'description has 33 words; minimum is 60', '2026-12-02 13:44:24'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/react-tweet', 'other', 'failed', 'description has 32 words; minimum is 60', '2026-12-02 13:44:26'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/fun', 'coding', 'failed', 'description has 41 words; minimum is 60', '2026-12-02 13:44:27'),
+('run-0bb0d69f4c54', 'https://github.com/vercel/edge-runtime', 'coding', 'failed', 'description has 46 words; minimum is 60', '2026-12-02 13:44:29'),
+('run-0bb0d69f4c54', 'https://github.com/typicode/json-server', 'design', 'failed', 'description has 42 words; minimum is 60', '2026-12-02 13:44:31'),
+('run-0bb0d69f4c54', 'https://github.com/tableau/server-client-python', 'coding', 'failed', 'description has 46 words; minimum is 60', '2026-12-02 13:44:32'),
+('run-0bb0d69f4c54', 'https://github.com/markuspfundstein/mcp-obsidian', 'coding', 'failed', 'description has 39 words; minimum is 60', '2026-12-02 13:44:34'),
+('run-0bb0d69f4c54', 'https://github.com/nntaoli-project/goex', 'coding', 'failed', 'description has 51 words; minimum is 60', '2026-12-02 13:44:36'),
+('run-0bb0d69f4c54', 'https://github.com/hahn-th/homematicip-rest-api', 'coding', 'failed', 'description has 59 words; minimum is 60', '2026-12-02 13:44:37'),
+('run-0bb0d69f4c54', 'https://github.com/public-apis/public-apis', 'coding', 'failed', 'description is missing the usage section', '2026-12-02 13:44:39'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/open-swe', 'ai', 'failed', 'description has 54 words; minimum is 60', '2026-12-02 13:44:41'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/langmem', 'ai', 'failed', 'description is missing the problem section', '2026-12-02 13:44:42'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/langchain-skills', 'coding', 'failed', 'description has 52 words; minimum is 60; description is missing the problem section', '2026-12-02 13:44:44'),
+('run-0bb0d69f4c54', 'https://github.com/langchain-ai/lca-lc-foundations', 'coding', 'failed', 'description has 53 words; minimum is 60', '2026-12-02 13:44:46'),
+('run-0bb0d69f4c54', 'https://github.com/coreyhaines31/marketingskills', 'marketing', 'failed', 'description has 59 words; minimum is 60', '2026-12-02 13:44:48'),
+('run-0bb0d69f4c54', 'https://github.com/parthjadhav/app-store-screenshots', 'design', 'failed', 'description has 41 words; minimum is 60', '2026-12-02 13:44:49'),
+('run-0bb0d69f4c54', 'https://github.com/liyupi/ai-promo-video-maker', 'marketing', 'failed', 'description is missing the usage section', '2026-12-02 13:44:51'),
+('run-0bb0d69f4c54', 'https://github.com/shadcn-ui/cn', 'design', 'failed', 'description has 54 words; minimum is 60', '2026-12-02 13:44:52'),
+('run-0bb0d69f4c54', 'https://github.com/mbadry1/deeplearning.ai-summary', 'ai', 'failed', 'description is missing the usage section', '2026-12-02 13:44:54'),
+('run-0bb0d69f4c54', 'https://github.com/aymericdamien/topdeeplearning', 'ai', 'failed', 'description has 21 words; minimum is 60; description is missing the usage section', '2026-12-02 13:44:56'),
+('run-0bb0d69f4c54', 'https://github.com/ritchieng/deep-learning-wizard', 'ai', 'failed', 'description is missing the usage section', '2026-12-02 13:44:58'),
+('run-0bb0d69f4c54', 'https://github.com/picovoice/porcupine', 'coding', 'failed', 'description is missing the usage section', '2026-12-02 13:44:59'),
+('run-0bb0d69f4c54', 'https://github.com/huggingface/skills', 'ai', 'failed', 'description has 43 words; minimum is 60', '2026-12-02 13:45:01'),
+('run-0bb0d69f4c54', 'https://github.com/sveltejs/svelte', 'design', 'failed', 'description has 54 words; minimum is 60', '2026-12-02 13:45:02'),
+('run-0bb0d69f4c54', 'https://github.com/palantir/blueprint', 'design', 'failed', 'description has 29 words; minimum is 60', '2026-12-02 13:45:04'),
+('run-0bb0d69f4c54', 'https://github.com/kivy/kivy', 'coding', 'saved', 'saved in coding; coding scored 8 above threshold (topics=framework; keywords=api,framework,library; language=python); candidates: ai=2 (language=python); design=4 (topics=ui; keywords=icon); coding=8 (topics=framework; keywords=api,framework,library; language=python); marketing=2 (language=python)', '2026-12-02 13:45:06'),
+('run-0bb0d69f4c54', 'https://github.com/youzan/vant-weapp', 'design', 'saved', 'saved in design; design scored 5 above threshold (topics=ui; language=javascript); candidates: ai=0; design=5 (topics=ui; language=javascript); coding=1 (keywords=framework); marketing=2 (language=javascript)', '2026-12-02 13:45:07'),
+('run-0bb0d69f4c54', 'https://github.com/oblador/react-native-vector-icons', 'design', 'saved', 'saved in design; design scored 7 above threshold (topics=ui; keywords=css,icon; language=typescript); candidates: ai=1 (keywords=vector); design=7 (topics=ui; keywords=css,icon; language=typescript); coding=5 (keywords=api,library,testing; language=typescript); marketing=2 (language=typescript)', '2026-12-02 13:45:09'),
+('run-0bb0d69f4c54', 'https://github.com/rjsf-team/react-jsonschema-form', 'design', 'saved', 'saved in design; design scored 5 above threshold (topics=ui; language=typescript); candidates: ai=0; design=5 (topics=ui; language=typescript); coding=4 (keywords=api,testing; language=typescript); marketing=2 (language=typescript)', '2026-12-02 13:45:11'),
+('run-0bb0d69f4c54', 'https://github.com/tamagui/tamagui', 'design', 'saved', 'saved in design; design scored 9 above threshold (topics=ui; keywords=css,design system,tailwind,ui kit; language=typescript); candidates: ai=0; design=9 (topics=ui; keywords=css,design system,tailwind,ui kit; language=typescript); coding=4 (keywords=compiler,library; language=typescript); marketing=2 (language=typescript)', '2026-12-02 13:45:12'),
+('run-0bb0d69f4c54', 'https://github.com/formkit/auto-animate', 'design', 'saved', 'saved in design; design scored 5 above threshold (topics=ui; language=typescript); candidates: ai=0; design=5 (topics=ui; language=typescript); coding=2 (language=typescript); marketing=2 (language=typescript)', '2026-12-02 13:45:14'),
+('run-0bb0d69f4c54', 'https://github.com/tomschimansky/customtkinter', 'design', 'saved', 'saved in design; design scored 3 above threshold (topics=ui); candidates: ai=2 (language=python); design=3 (topics=ui); coding=3 (keywords=library; language=python); marketing=2 (language=python)', '2026-12-02 13:45:16'),
+('run-0bb0d69f4c54', 'https://github.com/mayswind/ariang', 'design', 'saved', 'saved in design; design scored 5 above threshold (topics=ui; language=javascript); candidates: ai=0; design=5 (topics=ui; language=javascript); coding=1 (keywords=api); marketing=2 (language=javascript)', '2026-12-02 13:45:18');
+
+INSERT INTO training_profile (id, profile, approved_version) VALUES (1, '{"name":"Quality-first AI, design, API and marketing profile","include_terms":["machine learning","design system","rest api","marketing automation","deep learning","ux design","graphql","seo","llm","ui kit","cli framework","growth marketing","rag","graphic design","sdk library","marketing analytics","computer vision","figma tailwind","compiler","content marketing","ai agent","component library","backend framework","crm","tokenizer","web design","devops tooling","email marketing"],"include_topics":["machine-learning","design-system","api","marketing","deep-learning","ui","graphql","seo","llm","ux","cli","growth","generative-ai","figma","developer-tools","analytics","ai-agents","web-design","framework","marketing-automation","transformers","tailwindcss","database","email-marketing","nlp","component-library","testing","advertising"],"languages":["Python","TypeScript","JavaScript","Go","Rust","Java","PHP","CSS","HTML","Jupyter Notebook"],"min_stars":200,"updated_within_months":6,"licenses":["MIT","Apache-2.0","BSD-3-Clause","GPL-3.0","MPL-2.0"],"owners_include":["openai","vercel","langchain-ai","shadcn-ui","huggingface","tailwindlabs","figma","google-research","meta-llama"],"owners_exclude":[],"repos_exclude":[],"keywords_exclude":["tutorial","homework","assignment","interview","practice","sample","awesome-list","cheatsheet"],"skip_forks":true,"skip_archived":true,"fields":["name","link","installing","description","tags","category","language","stars","license"],"description_rules":{"min_words":60,"required_sections":["problem","modules","usage"]},"limits":{"max_per_run":8,"max_per_day":200,"max_per_category_per_day":{"ai":70,"design":50,"coding":50,"marketing":20,"other":10},"run_interval_hours":1},"missing_data":{"store_null":true,"list_missing_fields":true},"categories":[{"slug":"ai","label":"AI / ML / DL / LLM","threshold":3.0,"position":1,"keywords":["machine learning","deep learning","llm","neural","transformer","rag","vector","nlp","computer vision","diffusion","agent","tokenizer","ai tokens","prompt","inference","fine-tuning"],"topics":["machine-learning","deep-learning","llm","ai","artificial-intelligence","generative-ai","ai-agents","transformers","nlp","computer-vision","rag","vector-database","tokenizer","prompt-engineering"],"languages":["Python","Jupyter Notebook","C++"],"daily_limit":70},{"slug":"design","label":"Graphic / UX / UI Design","threshold":3.0,"position":2,"keywords":["ui kit","design system","ux","user experience","graphic design","figma","tailwind","css","component library","icon","illustration","typography","web design","dashboard","landing page"],"topics":["design-system","ui","ux","figma","graphic-design","web-design","css","tailwindcss","component-library","icons","illustration","typography","frontend"],"languages":["CSS","HTML","TypeScript","JavaScript"],"daily_limit":50},{"slug":"coding","label":"Coding / API / Tools","threshold":3.0,"position":3,"keywords":["api","rest api","graphql","framework","cli","sdk","library","backend","database","devops","testing","compiler","tooling","authentication","api gateway"],"topics":["api","rest-api","graphql","cli","framework","backend","developer-tools","sdk","database","testing","devops","compiler"],"languages":["Python","Go","Rust","Java","TypeScript","PHP","Ruby"],"daily_limit":50},{"slug":"marketing","label":"Marketing / SEO / Growth","threshold":3.0,"position":4,"keywords":["marketing","seo","growth","campaign","analytics","content marketing","email marketing","crm","lead generation","advertising"],"topics":["marketing","seo","growth","analytics","marketing-automation","email-marketing","advertising","crm"],"languages":["TypeScript","JavaScript","Python","PHP"],"daily_limit":20},{"slug":"other","label":"Other","threshold":0.0,"position":5,"keywords":[],"topics":[],"languages":[],"daily_limit":10}]}', 864689466)
+ON DUPLICATE KEY UPDATE profile = VALUES(profile), approved_version = VALUES(approved_version);
+
+INSERT INTO training_versions (id, profile, note, approved_at) VALUES (864689466, '{"name":"Quality-first AI, design, API and marketing profile","include_terms":["machine learning","design system","rest api","marketing automation","deep learning","ux design","graphql","seo","llm","ui kit","cli framework","growth marketing","rag","graphic design","sdk library","marketing analytics","computer vision","figma tailwind","compiler","content marketing","ai agent","component library","backend framework","crm","tokenizer","web design","devops tooling","email marketing"],"include_topics":["machine-learning","design-system","api","marketing","deep-learning","ui","graphql","seo","llm","ux","cli","growth","generative-ai","figma","developer-tools","analytics","ai-agents","web-design","framework","marketing-automation","transformers","tailwindcss","database","email-marketing","nlp","component-library","testing","advertising"],"languages":["Python","TypeScript","JavaScript","Go","Rust","Java","PHP","CSS","HTML","Jupyter Notebook"],"min_stars":200,"updated_within_months":6,"licenses":["MIT","Apache-2.0","BSD-3-Clause","GPL-3.0","MPL-2.0"],"owners_include":["openai","vercel","langchain-ai","shadcn-ui","huggingface","tailwindlabs","figma","google-research","meta-llama"],"owners_exclude":[],"repos_exclude":[],"keywords_exclude":["tutorial","homework","assignment","interview","practice","sample","awesome-list","cheatsheet"],"skip_forks":true,"skip_archived":true,"fields":["name","link","installing","description","tags","category","language","stars","license"],"description_rules":{"min_words":60,"required_sections":["problem","modules","usage"]},"limits":{"max_per_run":8,"max_per_day":200,"max_per_category_per_day":{"ai":70,"design":50,"coding":50,"marketing":20,"other":10},"run_interval_hours":1},"missing_data":{"store_null":true,"list_missing_fields":true},"categories":[{"slug":"ai","label":"AI / ML / DL / LLM","threshold":3.0,"position":1,"keywords":["machine learning","deep learning","llm","neural","transformer","rag","vector","nlp","computer vision","diffusion","agent","tokenizer","ai tokens","prompt","inference","fine-tuning"],"topics":["machine-learning","deep-learning","llm","ai","artificial-intelligence","generative-ai","ai-agents","transformers","nlp","computer-vision","rag","vector-database","tokenizer","prompt-engineering"],"languages":["Python","Jupyter Notebook","C++"],"daily_limit":70},{"slug":"design","label":"Graphic / UX / UI Design","threshold":3.0,"position":2,"keywords":["ui kit","design system","ux","user experience","graphic design","figma","tailwind","css","component library","icon","illustration","typography","web design","dashboard","landing page"],"topics":["design-system","ui","ux","figma","graphic-design","web-design","css","tailwindcss","component-library","icons","illustration","typography","frontend"],"languages":["CSS","HTML","TypeScript","JavaScript"],"daily_limit":50},{"slug":"coding","label":"Coding / API / Tools","threshold":3.0,"position":3,"keywords":["api","rest api","graphql","framework","cli","sdk","library","backend","database","devops","testing","compiler","tooling","authentication","api gateway"],"topics":["api","rest-api","graphql","cli","framework","backend","developer-tools","sdk","database","testing","devops","compiler"],"languages":["Python","Go","Rust","Java","TypeScript","PHP","Ruby"],"daily_limit":50},{"slug":"marketing","label":"Marketing / SEO / Growth","threshold":3.0,"position":4,"keywords":["marketing","seo","growth","campaign","analytics","content marketing","email marketing","crm","lead generation","advertising"],"topics":["marketing","seo","growth","analytics","marketing-automation","email-marketing","advertising","crm"],"languages":["TypeScript","JavaScript","Python","PHP"],"daily_limit":20},{"slug":"other","label":"Other","threshold":0.0,"position":5,"keywords":[],"topics":[],"languages":[],"daily_limit":10}]}', 'Generated by GitHub Actions', NOW())
+ON DUPLICATE KEY UPDATE profile = VALUES(profile), note = VALUES(note);
+
+INSERT INTO agent_state (id, state, paused, last_run, next_run) VALUES (1, 'active', 0, '2026-12-02 13:45:18', NULL)
+ON DUPLICATE KEY UPDATE state = 'active', paused = 0, last_run = VALUES(last_run);
+
