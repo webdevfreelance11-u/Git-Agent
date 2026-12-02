@@ -199,19 +199,29 @@
     "https://github.com/huggingface/accelerate",
     "https://github.com/huggingface/alignment-handbook",
     "https://github.com/huggingface/text-embeddings-inference",
-    "https://github.com/huggingface/autotrain-advanced"
+    "https://github.com/huggingface/autotrain-advanced",
+    "https://github.com/devlikeapro/waha",
+    "https://github.com/react/react",
+    "https://github.com/storybookjs/storybook",
+    "https://github.com/unslothai/unsloth",
+    "https://github.com/DioxusLabs/dioxus",
+    "https://github.com/codex-team/editor.js",
+    "https://github.com/recharts/recharts",
+    "https://github.com/radix-ui/primitives"
   ],
-  "last_run": "2026-12-02T01:36:05.684157+00:00",
-  "last_run_id": "run-89ec77b76504",
+  "last_run": "2026-12-02T10:36:53.884541+00:00",
+  "last_run_id": "run-d639464da826",
   "last_counts": {
     "saved": 8,
-    "skipped": 197,
-    "failed": 36,
+    "skipped": 204,
+    "failed": 38,
     "run": 8,
     "day": 8,
     "per_category": {
-      "ai": 8
+      "coding": 2,
+      "design": 5,
+      "ai": 1
     }
   },
-  "runs": 25
+  "runs": 26
 }

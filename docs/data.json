@@ -1,5 +1,229 @@
 [
   {
+    "name": "radix-ui/primitives",
+    "link": "https://github.com/radix-ui/primitives",
+    "installing": [
+      "npm install -g pnpm",
+      "pnpm install",
+      "npm install"
+    ],
+    "description": "Problem: [](https://radix-ui.com/primitives)\n\nMain modules: Top-level directories and files: AGENTS.md, CODE_OF_CONDUCT.md, LICENSE, README.md, apps, context7.json, e2e, internal, package.json, packages, patches, philosophy.md, playwright.config.ts, pnpm-lock.yaml, pnpm-workspace.yaml, primitives.png, release-process.md, scripts, types, vitest.config.mts\n\nUsage: First, install pnpm if you haven't already. Open your terminal and run: ```bash npm install -g pnpm ``` Then, install the dependencies: ```bash pnpm install ```",
+    "tags": [
+      "accessibility",
+      "colors",
+      "component-library",
+      "design-systems",
+      "radix-ui",
+      "react",
+      "ui",
+      "ui-components",
+      "ui-kit"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 19749,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T10:36:53.873453+00:00"
+  },
+  {
+    "name": "recharts/recharts",
+    "link": "https://github.com/recharts/recharts",
+    "installing": [
+      "npm install recharts react-is",
+      "npm install"
+    ],
+    "description": "Problem: Recharts is a **Redefined** chart library built with [React](https://react.dev/) and [D3](https://d3js.org). The main purpose of this library is to help you to write charts in React applications without any pain. Main principles of Recharts are: 1. **Simply** deploy with React components. 2. **Native** SVG support, lightweight with minimal dependencies. 3. **Declarative** components. Documentation at [recharts.github.io](https://recharts.github.io) and our [storybook](https://recharts.github.io/en-US/storybook) Also see [the wiki](https://github.com/recharts/recharts/wiki). All development is done on the `main` branch. The current latest release and storybook documentation reflects what is on the `release` branch.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CONTRIBUTING.md, DEVELOPING.md, LICENSE, README.md, chromatic.config.json, docker-compose.yml, eslint-suppressions.json, eslint.config.mjs, omnidoc, package-lock.json, package.json, prettier.config.mjs, recharts.iml, scripts, src, storybook, stryker.config.mjs, test, test-umd.html, test-vr, tsconfig.base.json, tsconfig.json, types.d.ts\n\nUsage: ```jsx ``` All the components of Recharts are clearly separated. The LineChart is composed of x axis, tooltip, grid, and line items, and each of them is an independent React Component. The clear separation and composition of components is one of the principle Recharts follows.",
+    "tags": [
+      "chart",
+      "charting-library",
+      "components",
+      "d3",
+      "data-visualisation",
+      "javascript",
+      "react",
+      "recharts",
+      "typescript",
+      "ui"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 27864,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T10:36:50.148312+00:00"
+  },
+  {
+    "name": "codex-team/editor.js",
+    "link": "https://github.com/codex-team/editor.js",
+    "installing": [
+      "npm i @editorjs/editorjs",
+      "npm install"
+    ],
+    "description": "Problem: editorjs.io | documentation | changelog\n\nMain modules: Top-level directories and files: CODEOWNERS, LICENSE, README.md, assets, cypress.config.ts, docs, example, index.html, package.json, public, src, test, tsconfig.build.json, tsconfig.json, tslint.json, types, vite.config.js, vite.config.test.js, yarn.lock\n\nUsage: It's quite simple: 1. Install Editor.js 2. Install tools you need 3. Initialize Editor's instance Install using NPM, Yarn, or [CDN](https://www.jsdelivr.com/package/npm/@editorjs/editorjs): ```bash npm i @editorjs/editorjs ``` Choose and install tools: - [Heading](https://github.com/editor-js/header) - [Quote](https://github.com/editor-js/quote) - [Image](https://github.com/editor-js/image) - [Simple Image](https://github.com/editor-js/simple-image) (without backend requirement) - [List](https://github.com/editor-js/list) - [Checklist](https://github.com/editor-js/checklist) - [Link embed](https://github.com/editor-js/link) - [Embeds](https://github.com/editor-js/embed) (YouTube, Twitch, Vimeo, Gfycat, Instagram, Twitter, etc) - [Table](https://github.com/editor-js/table) - [Delimiter](https://github.com/editor-js/delimiter) - [Warning](https://github.com/editor-js/warning) - [Code](https://github.com/editor-js/code) - [Raw HTML](https://github.com/editor-js/raw) - [Attaches](https://github.com/editor-js/attaches) - [Marker](https://github.com/editor-js/marker) - [Inline Code](https://github.com/editor-js/inline-code) See the [😎 Awesome Editor.js](https://github.com/editor-js/awesome-editorjs) list for more tools. Initialize the Editor: ```html ``` ```javascript import EditorJS from '@editorjs/editorjs' const editor = new EditorJS({ tools: { // ... your tools } }) ```` See details about [Installation](https://editorjs.io/getting-started/) and [Configuration](https://editorjs.io/configuration/) at the documentation.",
+    "tags": [
+      "codex-editor",
+      "editor",
+      "javascript",
+      "json",
+      "redactor",
+      "typescript",
+      "ui",
+      "wysiwyg"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 32015,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T10:36:48.305163+00:00"
+  },
+  {
+    "name": "DioxusLabs/dioxus",
+    "link": "https://github.com/DioxusLabs/dioxus",
+    "installing": [
+      "cargo install --git https://github.com/DioxusLabs/dioxus dioxus-cli --locked",
+      "cargo build"
+    ],
+    "description": "Problem: --> --> --> Website | Examples | Tutorial | 中文 | PT-BR | 日本語 | Türkçe | 한국어 ✨ Dioxus 0.7 is out!!! ✨ --> Build for web, desktop, and mobile, and more with a single codebase. Zero-config setup, integrated hot-reloading, and signals-based state management. Add backend functionality with Server Functions and bundle with our CLI. ```rust fn app() -> Element { let mut count = use_signal(|| 0); rsx! { h1 { \"High-Five counter: {count}\" } button { onclick: move |_| count += 1, \"Up high!\" } button { onclick: move |_| count -= 1, \"Down low!\" } } } ```\n\nMain modules: - Cross-platform apps in three lines of code (web, desktop, mobile, server, and more) - [Ergonomic state management](https://dioxuslabs.com/blog/release-050) combines the best of React, Solid, and Svelte - Built-in featureful, type-safe, fullstack web framework - Integrated bundler for deploying to the web, macOS, Linux, and Windows - Subsecond Rust hot-patching and asset hot-reloading - And more! [Take a tour of Dioxus](https://dioxuslabs.com/learn/0.7/).\n\nUsage: > The examples in the main branch of this repository target the git version of dioxus and the CLI. If you are looking for examples that work with the latest stable release of dioxus, check out the [0.6 branch](https://github.com/DioxusLabs/dioxus/tree/v0.6/examples). The examples in the top level of this repository can be run with: ```sh cargo run --example ``` However, we encourage you to download the dioxus-cli to test out features like hot-reloading. To install the most recent binary CLI, you can use cargo binstall. ```sh curl -fsSL https://dioxuslabs.com/install.sh | bash ``` If this CLI is out-of-date, you can install it directly from git or cargo-binstall ```sh cargo install --git https://github.com/DioxusLabs/dioxus dioxus-cli --locked ``` With the CLI, you can also run examples with the web platform. You will need to disable the default desktop feature and enable the web feature with this command: ```sh dx serve --example --platform web -- --no-default-features ```",
+    "tags": [
+      "android",
+      "css",
+      "desktop",
+      "html",
+      "ios",
+      "native",
+      "react",
+      "rust",
+      "ssr",
+      "ui"
+    ],
+    "category": "design",
+    "language": "Rust",
+    "stars": 39990,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T10:36:46.504121+00:00"
+  },
+  {
+    "name": "unslothai/unsloth",
+    "link": "https://github.com/unslothai/unsloth",
+    "installing": [
+      "brew install --cask unsloth",
+      "docker run -d --name unsloth --gpus all --ipc=host \\",
+      "uv pip install unsloth --torch-backend=auto",
+      "uv pip install torchao",
+      "git clone https://github.com/unslothai/unsloth",
+      "git clone https://github.com/unslothai/unsloth.git",
+      "pip install ."
+    ],
+    "description": "Problem: Unsloth is the first desktop app to run and train models. Features • Quickstart • Notebooks • Documentation\n\nMain modules: Unsloth works on **Windows, Linux, WSL** and **macOS**. We support **Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs** and the **Vulkan** backend.\n\nUsage: Unsloth can be used in three ways: **[Unsloth Desktop](https://unsloth.ai/download)**, the desktop app; **[Unsloth Studio](https://unsloth.ai/docs/new/studio/)**, the web UI; or **Unsloth Core**, the code based version.",
+    "tags": [
+      "agent",
+      "ai",
+      "chatgpt",
+      "deepseek",
+      "fine-tuning",
+      "gemma",
+      "image-generation",
+      "llama",
+      "llm",
+      "llms"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 80629,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T10:36:44.660528+00:00"
+  },
+  {
+    "name": "storybookjs/storybook",
+    "link": "https://github.com/storybookjs/storybook",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Build, test & document components Storybook is a frontend workshop for building UI components and pages in isolation. Thousands of teams use it for UI development, testing, and documentation. Find out more at storybook.js.org !\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CHANGELOG.prerelease.md, CHANGELOG.v1-5.md, CHANGELOG.v6.md, CODEOWNERS, CODE_OF_CONDUCT.md, CONTRIBUTING, CONTRIBUTING.md, CONTRIBUTING.old.md, LICENSE, MAINTAINERS.md, MIGRATION.md, README.md, RESOLUTIONS.md, SECURITY.md, agent-eval, bunfig.toml, code, codecov.yml, dependabot.yml, docs, ecosystem-qa, media, nx.json\n\nUsage: Run this command at the root of an existing project to install and configure Storybook: ```sh npm create storybook@latest ``` Or paste this prompt into your agent: ```text Set up Storybook for me with npm create storybook@latest and follow its instructions precisely ``` Visit [Storybook's website](https://storybook.js.org/?ref=readme) to learn more about Storybook, or follow the [installation guide](https://storybook.js.org/docs/get-started/install?ref=readme) for other package managers and manual setup.",
+    "tags": [
+      "angular",
+      "components",
+      "design-systems",
+      "documentation",
+      "html",
+      "javascript",
+      "react",
+      "react-native",
+      "stories",
+      "storybook"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 91847,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T10:36:40.875923+00:00"
+  },
+  {
+    "name": "react/react",
+    "link": "https://github.com/react/react",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: The library for web and native user interfaces.\n\nMain modules: Top-level directories and files: CHANGELOG.md, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, MAINTAINERS, README.md, ReactVersions.js, SECURITY.md, babel.config-react-compiler.js, babel.config-ts.js, babel.config.js, compiler, fixtures, flow-typed, flow-typed.config.json, package.json, packages, react.code-workspace, scripts, yarn.lock\n\nUsage: React has been designed for gradual adoption from the start, and **you can use as little or as much React as you need**: * Use [Quick Start](https://react.dev/learn) to get a taste of React. * [Add React to an Existing Project](https://react.dev/learn/add-react-to-an-existing-project) to use as little or as much React as you need. * [Create a New React App](https://react.dev/learn/start-a-new-react-project) if you're looking for a powerful JavaScript toolchain.",
+    "tags": [
+      "declarative",
+      "frontend",
+      "javascript",
+      "library",
+      "react",
+      "ui"
+    ],
+    "category": "design",
+    "language": "JavaScript",
+    "stars": 253034,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T10:36:38.927122+00:00"
+  },
+  {
+    "name": "devlikeapro/waha",
+    "link": "https://github.com/devlikeapro/waha",
+    "installing": [
+      "docker run -it --rm -p 3000:3000/tcp --name waha devlikeapro/waha",
+      "cargo install wasm-pack --vers 0.14.0 --locked",
+      "yarn install",
+      "npm install",
+      "make"
+    ],
+    "description": "Problem: WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple engines available!\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, CNAME, Dockerfile, LICENSE, Makefile, README.md, docker-compose, docker-compose.yaml, entrypoint.sh, examples, logo.png, nest-cli.json, package.json, prepare-chatgpt.sh, scripts, src, tests, tsconfig.build.json, tsconfig.json, waha.config.json, yarn.lock\n\nUsage: yarn install",
+    "tags": [
+      "ai-bot",
+      "bot",
+      "http-api",
+      "mcp",
+      "mcp-server",
+      "mcp-whatsapp",
+      "python-bot",
+      "whatsapp",
+      "whatsapp-api",
+      "whatsapp-automation"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 7979,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T10:36:01.373789+00:00"
+  },
+  {
     "name": "huggingface/autotrain-advanced",
     "link": "https://github.com/huggingface/autotrain-advanced",
     "installing": [
