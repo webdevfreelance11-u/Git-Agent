@@ -5961,3 +5961,348 @@ ON DUPLICATE KEY UPDATE profile = VALUES(profile), note = VALUES(note);
 INSERT INTO agent_state (id, state, paused, last_run, next_run) VALUES (1, 'active', 0, '2026-12-02 13:45:18', NULL)
 ON DUPLICATE KEY UPDATE state = 'active', paused = 0, last_run = VALUES(last_run);
 
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('tailwindlabs/prettier-plugin-tailwindcss', 'https://github.com/tailwindlabs/prettier-plugin-tailwindcss', '["npm install -D prettier prettier-plugin-tailwindcss","npm install"]', 'Problem: A [Prettier v3+](https://prettier.io/) plugin for Tailwind CSS v3.0+ that automatically sorts classes based on [our recommended class order](https://tailwindcss.com/blog/automatic-class-sorting-with-prettier#how-classes-are-sorted).\n\nMain modules: Top-level directories and files: CHANGELOG.md, LICENSE, README.md, knip.json, package.json, pnpm-lock.yaml, prettier.config.js, scripts, src, tests, tsconfig.json, tsdown.config.ts, vitest.config.ts\n\nUsage: To get started, install `prettier-plugin-tailwindcss` as a dev-dependency: ```sh npm install -D prettier prettier-plugin-tailwindcss ``` Then add the plugin to your [Prettier configuration](https://prettier.io/docs/en/configuration.html): ```json5 // .prettierrc { "plugins": ["prettier-plugin-tailwindcss"] } ``` When using a JavaScript config, you can import the types for IntelliSense: ```js // prettier.config.js /** @type {import(''prettier'').Config & import(''prettier-plugin-tailwindcss'').PluginOptions} */ export default { plugins: ["prettier-plugin-tailwindcss"], } ```', '[]', 'design', 'TypeScript', 7130, 'MIT', '["tags"]', 864689466, '2026-12-02 18:02:21')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/tailwindlabs/prettier-plugin-tailwindcss', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/tailwindlabs/prettier-plugin-tailwindcss'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_design (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('tailwindlabs/tailwindcss-typography', 'https://github.com/tailwindlabs/tailwindcss-typography', '["npm install -D @tailwindcss/typography","npm install"]', 'Problem: The official Tailwind CSS Typography plugin provides a set of `prose` classes you can use to add beautiful typographic defaults to any vanilla HTML you don’t control, like HTML rendered from Markdown, or pulled from a CMS. ```html {{ markdown }} ``` To see what it looks like in action, check out our [live demo](https://play.tailwindcss.com/uj1vGACRJA?layout=preview) on Tailwind Play. ---\n\nMain modules: Top-level directories and files: CHANGELOG.md, LICENSE, README.md, demo, jest, package-lock.json, package.json, scripts, src\n\nUsage: Install the plugin from npm: ```shell npm install -D @tailwindcss/typography ``` Then add the plugin to your main `style.css` file: ```diff @import "tailwindcss"; + @plugin "@tailwindcss/typography"; ``` If you are still using **Tailwind CSS v3**, add the plugin to your `tailwind.config.js` file: ```js // tailwind.config.js module.exports = { theme: { // ... }, plugins: [ require(''@tailwindcss/typography''), // ... ], } ``` ---', '[]', 'design', 'JavaScript', 6492, 'MIT', '["tags"]', 864689466, '2026-12-02 18:02:22')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/tailwindlabs/tailwindcss-typography', 'design', 'repositories_design', id FROM repositories_design WHERE link = 'https://github.com/tailwindlabs/tailwindcss-typography'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('redwoodjs/graphql', 'https://github.com/redwoodjs/graphql', '["npm install"]', 'Problem: RedwoodGraphQL _by Tom Preston-Werner, Peter Pistorius, Rob Cameron, David Price, and more than 250 amazing contributors (see end of file for a full list)._ **NOTE** > ⚡ **Big News** — We’ve launched **[RedwoodSDK](https://github.com/redwoodjs/sdk)**, a modern React framework for building full-stack web apps on Cloudflare. ---\n\nMain modules: Top-level directories and files: CHANGELOG.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, CONTRIBUTORS.md, LICENSE, README.md, SECURITY.md, __fixtures__, babel.config.js, docs, lerna.json, nx.json, package.json, packages, prettier.config.js, tasks, tsconfig.compilerOption.json, tsconfig.eslint.json, tsconfig.json, yarn.config.cjs, yarn.lock\n\nUsage: Install with: npm install', '["apollo","graphql","jamstack","prisma","react"]', 'coding', 'TypeScript', 17579, 'MIT', '[]', 864689466, '2026-12-02 18:02:24')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/redwoodjs/graphql', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/redwoodjs/graphql'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('graphql-go/graphql', 'https://github.com/graphql-go/graphql', '["go get github.com/graphql-go/graphql","go mod download"]', 'Problem: An implementation of GraphQL for Go / Golang\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, abstract_test.go, benchutil, definition.go, definition_extended_test.go, definition_test.go, directives.go, directives_test.go, enum_type_test.go, examples, executor.go, executor_extended_test.go, executor_internal_test.go, executor_resolve_test.go, executor_schema_test.go, executor_test.go, extensions.go, extensions_test.go, go.mod, gqlerrors, graphql.go, graphql_bench_test.go, graphql_test.go\n\nUsage: To install the library, run: ```bash go get github.com/graphql-go/graphql ``` The following is a simple example which defines a schema with a single `hello` string-type field and a `Resolve` method which returns the string `world`. A GraphQL query is performed against this schema with the resulting output printed in JSON format. ```go package main import ( "encoding/json" "fmt" "log" "github.com/graphql-go/graphql" ) func main() { // Schema fields := graphql.Fields{ "hello": &graphql.Field{ Type: graphql.String, Resolve: func(p graphql.ResolveParams) (interface{}, error) { return "world", nil }, }, } rootQuery := graphql.ObjectConfig{Name: "RootQuery", Fields: fields} schemaConfig := graphql.SchemaConfig{Query: graphql.NewObject(rootQuery)} schema, err := graphql.NewSchema(schemaConfig) if err != nil { log.Fatalf("failed to create new schema, error: %v", err) } // Query query := ` { hello } ` params := graphql.Params{Schema: schema, RequestString: query} r := graphql.Do(params) if len(r.Errors) > 0 { log.Fatalf("failed to execute graphql operation, errors: %+v", r.Errors) } rJSON, _ := json.Marshal(r) fmt.Printf("%s \\n", rJSON) // {"data":{"hello":"world"}} } ``` For more complex examples, refer to the [examples/](https://github.com/graphql-go/graphql/tree/master/examples/) directory and [graphql_test.go](https://github.com/graphql-go/graphql/blob/master/graphql_test.go).', '["graphql","graphql-go","subscriptions"]', 'coding', 'Go', 10145, 'MIT', '[]', 864689466, '2026-12-02 18:02:25')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/graphql-go/graphql', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/graphql-go/graphql'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('graphql/graphql-js', 'https://github.com/graphql/graphql-js', '["npm install --save graphql","yarn add graphql","npm install graphql@git://github.com/graphql/graphql-js.git#npm","npm install"]', 'Problem: A reference implementation of GraphQL for JavaScript\n\nMain modules: Top-level directories and files: LICENSE, README.md, benchmark, cspell.yml, eslint.config.mjs, integrationTests, package-lock.json, package.json, resources, src, tsconfig.json, website\n\nUsage: A general overview of GraphQL is available in the [README](https://github.com/graphql/graphql-spec/blob/main/README.md) for the [Specification for GraphQL](https://github.com/graphql/graphql-spec). That overview describes a simple set of GraphQL examples that exist as [tests](src/__tests__) in this repository. A good way to get started with this repository is to walk through that README and the corresponding tests in parallel.', '["graphql","graphql-js"]', 'coding', 'TypeScript', 20352, 'MIT', '[]', 864689466, '2026-12-02 18:02:29')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/graphql/graphql-js', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/graphql/graphql-js'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('dotansimha/graphql-code-generator', 'https://github.com/dotansimha/graphql-code-generator', '["pnpm add graphql","pnpm add -D @graphql-codegen/cli","npm install"]', 'Problem: [](https://badge.fury.io/js/%40graphql-codegen%2Fcli) [https://the-guild.dev/graphql/codegen](https://the-guild.dev/graphql/codegen) GraphQL Code Generator is a tool that generates code out of your GraphQL schema. Whether you are developing a frontend or backend, you can utilize GraphQL Code Generator to generate output from your GraphQL Schema and GraphQL Documents (query/mutation/subscription/fragment). By analyzing the schema and documents and parsing it, GraphQL Code Generator can output code at a wide variety of formats, based on pre-defined templates or based on custom user-defined ones. Regardless of the language that you''re using, GraphQL Code Generator has you covered. GraphQL Code Generator lets you choose the output that you need, based on _plugins_, which are very flexible and customizable. You can also write your _plugins_ to generate custom outputs that match your needs. You can try this tool live on your browser and see some useful examples. Check out [GraphQL Code Generator Live Examples](https://the-guild.dev/graphql/codegen/#live-demo). We currently support and maintain [these plugins](https://the-guild.dev/graphql/codegen/plugins) (TypeScript, Flow, React, Angular, MongoDB, Stencil, Reason, and some more), and there is an active community that writes and maintains custom plugins.\n\nMain modules: Top-level directories and files: AGENTS.md, LICENSE, README.md, agents, babel.config.js, dev-test, eslint.config.mjs, examples, logo.svg, package.json, packages, patches, pnpm-lock.yaml, pnpm-workspace.yaml, prettier.config.mjs, renovate.json, scripts, tsconfig.build.json, tsconfig.json, tsconfig.spec.json, vitest.config.mts, website\n\nUsage: > You can find the complete instructions in > [GraphQL Code Generator website](https://the-guild.dev/graphql/codegen/docs/getting-started/installation). Start by installing the basic deps of GraphQL Codegen: ```bash pnpm add graphql pnpm add -D @graphql-codegen/cli ``` GraphQL Code Generator lets you setup everything by simply running the following command: ```bash pnpm graphql-codegen init ``` Question by question, it will guide you through the whole process of setting up a schema, selecting plugins, picking a destination of a generated file, and a lot more. If you wish to [manually setup codegen, follow these instructions](https://the-guild.dev/graphql/codegen/docs/getting-started/installation).', '["android","angular","code-generator","codegen","csharp","graphql","graphql-schema","java","react","resolvers"]', 'coding', 'TypeScript', 11272, 'MIT', '[]', 864689466, '2026-12-02 18:02:30')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/dotansimha/graphql-code-generator', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/dotansimha/graphql-code-generator'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('ardatan/graphql-tools', 'https://github.com/ardatan/graphql-tools', '["npm install"]', 'Problem: [](https://graphql-tools.com) [](https://badge.fury.io/js/%40graphql-tools%2Futils) [](https://github.com/ardatan/graphql-tools/actions) [](https://discord.gg/xud7bH9) [](https://github.com/prettier/prettier) [![renovate-app badge][renovate-badge]][renovate-app] [renovate-badge]: https://img.shields.io/badge/renovate-app-blue.svg [renovate-app]: https://renovateapp.com/ This package provides a few useful ways to create a GraphQL schema: 1. Use the GraphQL schema language to [generate a schema](https://graphql-tools.com/docs/generate-schema) with full support for resolvers, interfaces, unions, and custom scalars. The schema produced is completely compatible with [GraphQL.js](https://github.com/graphql/graphql-js). 2. [Mock your GraphQL API](https://graphql-tools.com/docs/mocking) with fine-grained per-type mocking 3. Automatically [stitch multiple schemas together](https://www.graphql-tools.com/docs/stitch-combining-schemas) into one larger API\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.md, SECURITY.md, babel.config.js, bob.config.js, eslint.config.cjs, jest.config.js, package-lock.json, package.json, packages, patches, prettier.config.mjs, renovate.json, scripts, tsconfig.build.json, tsconfig.json, vitest.config.ts, website\n\nUsage: Install with: npm install', '["graphql","graphql-api","graphql-js","graphql-schema","javascript","mock","schema-language","schema-stitching","typescript"]', 'coding', 'TypeScript', 5439, 'MIT', '[]', 864689466, '2026-12-02 18:02:33')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/ardatan/graphql-tools', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/ardatan/graphql-tools'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('MichalLytek/type-graphql', 'https://github.com/MichalLytek/type-graphql', '["npm install"]', 'Problem: **TypeGraphQL** makes developing GraphQL APIs an enjoyable process, i.e. by defining the schema using only classes and a bit of decorator magic. So, to create types like object type or input type, we use a kind of DTO class. For example, to declare `Recipe` type we simply create a class and annotate it with decorators: ```ts @ObjectType() class Recipe { @Field(type => ID) id: string; @Field() title: string; @Field(type => [Rate]) ratings: Rate[]; @Field({ nullable: true }) averageRating?: number; } ``` And we get the corresponding part of the schema in SDL: ```graphql type Recipe { id: ID! title: String! ratings: [Rate!]! averageRating: Float } ``` Then we can create queries, mutations and field resolvers. For this purpose, we use controller-like classes that are called "resolvers" by convention. We can also use awesome features like dependency injection and auth guards: ```ts @Resolver(Recipe) class RecipeResolver { // dependency injection constructor(private recipeService: RecipeService) {} @Query(returns => [Recipe]) recipes() { return this.recipeService.findAll(); } @Mutation() @Authorized(Roles.Admin) // auth guard removeRecipe(@Arg("id") id: string): boolean { return this.recipeService.removeById(id); } @FieldResolver() averageRating(@Root() recipe: Recipe) { return recipe.ratings.reduce((a, b) => a + b, 0) / recipe.ratings.length; } } ``` And in this simple way, we get this part of the schema in SDL: ```graphql type Query { recipes: [Recipe!]! } type Mutation { removeRecipe(id: String!): Boolean! } ```\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.md, benchmarks, cspell.json, docs, examples, images, jest.config.cts, package-lock.json, package.json, scripts, sponsorkit.config.mts, src, tests, tsconfig.cjs.json, tsconfig.esm.json, tsconfig.json, tsconfig.typings.json, website\n\nUsage: A full getting started guide with a simple walkthrough (tutorial) can be found at [getting started docs](https://typegraphql.com/docs/getting-started.html).', '["api","controllers","decorators","gql","graphql","graphql-js","graphql-schema","hacktoberfest","resolvers","schema"]', 'coding', 'TypeScript', 8092, 'MIT', '[]', 864689466, '2026-12-02 18:02:35')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/MichalLytek/type-graphql', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/MichalLytek/type-graphql'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO agent_logs (run_id, repo_link, category, action, reason, timestamp)
+VALUES
+('run-da621ef8fcbc', 'https://github.com/scikit-learn/scikit-learn', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/apache/tvm', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/onnx/onnx', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/stfc/qiskit-machine-learning', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/kubeflow/pipelines', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/replicate/cog', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/nabidalam/road-to-machine-learning', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/lutzroeder/netron', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/online-ml/river', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/sktime/sktime', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/nvidia/cuml', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/rushter/mlalgorithms', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/skrub-data/skrub', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/yanshengjia/ml-road', NULL, 'skipped', 'excluded keyword (practice)', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/fastmachinelearning/hls4ml', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/nilearn/nilearn', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning', NULL, 'skipped', 'excluded keyword (tutorial)', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/transformers', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/rohitg00/ai-engineering-from-scratch', NULL, 'skipped', 'excluded keyword (tutorial)', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/labmlai/annotated_deep_learning_paper_implementations', NULL, 'skipped', 'excluded keyword (tutorial)', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/keras-team/keras', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/deepfakes/faceswap', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/ageitgey/face_recognition', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/roboflow/supervision', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/microsoft/qlib', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/paperless-ngx/paperless-ngx', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/apache/airflow', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/streamlit/streamlit', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/ray-project/ray', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/gradio-app/gradio', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/deepspeedai/deepspeed', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/itzcrazykns/vane', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/qdrant/qdrant', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/explosion/spacy', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/lightning-ai/pytorch-lightning', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/codex', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/whisper', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/codex-plugin-cc', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/gpt-oss', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/tiktoken', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/codex-security', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/openai-node', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/parameter-golf', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/openai-agents-js', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/openai-go', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/human-eval', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/chatkit-js', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/openai-cua-sample-app', NULL, 'skipped', 'excluded keyword (sample)', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/mcp-extensions', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openai/openai-cli', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/salesforce/design-system-react', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/carbon-design-system/carbon', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/strapi/design-system', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/tencent/tdesign', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/seek-oss/braid-design-system', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/meta/astryx', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/intuit/design-systems-cli', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/hashicorp/design-system', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/teradata/covalent', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/cloudscape-design/components', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/carbon-design-system/carbon-components-svelte', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/razorpay/blade', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/primer/react', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/uxpin/adele', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/cosscom/ui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/arvindrk/extract-design-system', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/digital-go-jp/design-system-example-components-react', NULL, 'skipped', 'does not match include terms, topics or owners', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/leonxlnx/taste-skill', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/mui/material-ui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/saadeghi/daisyui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/chakra-ui/chakra-ui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/onlook-dev/onlook', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/markmead/hyperui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/mui/base-ui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/akveo/react-native-ui-kitten', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/grommet/grommet', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/unovue/reka-ui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/chakra-ui/panda', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/arco-design/arco-design', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/nateherkai/scroll-craft', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/system-ui/theme-ui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/alibaba-fusion/next', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/pinterest/gestalt', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/next.js', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/swr', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/turborepo', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/vercel', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/satori', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/micro', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/serve', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/ncc', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/styled-jsx', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/eve', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/examples', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/next-app-router-playground', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/workflow', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/chat', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/nft', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel/avatar', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/coddingtonbear/obsidian-local-rest-api', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/bbernhard/signal-cli-rest-api', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/tableau/rest-api-samples', NULL, 'skipped', 'excluded keyword (sample)', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/lukeautry/tsoa', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/plutov/paypal', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/theowni/damn-vulnerable-restaurant-api-game', NULL, 'skipped', 'does not match include terms, topics or owners', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/go-goyave/goyave', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/devlikeapro/waha', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/rs/rest-layer', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/medaziz11/uptime-kuma-web-api', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/oxidecomputer/dropshot', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/wp-api/node-wpapi', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/microsoft/restler-fuzzer', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/watscho/express-mongodb-rest-api-boilerplate', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/octokit/rest.js', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/fastapi/fastapi', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/hoppscotch/hoppscotch', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/mudler/localai', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/ccxt/ccxt', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/trpc/trpc', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/kong/insomnia', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/the-vibe-company/quivr', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/hasura/graphql-engine', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/go-chi/chi', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/wwebjs/whatsapp-web.js', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/mswjs/msw', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/joeanamier/tiktokdownloader', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/rmyndharis/openwa', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/scalar/scalar', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/flaresolverr/flaresolverr', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/jsdoc/jsdoc', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/gotenberg/gotenberg', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/xszyou/fay', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/langchain', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/langgraph', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/deepagents', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/langchainjs', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/openwiki', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/local-deep-researcher', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/chat-langchain', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/langgraphjs', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/social-media-agent', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/langchain-nextjs-template', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/deepagentsjs', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/langgraph-swarm-py', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/openevals', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/react-agent', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/design-agent', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/agentevals', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/nexscope-ai/ecommerce-skills', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/leaperone/multipost-extension', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/aaron-he-zhu/aaron-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/illyism/seo-skills', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/gitcoffee-os/postbot', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/elvisun/newsjack', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/eliasdabbas/advertools', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/dansugc/reverse-engineer-marketing', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/pymc-labs/pymc-marketing', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/warmbly/warmbly', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/indranilbanerjee/digital-marketing-pro', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/boringmarketer/boring-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/elmohq/elmo', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openclaudia/openclaudia-skills', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/bcms/cms', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/brianrwagner/ai-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/vercel-labs/marketing-team-eve-template', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/shadcn-ui/ui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/shadcn-ui/lint', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/shadcn-ui/chatbot-template', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/catalyst-team/catalyst', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/apple/axlearn', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/deepchem/deepchem', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/nvidia/physicsnemo', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/nvidiagameworks/kaolin', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/facebookresearch/pytorchvideo', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/shenweichen/deepctr', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/open-mmlab/mmengine', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/openvinotoolkit/open_model_zoo', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/pyt-team/topomodelx', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/aleximmer/laplace', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/aeon-toolkit/aeon', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/hpcaitech/colossalai', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/datalab-to/marker', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/diffusers', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/jaidedai/easyocr', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/humansignal/label-studio', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/deezer/spleeter', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/systran/faster-whisper', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/pytorch-image-models', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/smolagents', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/lerobot', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/open-r1', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/datasets', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/peft', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/candle', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/trl', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/sentence-transformers', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/transformers.js', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/speech-to-speech', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/tokenizers', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/chat-ui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/accelerate', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/alignment-handbook', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/text-embeddings-inference', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/autotrain-advanced', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/react/react', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/storybookjs/storybook', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/unslothai/unsloth', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/dioxuslabs/dioxus', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/codex-team/editor.js', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/recharts/recharts', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/radix-ui/primitives', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/kivy/kivy', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/youzan/vant-weapp', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/oblador/react-native-vector-icons', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/rjsf-team/react-jsonschema-form', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/tamagui/tamagui', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/formkit/auto-animate', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/tomschimansky/customtkinter', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/mayswind/ariang', NULL, 'skipped', 'already saved', '2026-12-02 18:01:17'),
+('run-da621ef8fcbc', 'https://github.com/automl/auto-sklearn', 'ai', 'failed', 'description has 47 words; minimum is 60', '2026-12-02 18:01:19'),
+('run-da621ef8fcbc', 'https://github.com/rust-ml/linfa', 'ai', 'failed', 'description has 35 words; minimum is 60', '2026-12-02 18:01:21'),
+('run-da621ef8fcbc', 'https://github.com/gunthercox/chatterbot', 'ai', 'failed', 'description has 57 words; minimum is 60', '2026-12-02 18:01:24'),
+('run-da621ef8fcbc', 'https://github.com/openai/openai-python', 'coding', 'failed', 'description has 59 words; minimum is 60', '2026-12-02 18:01:25'),
+('run-da621ef8fcbc', 'https://github.com/openai/openai-agents-python', 'ai', 'failed', 'description has 51 words; minimum is 60', '2026-12-02 18:01:27'),
+('run-da621ef8fcbc', 'https://github.com/openai/php2shell-checker', 'other', 'failed', 'description has 17 words; minimum is 60; description is missing the problem section; description is missing the usage section', '2026-12-02 18:01:28'),
+('run-da621ef8fcbc', 'https://github.com/openai/frontier-evals', 'coding', 'failed', 'description has 22 words; minimum is 60', '2026-12-02 18:01:30'),
+('run-da621ef8fcbc', 'https://github.com/openai/codex-action', 'coding', 'failed', 'description has 32 words; minimum is 60; description is missing the problem section', '2026-12-02 18:01:32'),
+('run-da621ef8fcbc', 'https://github.com/priceline/design-system', 'design', 'failed', 'description is missing the usage section', '2026-12-02 18:01:33'),
+('run-da621ef8fcbc', 'https://github.com/daangn/seed-design', 'design', 'failed', 'description has 57 words; minimum is 60', '2026-12-02 18:01:35'),
+('run-da621ef8fcbc', 'https://github.com/skeletonlabs/skeleton', 'design', 'failed', 'description has 41 words; minimum is 60', '2026-12-02 18:01:36'),
+('run-da621ef8fcbc', 'https://github.com/chakra-ui/ark', 'design', 'failed', 'description has 38 words; minimum is 60', '2026-12-02 18:01:38'),
+('run-da621ef8fcbc', 'https://github.com/dickwu/apple-design-skill', 'design', 'failed', 'description has 40 words; minimum is 60; description is missing the usage section', '2026-12-02 18:01:40'),
+('run-da621ef8fcbc', 'https://github.com/vercel/next-learn', 'design', 'failed', 'description has 33 words; minimum is 60', '2026-12-02 18:01:41'),
+('run-da621ef8fcbc', 'https://github.com/vercel/react-tweet', 'other', 'failed', 'description has 32 words; minimum is 60', '2026-12-02 18:01:43'),
+('run-da621ef8fcbc', 'https://github.com/vercel/fun', 'coding', 'failed', 'description has 41 words; minimum is 60', '2026-12-02 18:01:45'),
+('run-da621ef8fcbc', 'https://github.com/vercel/edge-runtime', 'coding', 'failed', 'description has 46 words; minimum is 60', '2026-12-02 18:01:46'),
+('run-da621ef8fcbc', 'https://github.com/typicode/json-server', 'design', 'failed', 'description has 42 words; minimum is 60', '2026-12-02 18:01:47'),
+('run-da621ef8fcbc', 'https://github.com/tableau/server-client-python', 'coding', 'failed', 'description has 46 words; minimum is 60', '2026-12-02 18:01:49'),
+('run-da621ef8fcbc', 'https://github.com/markuspfundstein/mcp-obsidian', 'coding', 'failed', 'description has 39 words; minimum is 60', '2026-12-02 18:01:50'),
+('run-da621ef8fcbc', 'https://github.com/nntaoli-project/goex', 'coding', 'failed', 'description has 51 words; minimum is 60', '2026-12-02 18:01:52'),
+('run-da621ef8fcbc', 'https://github.com/hahn-th/homematicip-rest-api', 'coding', 'failed', 'description has 59 words; minimum is 60', '2026-12-02 18:01:54'),
+('run-da621ef8fcbc', 'https://github.com/public-apis/public-apis', 'coding', 'failed', 'description is missing the usage section', '2026-12-02 18:01:55'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/open-swe', 'ai', 'failed', 'description has 54 words; minimum is 60', '2026-12-02 18:01:57'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/langmem', 'ai', 'failed', 'description is missing the problem section', '2026-12-02 18:01:58'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/langchain-skills', 'coding', 'failed', 'description has 52 words; minimum is 60; description is missing the problem section', '2026-12-02 18:02:00'),
+('run-da621ef8fcbc', 'https://github.com/langchain-ai/lca-lc-foundations', 'coding', 'failed', 'description has 53 words; minimum is 60', '2026-12-02 18:02:01'),
+('run-da621ef8fcbc', 'https://github.com/coreyhaines31/marketingskills', 'marketing', 'failed', 'description has 59 words; minimum is 60', '2026-12-02 18:02:03'),
+('run-da621ef8fcbc', 'https://github.com/parthjadhav/app-store-screenshots', 'design', 'failed', 'description has 41 words; minimum is 60', '2026-12-02 18:02:04'),
+('run-da621ef8fcbc', 'https://github.com/liyupi/ai-promo-video-maker', 'marketing', 'failed', 'description is missing the usage section', '2026-12-02 18:02:05'),
+('run-da621ef8fcbc', 'https://github.com/shadcn-ui/cn', 'design', 'failed', 'description has 54 words; minimum is 60', '2026-12-02 18:02:07'),
+('run-da621ef8fcbc', 'https://github.com/mbadry1/deeplearning.ai-summary', 'ai', 'failed', 'description is missing the usage section', '2026-12-02 18:02:09'),
+('run-da621ef8fcbc', 'https://github.com/aymericdamien/topdeeplearning', 'ai', 'failed', 'description has 21 words; minimum is 60; description is missing the usage section', '2026-12-02 18:02:10'),
+('run-da621ef8fcbc', 'https://github.com/ritchieng/deep-learning-wizard', 'ai', 'failed', 'description is missing the usage section', '2026-12-02 18:02:12'),
+('run-da621ef8fcbc', 'https://github.com/picovoice/porcupine', 'coding', 'failed', 'description is missing the usage section', '2026-12-02 18:02:13'),
+('run-da621ef8fcbc', 'https://github.com/huggingface/skills', 'ai', 'failed', 'description has 43 words; minimum is 60', '2026-12-02 18:02:15'),
+('run-da621ef8fcbc', 'https://github.com/sveltejs/svelte', 'design', 'failed', 'description has 54 words; minimum is 60', '2026-12-02 18:02:16'),
+('run-da621ef8fcbc', 'https://github.com/palantir/blueprint', 'design', 'failed', 'description has 29 words; minimum is 60', '2026-12-02 18:02:18'),
+('run-da621ef8fcbc', 'https://github.com/tailwindlabs/tailwindcss', 'design', 'failed', 'description has 52 words; minimum is 60', '2026-12-02 18:02:19'),
+('run-da621ef8fcbc', 'https://github.com/tailwindlabs/prettier-plugin-tailwindcss', 'design', 'saved', 'saved in design; design scored 4 above threshold (keywords=css,tailwind; language=typescript); candidates: ai=0; design=4 (keywords=css,tailwind; language=typescript); coding=4 (keywords=api,framework; language=typescript); marketing=2 (language=typescript)', '2026-12-02 18:02:21'),
+('run-da621ef8fcbc', 'https://github.com/tailwindlabs/tailwindcss-typography', 'design', 'saved', 'saved in design; design scored 5 above threshold (keywords=css,tailwind,typography; language=javascript); candidates: ai=0; design=5 (keywords=css,tailwind,typography; language=javascript); coding=2 (keywords=api,framework); marketing=2 (language=javascript)', '2026-12-02 18:02:22'),
+('run-da621ef8fcbc', 'https://github.com/redwoodjs/graphql', 'coding', 'saved', 'saved in coding; coding scored 13 above threshold (topics=graphql; keywords=api,authentication,backend,database,framework,graphql; language=typescript); candidates: ai=0; design=6 (keywords=css,figma,tailwind,user experience; language=typescript); coding=13 (topics=graphql; keywords=api,authentication,backend,database,framework,graphql; language=typescript); marketing=2 (language=typescript)', '2026-12-02 18:02:24'),
+('run-da621ef8fcbc', 'https://github.com/graphql-go/graphql', 'coding', 'saved', 'saved in coding; coding scored 7 above threshold (topics=graphql; keywords=graphql,library; language=go); candidates: ai=0; design=0; coding=7 (topics=graphql; keywords=graphql,library; language=go); marketing=0', '2026-12-02 18:02:25'),
+('run-da621ef8fcbc', 'https://github.com/nestjs/graphql', 'coding', 'failed', 'description has 44 words; minimum is 60', '2026-12-02 18:02:27'),
+('run-da621ef8fcbc', 'https://github.com/graphql/graphql-js', 'coding', 'saved', 'saved in coding; coding scored 7 above threshold (topics=graphql; keywords=graphql,library; language=typescript); candidates: ai=0; design=2 (language=typescript); coding=7 (topics=graphql; keywords=graphql,library; language=typescript); marketing=2 (language=typescript)', '2026-12-02 18:02:29'),
+('run-da621ef8fcbc', 'https://github.com/dotansimha/graphql-code-generator', 'coding', 'saved', 'saved in coding; coding scored 8 above threshold (topics=graphql; keywords=backend,cli,graphql; language=typescript); candidates: ai=0; design=2 (language=typescript); coding=8 (topics=graphql; keywords=backend,cli,graphql; language=typescript); marketing=2 (language=typescript)', '2026-12-02 18:02:30'),
+('run-da621ef8fcbc', 'https://github.com/neo4j/graphql', 'coding', 'failed', 'description has 56 words; minimum is 60', '2026-12-02 18:02:32'),
+('run-da621ef8fcbc', 'https://github.com/ardatan/graphql-tools', 'coding', 'saved', 'saved in coding; coding scored 8 above threshold (topics=graphql; keywords=api,graphql,library; language=typescript); candidates: ai=0; design=2 (language=typescript); coding=8 (topics=graphql; keywords=api,graphql,library; language=typescript); marketing=2 (language=typescript)', '2026-12-02 18:02:33'),
+('run-da621ef8fcbc', 'https://github.com/michallytek/type-graphql', 'coding', 'saved', 'saved in coding; coding scored 11 above threshold (topics=api,graphql; keywords=api,framework,graphql; language=typescript); candidates: ai=0; design=2 (language=typescript); coding=11 (topics=api,graphql; keywords=api,framework,graphql; language=typescript); marketing=2 (language=typescript)', '2026-12-02 18:02:35');
+
+INSERT INTO training_profile (id, profile, approved_version) VALUES (1, '{"name":"Quality-first AI, design, API and marketing profile","include_terms":["machine learning","design system","rest api","marketing automation","deep learning","ux design","graphql","seo","llm","ui kit","cli framework","growth marketing","rag","graphic design","sdk library","marketing analytics","computer vision","figma tailwind","compiler","content marketing","ai agent","component library","backend framework","crm","tokenizer","web design","devops tooling","email marketing"],"include_topics":["machine-learning","design-system","api","marketing","deep-learning","ui","graphql","seo","llm","ux","cli","growth","generative-ai","figma","developer-tools","analytics","ai-agents","web-design","framework","marketing-automation","transformers","tailwindcss","database","email-marketing","nlp","component-library","testing","advertising"],"languages":["Python","TypeScript","JavaScript","Go","Rust","Java","PHP","CSS","HTML","Jupyter Notebook"],"min_stars":200,"updated_within_months":6,"licenses":["MIT","Apache-2.0","BSD-3-Clause","GPL-3.0","MPL-2.0"],"owners_include":["openai","vercel","langchain-ai","shadcn-ui","huggingface","tailwindlabs","figma","google-research","meta-llama"],"owners_exclude":[],"repos_exclude":[],"keywords_exclude":["tutorial","homework","assignment","interview","practice","sample","awesome-list","cheatsheet"],"skip_forks":true,"skip_archived":true,"fields":["name","link","installing","description","tags","category","language","stars","license"],"description_rules":{"min_words":60,"required_sections":["problem","modules","usage"]},"limits":{"max_per_run":8,"max_per_day":200,"max_per_category_per_day":{"ai":70,"design":50,"coding":50,"marketing":20,"other":10},"run_interval_hours":1},"missing_data":{"store_null":true,"list_missing_fields":true},"categories":[{"slug":"ai","label":"AI / ML / DL / LLM","threshold":3.0,"position":1,"keywords":["machine learning","deep learning","llm","neural","transformer","rag","vector","nlp","computer vision","diffusion","agent","tokenizer","ai tokens","prompt","inference","fine-tuning"],"topics":["machine-learning","deep-learning","llm","ai","artificial-intelligence","generative-ai","ai-agents","transformers","nlp","computer-vision","rag","vector-database","tokenizer","prompt-engineering"],"languages":["Python","Jupyter Notebook","C++"],"daily_limit":70},{"slug":"design","label":"Graphic / UX / UI Design","threshold":3.0,"position":2,"keywords":["ui kit","design system","ux","user experience","graphic design","figma","tailwind","css","component library","icon","illustration","typography","web design","dashboard","landing page"],"topics":["design-system","ui","ux","figma","graphic-design","web-design","css","tailwindcss","component-library","icons","illustration","typography","frontend"],"languages":["CSS","HTML","TypeScript","JavaScript"],"daily_limit":50},{"slug":"coding","label":"Coding / API / Tools","threshold":3.0,"position":3,"keywords":["api","rest api","graphql","framework","cli","sdk","library","backend","database","devops","testing","compiler","tooling","authentication","api gateway"],"topics":["api","rest-api","graphql","cli","framework","backend","developer-tools","sdk","database","testing","devops","compiler"],"languages":["Python","Go","Rust","Java","TypeScript","PHP","Ruby"],"daily_limit":50},{"slug":"marketing","label":"Marketing / SEO / Growth","threshold":3.0,"position":4,"keywords":["marketing","seo","growth","campaign","analytics","content marketing","email marketing","crm","lead generation","advertising"],"topics":["marketing","seo","growth","analytics","marketing-automation","email-marketing","advertising","crm"],"languages":["TypeScript","JavaScript","Python","PHP"],"daily_limit":20},{"slug":"other","label":"Other","threshold":0.0,"position":5,"keywords":[],"topics":[],"languages":[],"daily_limit":10}]}', 864689466)
+ON DUPLICATE KEY UPDATE profile = VALUES(profile), approved_version = VALUES(approved_version);
+
+INSERT INTO training_versions (id, profile, note, approved_at) VALUES (864689466, '{"name":"Quality-first AI, design, API and marketing profile","include_terms":["machine learning","design system","rest api","marketing automation","deep learning","ux design","graphql","seo","llm","ui kit","cli framework","growth marketing","rag","graphic design","sdk library","marketing analytics","computer vision","figma tailwind","compiler","content marketing","ai agent","component library","backend framework","crm","tokenizer","web design","devops tooling","email marketing"],"include_topics":["machine-learning","design-system","api","marketing","deep-learning","ui","graphql","seo","llm","ux","cli","growth","generative-ai","figma","developer-tools","analytics","ai-agents","web-design","framework","marketing-automation","transformers","tailwindcss","database","email-marketing","nlp","component-library","testing","advertising"],"languages":["Python","TypeScript","JavaScript","Go","Rust","Java","PHP","CSS","HTML","Jupyter Notebook"],"min_stars":200,"updated_within_months":6,"licenses":["MIT","Apache-2.0","BSD-3-Clause","GPL-3.0","MPL-2.0"],"owners_include":["openai","vercel","langchain-ai","shadcn-ui","huggingface","tailwindlabs","figma","google-research","meta-llama"],"owners_exclude":[],"repos_exclude":[],"keywords_exclude":["tutorial","homework","assignment","interview","practice","sample","awesome-list","cheatsheet"],"skip_forks":true,"skip_archived":true,"fields":["name","link","installing","description","tags","category","language","stars","license"],"description_rules":{"min_words":60,"required_sections":["problem","modules","usage"]},"limits":{"max_per_run":8,"max_per_day":200,"max_per_category_per_day":{"ai":70,"design":50,"coding":50,"marketing":20,"other":10},"run_interval_hours":1},"missing_data":{"store_null":true,"list_missing_fields":true},"categories":[{"slug":"ai","label":"AI / ML / DL / LLM","threshold":3.0,"position":1,"keywords":["machine learning","deep learning","llm","neural","transformer","rag","vector","nlp","computer vision","diffusion","agent","tokenizer","ai tokens","prompt","inference","fine-tuning"],"topics":["machine-learning","deep-learning","llm","ai","artificial-intelligence","generative-ai","ai-agents","transformers","nlp","computer-vision","rag","vector-database","tokenizer","prompt-engineering"],"languages":["Python","Jupyter Notebook","C++"],"daily_limit":70},{"slug":"design","label":"Graphic / UX / UI Design","threshold":3.0,"position":2,"keywords":["ui kit","design system","ux","user experience","graphic design","figma","tailwind","css","component library","icon","illustration","typography","web design","dashboard","landing page"],"topics":["design-system","ui","ux","figma","graphic-design","web-design","css","tailwindcss","component-library","icons","illustration","typography","frontend"],"languages":["CSS","HTML","TypeScript","JavaScript"],"daily_limit":50},{"slug":"coding","label":"Coding / API / Tools","threshold":3.0,"position":3,"keywords":["api","rest api","graphql","framework","cli","sdk","library","backend","database","devops","testing","compiler","tooling","authentication","api gateway"],"topics":["api","rest-api","graphql","cli","framework","backend","developer-tools","sdk","database","testing","devops","compiler"],"languages":["Python","Go","Rust","Java","TypeScript","PHP","Ruby"],"daily_limit":50},{"slug":"marketing","label":"Marketing / SEO / Growth","threshold":3.0,"position":4,"keywords":["marketing","seo","growth","campaign","analytics","content marketing","email marketing","crm","lead generation","advertising"],"topics":["marketing","seo","growth","analytics","marketing-automation","email-marketing","advertising","crm"],"languages":["TypeScript","JavaScript","Python","PHP"],"daily_limit":20},{"slug":"other","label":"Other","threshold":0.0,"position":5,"keywords":[],"topics":[],"languages":[],"daily_limit":10}]}', 'Generated by GitHub Actions', NOW())
+ON DUPLICATE KEY UPDATE profile = VALUES(profile), note = VALUES(note);
+
+INSERT INTO agent_state (id, state, paused, last_run, next_run) VALUES (1, 'active', 0, '2026-12-02 18:02:35', NULL)
+ON DUPLICATE KEY UPDATE state = 'active', paused = 0, last_run = VALUES(last_run);
+

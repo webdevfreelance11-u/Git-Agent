@@ -1,5 +1,190 @@
 [
   {
+    "name": "MichalLytek/type-graphql",
+    "link": "https://github.com/MichalLytek/type-graphql",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: **TypeGraphQL** makes developing GraphQL APIs an enjoyable process, i.e. by defining the schema using only classes and a bit of decorator magic. So, to create types like object type or input type, we use a kind of DTO class. For example, to declare `Recipe` type we simply create a class and annotate it with decorators: ```ts @ObjectType() class Recipe { @Field(type => ID) id: string; @Field() title: string; @Field(type => [Rate]) ratings: Rate[]; @Field({ nullable: true }) averageRating?: number; } ``` And we get the corresponding part of the schema in SDL: ```graphql type Recipe { id: ID! title: String! ratings: [Rate!]! averageRating: Float } ``` Then we can create queries, mutations and field resolvers. For this purpose, we use controller-like classes that are called \"resolvers\" by convention. We can also use awesome features like dependency injection and auth guards: ```ts @Resolver(Recipe) class RecipeResolver { // dependency injection constructor(private recipeService: RecipeService) {} @Query(returns => [Recipe]) recipes() { return this.recipeService.findAll(); } @Mutation() @Authorized(Roles.Admin) // auth guard removeRecipe(@Arg(\"id\") id: string): boolean { return this.recipeService.removeById(id); } @FieldResolver() averageRating(@Root() recipe: Recipe) { return recipe.ratings.reduce((a, b) => a + b, 0) / recipe.ratings.length; } } ``` And in this simple way, we get this part of the schema in SDL: ```graphql type Query { recipes: [Recipe!]! } type Mutation { removeRecipe(id: String!): Boolean! } ```\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.md, benchmarks, cspell.json, docs, examples, images, jest.config.cts, package-lock.json, package.json, scripts, sponsorkit.config.mts, src, tests, tsconfig.cjs.json, tsconfig.esm.json, tsconfig.json, tsconfig.typings.json, website\n\nUsage: A full getting started guide with a simple walkthrough (tutorial) can be found at [getting started docs](https://typegraphql.com/docs/getting-started.html).",
+    "tags": [
+      "api",
+      "controllers",
+      "decorators",
+      "gql",
+      "graphql",
+      "graphql-js",
+      "graphql-schema",
+      "hacktoberfest",
+      "resolvers",
+      "schema"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 8092,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T18:02:35.614847+00:00"
+  },
+  {
+    "name": "ardatan/graphql-tools",
+    "link": "https://github.com/ardatan/graphql-tools",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: [](https://graphql-tools.com) [](https://badge.fury.io/js/%40graphql-tools%2Futils) [](https://github.com/ardatan/graphql-tools/actions) [](https://discord.gg/xud7bH9) [](https://github.com/prettier/prettier) [![renovate-app badge][renovate-badge]][renovate-app] [renovate-badge]: https://img.shields.io/badge/renovate-app-blue.svg [renovate-app]: https://renovateapp.com/ This package provides a few useful ways to create a GraphQL schema: 1. Use the GraphQL schema language to [generate a schema](https://graphql-tools.com/docs/generate-schema) with full support for resolvers, interfaces, unions, and custom scalars. The schema produced is completely compatible with [GraphQL.js](https://github.com/graphql/graphql-js). 2. [Mock your GraphQL API](https://graphql-tools.com/docs/mocking) with fine-grained per-type mocking 3. Automatically [stitch multiple schemas together](https://www.graphql-tools.com/docs/stitch-combining-schemas) into one larger API\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.md, SECURITY.md, babel.config.js, bob.config.js, eslint.config.cjs, jest.config.js, package-lock.json, package.json, packages, patches, prettier.config.mjs, renovate.json, scripts, tsconfig.build.json, tsconfig.json, vitest.config.ts, website\n\nUsage: Install with: npm install",
+    "tags": [
+      "graphql",
+      "graphql-api",
+      "graphql-js",
+      "graphql-schema",
+      "javascript",
+      "mock",
+      "schema-language",
+      "schema-stitching",
+      "typescript"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 5439,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T18:02:33.900046+00:00"
+  },
+  {
+    "name": "dotansimha/graphql-code-generator",
+    "link": "https://github.com/dotansimha/graphql-code-generator",
+    "installing": [
+      "pnpm add graphql",
+      "pnpm add -D @graphql-codegen/cli",
+      "npm install"
+    ],
+    "description": "Problem: [](https://badge.fury.io/js/%40graphql-codegen%2Fcli) [https://the-guild.dev/graphql/codegen](https://the-guild.dev/graphql/codegen) GraphQL Code Generator is a tool that generates code out of your GraphQL schema. Whether you are developing a frontend or backend, you can utilize GraphQL Code Generator to generate output from your GraphQL Schema and GraphQL Documents (query/mutation/subscription/fragment). By analyzing the schema and documents and parsing it, GraphQL Code Generator can output code at a wide variety of formats, based on pre-defined templates or based on custom user-defined ones. Regardless of the language that you're using, GraphQL Code Generator has you covered. GraphQL Code Generator lets you choose the output that you need, based on _plugins_, which are very flexible and customizable. You can also write your _plugins_ to generate custom outputs that match your needs. You can try this tool live on your browser and see some useful examples. Check out [GraphQL Code Generator Live Examples](https://the-guild.dev/graphql/codegen/#live-demo). We currently support and maintain [these plugins](https://the-guild.dev/graphql/codegen/plugins) (TypeScript, Flow, React, Angular, MongoDB, Stencil, Reason, and some more), and there is an active community that writes and maintains custom plugins.\n\nMain modules: Top-level directories and files: AGENTS.md, LICENSE, README.md, agents, babel.config.js, dev-test, eslint.config.mjs, examples, logo.svg, package.json, packages, patches, pnpm-lock.yaml, pnpm-workspace.yaml, prettier.config.mjs, renovate.json, scripts, tsconfig.build.json, tsconfig.json, tsconfig.spec.json, vitest.config.mts, website\n\nUsage: > You can find the complete instructions in > [GraphQL Code Generator website](https://the-guild.dev/graphql/codegen/docs/getting-started/installation). Start by installing the basic deps of GraphQL Codegen: ```bash pnpm add graphql pnpm add -D @graphql-codegen/cli ``` GraphQL Code Generator lets you setup everything by simply running the following command: ```bash pnpm graphql-codegen init ``` Question by question, it will guide you through the whole process of setting up a schema, selecting plugins, picking a destination of a generated file, and a lot more. If you wish to [manually setup codegen, follow these instructions](https://the-guild.dev/graphql/codegen/docs/getting-started/installation).",
+    "tags": [
+      "android",
+      "angular",
+      "code-generator",
+      "codegen",
+      "csharp",
+      "graphql",
+      "graphql-schema",
+      "java",
+      "react",
+      "resolvers"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 11272,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T18:02:30.659145+00:00"
+  },
+  {
+    "name": "graphql/graphql-js",
+    "link": "https://github.com/graphql/graphql-js",
+    "installing": [
+      "npm install --save graphql",
+      "yarn add graphql",
+      "npm install graphql@git://github.com/graphql/graphql-js.git#npm",
+      "npm install"
+    ],
+    "description": "Problem: A reference implementation of GraphQL for JavaScript\n\nMain modules: Top-level directories and files: LICENSE, README.md, benchmark, cspell.yml, eslint.config.mjs, integrationTests, package-lock.json, package.json, resources, src, tsconfig.json, website\n\nUsage: A general overview of GraphQL is available in the [README](https://github.com/graphql/graphql-spec/blob/main/README.md) for the [Specification for GraphQL](https://github.com/graphql/graphql-spec). That overview describes a simple set of GraphQL examples that exist as [tests](src/__tests__) in this repository. A good way to get started with this repository is to walk through that README and the corresponding tests in parallel.",
+    "tags": [
+      "graphql",
+      "graphql-js"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 20352,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T18:02:29.170199+00:00"
+  },
+  {
+    "name": "graphql-go/graphql",
+    "link": "https://github.com/graphql-go/graphql",
+    "installing": [
+      "go get github.com/graphql-go/graphql",
+      "go mod download"
+    ],
+    "description": "Problem: An implementation of GraphQL for Go / Golang\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, abstract_test.go, benchutil, definition.go, definition_extended_test.go, definition_test.go, directives.go, directives_test.go, enum_type_test.go, examples, executor.go, executor_extended_test.go, executor_internal_test.go, executor_resolve_test.go, executor_schema_test.go, executor_test.go, extensions.go, extensions_test.go, go.mod, gqlerrors, graphql.go, graphql_bench_test.go, graphql_test.go\n\nUsage: To install the library, run: ```bash go get github.com/graphql-go/graphql ``` The following is a simple example which defines a schema with a single `hello` string-type field and a `Resolve` method which returns the string `world`. A GraphQL query is performed against this schema with the resulting output printed in JSON format. ```go package main import ( \"encoding/json\" \"fmt\" \"log\" \"github.com/graphql-go/graphql\" ) func main() { // Schema fields := graphql.Fields{ \"hello\": &graphql.Field{ Type: graphql.String, Resolve: func(p graphql.ResolveParams) (interface{}, error) { return \"world\", nil }, }, } rootQuery := graphql.ObjectConfig{Name: \"RootQuery\", Fields: fields} schemaConfig := graphql.SchemaConfig{Query: graphql.NewObject(rootQuery)} schema, err := graphql.NewSchema(schemaConfig) if err != nil { log.Fatalf(\"failed to create new schema, error: %v\", err) } // Query query := ` { hello } ` params := graphql.Params{Schema: schema, RequestString: query} r := graphql.Do(params) if len(r.Errors) > 0 { log.Fatalf(\"failed to execute graphql operation, errors: %+v\", r.Errors) } rJSON, _ := json.Marshal(r) fmt.Printf(\"%s \\n\", rJSON) // {\"data\":{\"hello\":\"world\"}} } ``` For more complex examples, refer to the [examples/](https://github.com/graphql-go/graphql/tree/master/examples/) directory and [graphql_test.go](https://github.com/graphql-go/graphql/blob/master/graphql_test.go).",
+    "tags": [
+      "graphql",
+      "graphql-go",
+      "subscriptions"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 10145,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T18:02:25.950305+00:00"
+  },
+  {
+    "name": "redwoodjs/graphql",
+    "link": "https://github.com/redwoodjs/graphql",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: RedwoodGraphQL _by Tom Preston-Werner, Peter Pistorius, Rob Cameron, David Price, and more than 250 amazing contributors (see end of file for a full list)._ **NOTE** > ⚡ **Big News** — We’ve launched **[RedwoodSDK](https://github.com/redwoodjs/sdk)**, a modern React framework for building full-stack web apps on Cloudflare. ---\n\nMain modules: Top-level directories and files: CHANGELOG.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, CONTRIBUTORS.md, LICENSE, README.md, SECURITY.md, __fixtures__, babel.config.js, docs, lerna.json, nx.json, package.json, packages, prettier.config.js, tasks, tsconfig.compilerOption.json, tsconfig.eslint.json, tsconfig.json, yarn.config.cjs, yarn.lock\n\nUsage: Install with: npm install",
+    "tags": [
+      "apollo",
+      "graphql",
+      "jamstack",
+      "prisma",
+      "react"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 17579,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T18:02:24.338648+00:00"
+  },
+  {
+    "name": "tailwindlabs/tailwindcss-typography",
+    "link": "https://github.com/tailwindlabs/tailwindcss-typography",
+    "installing": [
+      "npm install -D @tailwindcss/typography",
+      "npm install"
+    ],
+    "description": "Problem: The official Tailwind CSS Typography plugin provides a set of `prose` classes you can use to add beautiful typographic defaults to any vanilla HTML you don’t control, like HTML rendered from Markdown, or pulled from a CMS. ```html {{ markdown }} ``` To see what it looks like in action, check out our [live demo](https://play.tailwindcss.com/uj1vGACRJA?layout=preview) on Tailwind Play. ---\n\nMain modules: Top-level directories and files: CHANGELOG.md, LICENSE, README.md, demo, jest, package-lock.json, package.json, scripts, src\n\nUsage: Install the plugin from npm: ```shell npm install -D @tailwindcss/typography ``` Then add the plugin to your main `style.css` file: ```diff @import \"tailwindcss\"; + @plugin \"@tailwindcss/typography\"; ``` If you are still using **Tailwind CSS v3**, add the plugin to your `tailwind.config.js` file: ```js // tailwind.config.js module.exports = { theme: { // ... }, plugins: [ require('@tailwindcss/typography'), // ... ], } ``` ---",
+    "tags": [],
+    "category": "design",
+    "language": "JavaScript",
+    "stars": 6492,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T18:02:22.698441+00:00"
+  },
+  {
+    "name": "tailwindlabs/prettier-plugin-tailwindcss",
+    "link": "https://github.com/tailwindlabs/prettier-plugin-tailwindcss",
+    "installing": [
+      "npm install -D prettier prettier-plugin-tailwindcss",
+      "npm install"
+    ],
+    "description": "Problem: A [Prettier v3+](https://prettier.io/) plugin for Tailwind CSS v3.0+ that automatically sorts classes based on [our recommended class order](https://tailwindcss.com/blog/automatic-class-sorting-with-prettier#how-classes-are-sorted).\n\nMain modules: Top-level directories and files: CHANGELOG.md, LICENSE, README.md, knip.json, package.json, pnpm-lock.yaml, prettier.config.js, scripts, src, tests, tsconfig.json, tsdown.config.ts, vitest.config.ts\n\nUsage: To get started, install `prettier-plugin-tailwindcss` as a dev-dependency: ```sh npm install -D prettier prettier-plugin-tailwindcss ``` Then add the plugin to your [Prettier configuration](https://prettier.io/docs/en/configuration.html): ```json5 // .prettierrc { \"plugins\": [\"prettier-plugin-tailwindcss\"] } ``` When using a JavaScript config, you can import the types for IntelliSense: ```js // prettier.config.js /** @type {import('prettier').Config & import('prettier-plugin-tailwindcss').PluginOptions} */ export default { plugins: [\"prettier-plugin-tailwindcss\"], } ```",
+    "tags": [],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 7130,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T18:02:21.240753+00:00"
+  },
+  {
     "name": "mayswind/AriaNg",
     "link": "https://github.com/mayswind/AriaNg",
     "installing": [
