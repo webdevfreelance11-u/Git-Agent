@@ -1,5 +1,245 @@
 [
   {
+    "name": "huggingface/autotrain-advanced",
+    "link": "https://github.com/huggingface/autotrain-advanced",
+    "installing": [
+      "pip install -r requirements.txt",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: 🤗 AutoTrain Advanced\n\nMain modules: Top-level directories and files: Dockerfile, Dockerfile.api, Dockerfile.app, LICENSE, Makefile, Manifest.in, README.md, colabs, configs, docs, notebooks, requirements.txt, setup.cfg, setup.py, src, static\n\nUsage: You can Install AutoTrain-Advanced python package via PIP. Please note you will need python >= 3.10 for AutoTrain Advanced to work properly. pip install autotrain-advanced Please make sure that you have git lfs installed. Check out the instructions here: https://github.com/git-lfs/git-lfs/wiki/Installation You also need to install torch, torchaudio and torchvision. The best way to run autotrain is in a conda environment. You can create a new conda environment with the following command: conda create -n autotrain python=3.10 conda activate autotrain pip install autotrain-advanced conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia conda install -c \"nvidia/label/cuda-12.1.0\" cuda-nvcc Once done, you can start the application using: autotrain app --port 8080 --host 127.0.0.1 If you are not fond of UI, you can use AutoTrain Configs to train using command line or simply AutoTrain CLI. To use config file for training, you can use the following command: autotrain --config You can find sample config files in the `configs` directory of this repository. Example config file for finetuning SmolLM2: ```yaml task: llm-sft base_model: HuggingFaceTB/SmolLM2-1.7B-Instruct project_name: autotrain-smollm2-finetune log: tensorboard backend: local data: path: HuggingFaceH4/no_robots train_split: train valid_split: null chat_template: tokenizer column_mapping: text_column: messages params: block_size: 2048 model_max_length: 4096 epochs: 2 batch_size: 1 lr: 1e-5 peft: true quantization: int4 target_modules: all-linear padding: right optimizer: paged_adamw_8bit scheduler: linear gradient_accumulation: 8 mixed_precision: bf16 merge_adapter: true hub: username: ${HF_USERNAME} token: ${HF_TOKEN} push_to_hub: true ``` To fine-tune a model using the config file above",
+    "tags": [
+      "autotrain",
+      "deep-learning",
+      "huggingface",
+      "machine-learning",
+      "natural-language-processing",
+      "natural-language-understanding",
+      "python"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 4620,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T01:36:05.672943+00:00"
+  },
+  {
+    "name": "huggingface/text-embeddings-inference",
+    "link": "https://github.com/huggingface/text-embeddings-inference",
+    "installing": [
+      "docker run --gpus all -p 8080:80 -v $volume:/data --pull always ghcr.io/huggingface/text-embeddings-inference:cuda-1.10 --model-id $model",
+      "docker run --gpus all -e HF_TOKEN=$token -p 8080:80 -v $volume:/data --pull always ghcr.io/huggingface/text-embeddings-inference:cuda-1.10 --model-id $model",
+      "git clone https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+      "docker run --gpus all -p 8080:80 -v $volume:/data --pull always ghcr.io/huggingface/text-embeddings-inference:cuda-1.10 --model-id /data/Qwen3-Embedding-0.6B",
+      "docker run --gpus all -p 8080:80 -v $volume:/data --pull always ghcr.io/huggingface/text-embeddings-inference:cuda-1.10 --model-id $model --pooling splade",
+      "docker run --gpus all -p 8080:80 -v $volume:/data --pull always ghcr.io/huggingface/text-embeddings-inference:cuda-1.10-grpc --model-id $model",
+      "brew install text-embeddings-inference",
+      "git clone https://github.com/huggingface/text-embeddings-inference.git",
+      "cargo install --path router -F ort",
+      "cargo install --path router -F mkl",
+      "cargo install --path router -F metal",
+      "cargo install --path router -F candle-cuda-turing",
+      "cargo install --path router -F candle-cuda",
+      "docker build -f Dockerfile .",
+      "docker build . -f Dockerfile-cuda --build-arg CUDA_COMPUTE_CAP=$runtime_compute_cap",
+      "docker build . -f Dockerfile-arm64 --platform=linux/arm64",
+      "docker build . -f Dockerfile-cuda \\",
+      "docker run \\",
+      "cargo build",
+      "make"
+    ],
+    "description": "Problem: A blazing fast inference solution for text embeddings models\n\nMain modules: Top-level directories and files: CODE_OF_CONDUCT.md, CONTRIBUTING.md, Cargo.lock, Cargo.toml, Dockerfile, Dockerfile-arm64, Dockerfile-cuda, Dockerfile-cuda-all, Dockerfile-intel, Dockerfile-rocm, LICENSE, Makefile, README.md, assets, backends, core, cuda-all-entrypoint.sh, cuda-entrypoint.sh, docs, flake.lock, flake.nix, integration_tests, load_tests, proto, router\n\nUsage: git lfs install git clone https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+    "tags": [
+      "ai",
+      "embeddings",
+      "huggingface",
+      "llm",
+      "ml"
+    ],
+    "category": "ai",
+    "language": "Rust",
+    "stars": 5144,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T01:36:03.793715+00:00"
+  },
+  {
+    "name": "huggingface/alignment-handbook",
+    "link": "https://github.com/huggingface/alignment-handbook",
+    "installing": [
+      "uv pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu126",
+      "uv pip install .",
+      "uv pip install \"flash-attn==2.7.4.post1\" --no-build-isolation",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: 🤗 Models & Datasets | 📃 Technical Report\n\nMain modules: ``` ├── LICENSE ├── Makefile <- Makefile with commands like `make style` ├── README.md <- The top-level README for developers using this project ├── recipes <- Recipe configs, accelerate configs, slurm scripts ├── scripts <- Scripts to train and evaluate chat models ├── setup.cfg <- Installation config (mostly used for configuring code quality & tests) ├── setup.py <- Makes project pip installable (pip install -e .) so `alignment` can be imported ├── src <- Source code for use in this project └── tests <- Unit tests ```\n\nUsage: To run the code in this project, first, create a Python virtual environment using e.g. `uv`: ```shell uv venv handbook --python 3.11 && source handbook/bin/activate && uv pip install --upgrade pip ``` > [!TIP] > To install `uv`, follow the [UV Installation Guide](https://docs.astral.sh/uv/getting-started/installation/). Next, install PyTorch `v2.6.0` ```shell uv pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu126 ``` Note that the precise version is important for reproducibility! Since this is hardware-dependent, we also direct you to the [PyTorch Installation Page](https://pytorch.org/get-started/locally/). You can then install the remaining package dependencies as follows: ```shell uv pip install . ``` You will also need Flash Attention 2 installed, which can be done by running: ```shell uv pip install \"flash-attn==2.7.4.post1\" --no-build-isolation ``` Next, log into your Hugging Face account as follows: ```shell huggingface-cli login ``` Finally, install Git LFS so that you can push models to the Hugging Face Hub: ```shell sudo apt-get install git-lfs ``` You can now check out the `scripts` and `recipes` directories for instructions on how to train some models 🪁!",
+    "tags": [
+      "llm",
+      "rlhf",
+      "transformers"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 5727,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T01:36:02.121453+00:00"
+  },
+  {
+    "name": "huggingface/accelerate",
+    "link": "https://github.com/huggingface/accelerate",
+    "installing": [
+      "pip install accelerate",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: --> Run your *raw* PyTorch training script on any kind of device\n\nMain modules: Top-level directories and files: CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, Makefile, README.md, SECURITY.md, benchmarks, docker, docs, examples, manim_animations, pyproject.toml, setup.py, src, tests, utils\n\nUsage: This repository is tested on Python 3.11+ and PyTorch 2.6.0+ You should install 🤗 Accelerate in a [virtual environment](https://docs.python.org/3/library/venv.html). If you're unfamiliar with Python virtual environments, check out the [user guide](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/). First, create a virtual environment with the version of Python you're going to use and activate it. Then, you will need to install PyTorch: refer to the [official installation page](https://pytorch.org/get-started/locally/#start-locally) regarding the specific install command for your platform. Then 🤗 Accelerate can be installed using pip as follows: ```bash pip install accelerate ```",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 9962,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T01:36:00.093131+00:00"
+  },
+  {
+    "name": "huggingface/chat-ui",
+    "link": "https://github.com/huggingface/chat-ui",
+    "installing": [
+      "git clone https://github.com/huggingface/chat-ui",
+      "npm install",
+      "docker run -d -p 27017:27017 --name mongo-chatui mongo:latest",
+      "docker run \\"
+    ],
+    "description": "Problem: The open source codebase powering HuggingChat\n\nMain modules: Top-level directories and files: CLAUDE.md, Dockerfile, LICENSE, PRIVACY.md, README.md, chart, docker-compose.yml, docs, entrypoint.sh, evals, integrations, models, package-lock.json, package.json, playwright.config.ts, screenshots, scripts, server.js, server.log, src, static, stub, svelte.config.js, tests, tsconfig.json\n\nUsage: Chat UI speaks to OpenAI-compatible APIs only. The fastest way to get running is with the Hugging Face Inference Providers router plus your personal Hugging Face access token. **Step 1 – Create `.env.local`:** ```env OPENAI_BASE_URL=https://router.huggingface.co/v1 OPENAI_API_KEY=hf_************************ ``` `OPENAI_API_KEY` can come from any OpenAI-compatible endpoint you plan to call. Pick the combo that matches your setup and drop the values into `.env.local`: | Provider | Example `OPENAI_BASE_URL` | Example key env | | --------------------------------------------- | ---------------------------------- | ----------------------------------------------------------------------- | | Hugging Face Inference Providers router | `https://router.huggingface.co/v1` | `OPENAI_API_KEY=hf_xxx` (or `HF_TOKEN` legacy alias) | | llama.cpp server (`llama.cpp --server --api`) | `http://127.0.0.1:8080/v1` | `OPENAI_API_KEY=sk-local-demo` (any string works; llama.cpp ignores it) | | Ollama (with OpenAI-compatible bridge) | `http://127.0.0.1:11434/v1` | `OPENAI_API_KEY=ollama` | | OpenRouter | `https://openrouter.ai/api/v1` | `OPENAI_API_KEY=sk-or-v1-...` | | Poe | `https://api.poe.com/v1` | `OPENAI_API_KEY=pk_...` | Check the root [`.env` template](./.env) for the full list of optional variables you can override. **Step 2 – Install and launch the dev server:** ```bash git clone https://github.com/huggingface/chat-ui cd chat-ui npm install npm run dev -- --open ``` You now have Chat UI running locally. Open the browser and start chatting.",
+    "tags": [
+      "chatgpt",
+      "hacktoberfest",
+      "huggingface",
+      "llm",
+      "svelte",
+      "svelte-kit",
+      "sveltekit",
+      "tailwindcss",
+      "typescript"
+    ],
+    "category": "ai",
+    "language": "TypeScript",
+    "stars": 11071,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T01:35:58.403641+00:00"
+  },
+  {
+    "name": "huggingface/tokenizers",
+    "link": "https://github.com/huggingface/tokenizers",
+    "installing": [
+      "pip install --pre tokenizers"
+    ],
+    "description": "Problem: The SOTA tokenization library on all languages, all models, all hardwares. Our goal with `tokenizers` is to develop and maintain the industry's standard tokenization engine, making it the defacto place for everyone to contribute to the whole ecosystem.\n\nMain modules: Top-level directories and files: CITATION.cff, CONTRIBUTING.md, LICENSE, README.md, REQUIRED_FOR_V1.md, bindings, docs, tokenizers\n\nUsage: ```bash pip install --pre tokenizers ``` For Rust, add the crate to your `Cargo.toml`: ```toml [dependencies] tokenizers = \"1.0.0\" ``` Training (`train`) and downloading from the Hub (`http`) are opt-in features. The crate's [Using the crate](tokenizers/README.md#using-the-crate) section lists every feature and how to build a smaller binary.",
+    "tags": [
+      "bert",
+      "gpt",
+      "language-model",
+      "natural-language-processing",
+      "natural-language-understanding",
+      "nlp",
+      "transformers"
+    ],
+    "category": "ai",
+    "language": "Rust",
+    "stars": 11363,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T01:35:56.776324+00:00"
+  },
+  {
+    "name": "huggingface/speech-to-speech",
+    "link": "https://github.com/huggingface/speech-to-speech",
+    "installing": [
+      "pip install speech-to-speech",
+      "pip install \"qwentts-cpp-python==0.3.1+cu130\" \\",
+      "pip install \"qwentts-cpp-python==0.3.1+cu124\" \\",
+      "pip install \"qwentts-cpp-python==0.3.1+cpu\" \\",
+      "uv sync",
+      "uv pip install --python .venv/bin/python --no-deps \\",
+      "pip install \"speech-to-speech[kokoro]\"          # Kokoro-82M TTS (macOS: Python 3.11–3.12)",
+      "pip install \"speech-to-speech[kitten]\"          # KittenTTS",
+      "pip install \"speech-to-speech[pocket]\"          # Pocket TTS",
+      "pip install \"speech-to-speech[phonon]\"          # Phonon TTS (checkpoint supplied separately)",
+      "pip install \"speech-to-speech[chattts]\"         # ChatTTS",
+      "pip install \"speech-to-speech[omnivoice]\"       # OmniVoice TTS (CUDA, Intel XPU, or Apple Silicon)",
+      "pip install \"speech-to-speech[faster-whisper]\"  # Faster Whisper STT",
+      "pip install \"speech-to-speech[whisper-mlx]\"     # Lightning Whisper MLX STT on macOS",
+      "pip install \"speech-to-speech[paraformer]\"      # Paraformer STT through FunASR",
+      "pip install \"speech-to-speech[fireredvad]\"      # FireRed streaming VAD",
+      "pip install \"speech-to-speech[nemo]\"            # Parakeet Unified, Nemotron, and Orukeet STT through NeMo",
+      "pip install \"speech-to-speech[mlx-lm]\"          # mlx-vlm support for vision models on macOS",
+      "git clone https://github.com/huggingface/speech-to-speech.git",
+      "uv sync --python 3.11",
+      "docker compose up",
+      "pip install \"speech-to-speech[omnivoice]\"",
+      "pip install --no-deps \\",
+      "pip install einops ffmpy flatten-dict importlib-resources julius pyloudnorm randomname tensorboard torchcodec",
+      "pip install \"speech-to-speech[pocket]\"",
+      "pip install \"pocket-tts @ git+https://github.com/mallahyari/pocket-tts@3807c204babb5fe54be8fe18a362a58315e870d6\"",
+      "pip install \"speech-to-speech[phonon]\"",
+      "uv sync --group dev",
+      "pip install ."
+    ],
+    "description": "Problem: &nbsp;\n\nMain modules: Optional components are installed with pip extras: ```bash pip install \"speech-to-speech[kokoro]\" # Kokoro-82M TTS (macOS: Python 3.11–3.12) pip install \"speech-to-speech[kitten]\" # KittenTTS pip install \"speech-to-speech[pocket]\" # Pocket TTS pip install \"speech-to-speech[phonon]\" # Phonon TTS (checkpoint supplied separately) pip install \"speech-to-speech[chattts]\" # ChatTTS pip install \"speech-to-speech[omnivoice]\" # OmniVoice TTS (CUDA, Intel XPU, or Apple Silicon) pip install \"speech-to-speech[faster-whisper]\" # Faster Whisper STT pip install \"speech-to-speech[whisper-mlx]\" # Lightning Whisper MLX STT on macOS pip install \"speech-to-speech[paraformer]\" # Paraformer STT through FunASR pip install \"speech-to-speech[fireredvad]\" # FireRed streaming VAD pip install \"speech-to-speech[nemo]\" # Parakeet Unified, Nemotron, and Orukeet STT through NeMo pip install \"speech-to-speech[mlx-lm]\" # mlx-vlm support for vision models on macOS ``` Deprecated implementations, including MeloTTS, live in [`archive/`](./archive) and are no longer wired into the CLI. **Note on DeepFilterNet:** DeepFilterNet, used for optional audio enhancement in VAD, requires `numpy =2`. Install it manually only in environments where you are not using Pocket TTS.\n\nUsage: Use CPython 3.11–3.14 (3.11 recommended): ```bash python3 -m venv .venv source .venv/bin/activate pip install speech-to-speech speech-to-speech local ``` Then talk: speak, pause, and the assistant answers through your speakers. Stop with `Ctrl+C`. The first run downloads the models, so give it a few minutes. On speakers, add `--echo-cancellation` so the assistant does not hear itself and you can still interrupt it by voice; headphones don't need it. See [echo cancellation](docs/echo-cancellation.md) for requirements and limits. By default, `local` and `talk` show final user transcripts and streaming assistant replies once, hiding backend transcript copies, routine logs, tool details, and protocol events. User messages are yellow and assistant replies are green in a color-capable terminal. Startup shows `Loading models…`, followed by `Ready — start speaking.` once the audio devices are running and the session is configured. Routine model-loading output is hidden; startup failures show their diagnostics. Runtime warnings and errors remain visible. For diagnostic output, add `--verbose`: ```bash speech-to-speech local --verbose ``` Use `--verbose --log_level debug` for more detailed local logs. Raw event output (`local --local_audio_print_json` or `talk --print-json`) also enables diagnostic output. On Ubuntu, first install the audio libraries with `sudo apt-get install libportaudio2 libsndfile1`. The default Linux Qwen3-TTS wheel targets CUDA 12.8 and Ubuntu 24.04; see the [CUDA note](#cuda-note-for-qwen3-tts) for other systems. On Windows, activate the environment with `.venv\\Scripts\\Activate.ps1`. The default installation has the following CI coverage: | Platform | Supported CPython versions | Checks | |---|---|---| | Linux | 3.11, 3.12, 3.13, 3.14 | Full test suite and",
+    "tags": [
+      "ai",
+      "assistant",
+      "language-model",
+      "machine-learning",
+      "python",
+      "speech",
+      "speech-synthesis",
+      "speech-to-text",
+      "speech-translation"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 13866,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T01:35:53.693234+00:00"
+  },
+  {
+    "name": "huggingface/transformers.js",
+    "link": "https://github.com/huggingface/transformers.js",
+    "installing": [
+      "npm i @huggingface/transformers",
+      "npm install"
+    ],
+    "description": "Problem: State-of-the-art Machine Learning for the Web Run 🤗 Transformers directly in your browser, with no need for a server! Transformers.js is designed to be functionally equivalent to Hugging Face's [transformers](https://github.com/huggingface/transformers) python library, meaning you can run the same pretrained models using a very similar API. These models support common tasks in different modalities, such as: - 📝 **Natural Language Processing**: text classification, named entity recognition, question answering, language modeling, summarization, translation, multiple choice, and text generation. - 🖼️ **Computer Vision**: image classification, object detection, segmentation, and depth estimation. - 🗣️ **Audio**: automatic speech recognition, audio classification, and text-to-speech. - 🐙 **Multimodal**: embeddings, zero-shot audio classification, zero-shot image classification, and zero-shot object detection. Transformers.js uses [ONNX Runtime](https://onnxruntime.ai/) to run models in the browser. The best part about it, is that you can easily [convert](#convert-your-models-to-onnx) your pretrained PyTorch, TensorFlow, or JAX models to ONNX using [🤗 Optimum](https://github.com/huggingface/optimum#onnx--onnx-runtime). For more information, check out the full [documentation](https://huggingface.co/docs/transformers.js).\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CONTRIBUTING.md, LICENSE, README.md, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, tsconfig.json\n\nUsage: To install via [NPM](https://www.npmjs.com/package/@huggingface/transformers), run: ```bash npm i @huggingface/transformers ``` Alternatively, you can use it in vanilla JS, without any bundler, by using a CDN or static hosting. For example, using [ES Modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules), you can import the library with: ```html import { pipeline } from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.4.0-next.1'; ```",
+    "tags": [
+      "browser",
+      "javascript",
+      "transformers",
+      "webml"
+    ],
+    "category": "ai",
+    "language": "JavaScript",
+    "stars": 16464,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-02T01:35:52.003692+00:00"
+  },
+  {
     "name": "huggingface/sentence-transformers",
     "link": "https://github.com/huggingface/sentence-transformers",
     "installing": [

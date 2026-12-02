@@ -191,21 +191,27 @@
     "https://github.com/huggingface/peft",
     "https://github.com/huggingface/candle",
     "https://github.com/huggingface/trl",
-    "https://github.com/huggingface/sentence-transformers"
+    "https://github.com/huggingface/sentence-transformers",
+    "https://github.com/huggingface/transformers.js",
+    "https://github.com/huggingface/speech-to-speech",
+    "https://github.com/huggingface/tokenizers",
+    "https://github.com/huggingface/chat-ui",
+    "https://github.com/huggingface/accelerate",
+    "https://github.com/huggingface/alignment-handbook",
+    "https://github.com/huggingface/text-embeddings-inference",
+    "https://github.com/huggingface/autotrain-advanced"
   ],
-  "last_run": "2026-12-01T19:03:35.049447+00:00",
-  "last_run_id": "run-a08605ef3839",
+  "last_run": "2026-12-02T01:36:05.684157+00:00",
+  "last_run_id": "run-89ec77b76504",
   "last_counts": {
     "saved": 8,
-    "skipped": 190,
-    "failed": 34,
+    "skipped": 197,
+    "failed": 36,
     "run": 8,
     "day": 8,
     "per_category": {
-      "marketing": 1,
-      "ai": 5,
-      "coding": 2
+      "ai": 8
     }
   },
-  "runs": 24
+  "runs": 25
 }
