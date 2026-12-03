@@ -1,5 +1,213 @@
 [
   {
+    "name": "glideapps/quicktype",
+    "link": "https://github.com/glideapps/quicktype",
+    "installing": [
+      "npm install -g quicktype",
+      "npm install quicktype-core",
+      "npm install",
+      "npm install --ignore-scripts # Install dependencies",
+      "npm install -g typescript # Install typescript globally"
+    ],
+    "description": "Problem: [](https://badge.fury.io/js/quicktype) [](https://github.com/glideapps/quicktype/actions/workflows/test-pr.yaml) `quicktype` generates strongly-typed models and serializers from JSON, JSON Schema, TypeScript, and [GraphQL queries](https://blog.quicktype.io/graphql-with-quicktype/), making it a breeze to work with JSON type-safely in many programming languages. - [Try `quicktype` in your browser](https://app.quicktype.io). - Read ['A first look at quicktype'](http://blog.quicktype.io/first-look/) for more introduction. - If you have any questions, check out the [FAQ](FAQ.md) first.\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, COMMENT-INJECTION.md, CONTRIBUTING.md, FAQ.md, LICENSE, MIGRATING.md, OUTPUT-DIFFS.md, README.md, biome.json, data, doc, media, package-lock.json, package.json, packages, script, src, test, tools, tsconfig.json, vitest.config.ts\n\nUsage: There are many ways to use `quicktype`. [app.quicktype.io](https://app.quicktype.io) is the most powerful and complete UI. The web app also works offline and doesn't send your sample data over the Internet, so paste away! The quicktype CLI and Node.js packages require Node.js 20 or newer. See [Migrating to quicktype 24](MIGRATING.md) for upgrade details. For the best CLI, we recommend installing `quicktype` globally via `npm`: ```bash npm install -g quicktype ```",
+    "tags": [
+      "cplusplus",
+      "csharp",
+      "elm",
+      "golang",
+      "graphql",
+      "java",
+      "json",
+      "json-schema",
+      "kotlin",
+      "objective-c"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 13922,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T00:02:04.491550+00:00"
+  },
+  {
+    "name": "graphql-hive/graphql-inspector",
+    "link": "https://github.com/graphql-hive/graphql-inspector",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: [](https://graphql-inspector.com/) [](https://npmjs.com/package/@graphql-inspector/cli) [](https://hub.docker.com/r/kamilkisiela/graphql-inspector) [](https://github.com/prettier/prettier) [](https://renovateapp.com/) [](https://discord.gg/xud7bH9) **GraphQL Inspector** outputs a list of changes between two GraphQL schemas. Every change is precisely explained and marked as breaking, non-breaking or dangerous. It helps you validate documents and fragments against a schema and even find similar or duplicated types. > You may like [GraphQL Hive](https://graphql-hive.com) as well! > > It's an open-source performance monitoring tool and schema registry for GraphQL. > > GraphQL Hive is currently available as a hosted service but it offers self-hosting as well. Use GraphQL Inspector however you want: - [**GitHub Application**](https://graphql-inspector.com/install) - [**GitHub Action**](https://github.com/marketplace/actions/graphql-inspector) - [**CLI**](https://graphql-inspector.com/docs/installation#cli) - [**Programmatic API**](https://graphql-inspector.com/docs/installation#programmatic-api)\n\nMain modules: - **Compares schemas** - **Detect breaking or dangerous changes** - **Schema change notifications** - **Use serverless functions validate changes** - **Validates Operations and Fragments against a schema** - **Finds similar / duplicated types** - **Schema coverage based on Operations and Fragments** - **Serves a GraphQL server with faked data and GraphiQL** - **Docker Image**\n\nUsage: Visit our website [**graphql-inspector.com**](https://graphql-inspector.com/) to learn more about the project.",
+    "tags": [
+      "api",
+      "graphql",
+      "javascript",
+      "monitoring",
+      "probot-app",
+      "the-guild",
+      "typescript"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 1777,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T00:02:02.838408+00:00"
+  },
+  {
+    "name": "nhost/nhost",
+    "link": "https://github.com/nhost/nhost",
+    "installing": [
+      "npm install",
+      "go mod download",
+      "make"
+    ],
+    "description": "Problem: The Open Source Firebase Alternative with GraphQL.\n\nMain modules: Top-level directories and files: CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, Makefile, README.md, SECURITY.md, assets, audit-ci.jsonc, audit-workspace.sh, biome.json, build, changelog_summary.sh, ci, cli, cliff.toml, dashboard, docs, envrc.sample, examples, flake.lock, flake.nix, glama.json, go.mod, go.sum\n\nUsage: Install with: npm install; go mod download; make",
+    "tags": [
+      "authentication",
+      "backend",
+      "backend-as-a-service",
+      "database",
+      "firebase",
+      "flutter",
+      "graphql",
+      "graphql-api",
+      "hasura",
+      "javascript"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 9398,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T00:02:01.186866+00:00"
+  },
+  {
+    "name": "maticzav/graphql-shield",
+    "link": "https://github.com/maticzav/graphql-shield",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: GraphQL Shield helps you create a permission layer for your application. Using an intuitive rule-API, you'll gain the power of the shield engine on every request and reduce the load time of every request with smart caching. This way you can make sure your application will remain quick, and no internal data will be exposed.\n\nMain modules: - ✂️ **Flexible:** Based on [GraphQL Middleware](https://github.com/prismagraphql/graphql-middleware). - 🤝 **Compatible:** Works with all GraphQL Servers. - 🚀 **Smart:** Intelligent V8 Shield engine caches all your requests to prevent any unnecessary load. - 🎯 **Per-Type or Per-Field:** Write permissions for your schema, types or specific fields (check the example below).\n\nUsage: Install with: npm install",
+    "tags": [
+      "apollo",
+      "graphql",
+      "graphql-yoga",
+      "hacktoberfest",
+      "permissions",
+      "server",
+      "shield"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 3575,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T00:01:59.365172+00:00"
+  },
+  {
+    "name": "ardatan/graphql-mesh",
+    "link": "https://github.com/ardatan/graphql-mesh",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: [](https://graphql-mesh.com) &nbsp; GraphQL Mesh GraphQL Federation framework for any API Go to documentation [](https://badge.fury.io/js/%40graphql-mesh%2Fcli) [](https://discord.gg/xud7bH9) [](https://github.com/prettier/prettier) GraphQL Mesh is a GraphQL Federation framework and gateway for both GraphQL Federation and non-GraphQL Federation subgraphs, non-GraphQL services, such as REST and gRPC, and also databases such as MongoDB, MySQL, and PostgreSQL. GraphQL Mesh allows you to use GraphQL query language to access data in remote APIs that don't run GraphQL (and also ones that do run GraphQL). It can be used as a gateway to other services or run as a local GraphQL schema that aggregates data from remote APIs. The goal of GraphQL Mesh is to let developers easily access services that are written in other APIs specs (such as gRPC, OpenAPI/Swagger, OData, SOAP/WSDL, Apache Thrift, Mongoose, PostgreSQL, Neo4j, and also GraphQL) with GraphQL queries and mutations. GraphQL Mesh gives the developer the ability to modify the output schemas, link types across schemas and merge schema types. You can even add custom GraphQL types and resolvers that fit your needs. It allows developers to control the way they fetch data, and overcome issues related to backend implementation, legacy API services, chosen schema specification and non-typed APIs. GraphQL Mesh is acting as a proxy to your data, and uses common libraries to wrap your existing API services. You can use this proxy locally in your service or application by running the GraphQL schema locally (with GraphQL execute), or you can deploy this as a gateway layer to your internal service.\n\nMain modules: Top-level directories and files: LICENSE, README.md, babel.config.js, bench, declarations.d.ts, e2e, eslint.config.mjs, examples, internal, jest.config.js, jest.sdl-snapshot-serializer.cjs, package.json, packages, renovate.json, scripts, setup-jest.js, specs, tsconfig.build.json, tsconfig.json, typings, vitest.bench.config.mts, website, yarn.lock\n\nUsage: Install with: npm install",
+    "tags": [
+      "gateway",
+      "graphql",
+      "grpc",
+      "grpc-gateway",
+      "odata",
+      "openapi",
+      "rest-api",
+      "soap",
+      "swagger",
+      "thrift"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 3515,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T00:01:55.589262+00:00"
+  },
+  {
+    "name": "graphql/graphql.github.io",
+    "link": "https://github.com/graphql/graphql.github.io",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: **GraphQL** is a query language for APIs and a runtime for fulfilling those queries with your existing data. It provides: - a complete and understandable description of the data in your API, - support for powerful developer tooling, and - precise querying, which offers several benefits: - clients request only the data they need, improving efficiency; - new fields and features can be added without impacting existing clients; and - field-level usage can be tracked and monitored for insights and optimization. The [GraphQL Specification](https://spec.graphql.org/) is open source and governed by the [GraphQL Foundation](https://foundation.graphql.org/).\n\nMain modules: Top-level directories and files: AGENTS.md, BLOG_STYLE_GUIDE.md, CLAUDE.md, CONTRIBUTING.md, DESIGN.md, LICENSE, README.md, generate-videos-mappings.py, next-env.d.ts, next-sitemap.config.js, next.config.js, notes, package.json, patches, playwright.config.ts, pnpm-lock.yaml, pnpm-workspace.yaml, postcss.config.cjs, prettier.config.mjs, public, renovate.json, scripts, src, tailwind.config.ts, test\n\nUsage: Install with: npm install",
+    "tags": [
+      "api",
+      "graphql",
+      "oss"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 890,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T00:01:53.778131+00:00"
+  },
+  {
+    "name": "99designs/gqlgen",
+    "link": "https://github.com/99designs/gqlgen",
+    "installing": [
+      "go get -tool github.com/99designs/gqlgen",
+      "go mod download"
+    ],
+    "description": "Problem: These were added in v0.17.14 to allow accessing common interface fields without casting to a concrete type. However, certain fields, like Relay-style Connections, cannot be implemented with simple getters. If you'd prefer to not have getters generated in your interfaces, you can add the following in your `gqlgen.yml`: ```yaml\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.md, RELEASE-CHECKLIST.md, RULES.md, RULES_CITATIONS.md, TESTING.md, _examples, _proptests, api, bin, client, codegen, complexity, docs, go.mod, go.sum, gqlgen.schema.json, graphql, init-templates, integration, internal, main.go, plugin\n\nUsage: 1. [Initialise a new go module](https://golang.org/doc/tutorial/create-module) ```shell mkdir example cd example go mod init example ``` 2. Add `github.com/99designs/gqlgen` to your project, as a [tool dependency](https://go.dev/doc/modules/managing-dependencies#tools) ```shell go get -tool github.com/99designs/gqlgen ``` 3. Initialise gqlgen config and generate models ```shell go tool gqlgen init ``` 4. Start the graphql server ```shell go run server.go ``` More help to get started: - [Getting started tutorial](https://gqlgen.com/getting-started/) - a comprehensive guide to help you get started - [Real-world examples](https://github.com/99designs/gqlgen/tree/master/_examples) show how to create GraphQL applications - [Reference docs](https://pkg.go.dev/github.com/99designs/gqlgen) for the APIs",
+    "tags": [
+      "codegen",
+      "dataloader",
+      "gogenerate",
+      "golang",
+      "graphql",
+      "schema-first",
+      "subscriptions"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 10777,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T00:01:51.894532+00:00"
+  },
+  {
+    "name": "graphql-hive/graphql-yoga",
+    "link": "https://github.com/graphql-hive/graphql-yoga",
+    "installing": [
+      "pnpm add graphql-yoga graphql",
+      "npm install"
+    ],
+    "description": "Problem: GraphQL Yoga Fully-featured GraphQL Server with focus on easy setup, performance & great developer experience Go to documentation\n\nMain modules: - Fully typed with [TypeScript](https://www.typescriptlang.org) - [GraphQL over HTTP spec compliant](https://github.com/enisdenjo/graphql-http/tree/master/implementations/graphql-yoga) - [GraphiQL included](https://www.the-guild.dev/graphql/yoga-server/docs/features/graphiql) - [File uploads with GraphQL Multipart Request spec](https://www.the-guild.dev/graphql/yoga-server/docs/features/file-uploads) - [Subscriptions and realtime capabilities](https://www.the-guild.dev/graphql/yoga-server/docs/features/subscriptions) - [Automatic persisted queries](https://www.the-guild.dev/graphql/yoga-server/docs/features/automatic-persisted-queries) - [Built-in parsing and validation caching](https://www.the-guild.dev/graphql/yoga-server/docs/features/parsing-and-validation-caching) - [Testing utilities](https://www.the-guild.dev/graphql/yoga-server/docs/features/testing) - Supports [ESM](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules) - Runs **everywhere**, including environments like: - [Deno](https://www.the-guild.dev/graphql/yoga-server/docs/integrations/integration-with-deno) - [Bun](https://www.the-guild.dev/graphql/yoga-server/docs/integrations/integration-with-bun) - [Cloudflare Workers](https://www.the-guild.dev/graphql/yoga-server/docs/integrations/integration-with-cloudflare-workers) - [AWS Lambda](https://www.the-guild.dev/graphql/yoga-server/docs/integrations/integration-with-aws-lambda) - [_And other..._](https://www.the-guild.dev/graphql/yoga-server/docs/integrations/z-other-environments) - [_And more..._](https://www.the-guild.dev/graphql/yoga-server/docs)\n\nUsage: ```sh pnpm add graphql-yoga graphql ```",
+    "tags": [
+      "bun",
+      "deno",
+      "fetch",
+      "graphql",
+      "graphql-server",
+      "javascript",
+      "nodejs",
+      "the-guild",
+      "typescript",
+      "w3c"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 8542,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T00:01:50.245610+00:00"
+  },
+  {
     "name": "MichalLytek/type-graphql",
     "link": "https://github.com/MichalLytek/type-graphql",
     "installing": [

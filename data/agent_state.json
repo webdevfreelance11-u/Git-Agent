@@ -223,20 +223,27 @@
     "https://github.com/graphql/graphql-js",
     "https://github.com/dotansimha/graphql-code-generator",
     "https://github.com/ardatan/graphql-tools",
-    "https://github.com/MichalLytek/type-graphql"
+    "https://github.com/MichalLytek/type-graphql",
+    "https://github.com/graphql-hive/graphql-yoga",
+    "https://github.com/99designs/gqlgen",
+    "https://github.com/graphql/graphql.github.io",
+    "https://github.com/ardatan/graphql-mesh",
+    "https://github.com/maticzav/graphql-shield",
+    "https://github.com/nhost/nhost",
+    "https://github.com/graphql-hive/graphql-inspector",
+    "https://github.com/glideapps/quicktype"
   ],
-  "last_run": "2026-12-02T18:02:35.628952+00:00",
-  "last_run_id": "run-da621ef8fcbc",
+  "last_run": "2026-12-03T00:02:04.506346+00:00",
+  "last_run_id": "run-8cdc61dec9d4",
   "last_counts": {
     "saved": 8,
-    "skipped": 220,
-    "failed": 41,
+    "skipped": 227,
+    "failed": 43,
     "run": 8,
     "day": 8,
     "per_category": {
-      "design": 2,
-      "coding": 6
+      "coding": 8
     }
   },
-  "runs": 28
+  "runs": 29
 }
