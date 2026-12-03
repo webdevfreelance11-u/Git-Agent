@@ -239,20 +239,27 @@
     "https://github.com/TanStack/query",
     "https://github.com/payloadcms/payload",
     "https://github.com/refinedev/refine",
-    "https://github.com/vxcontrol/pentagi"
+    "https://github.com/vxcontrol/pentagi",
+    "https://github.com/slymnoyann/hey.xyz",
+    "https://github.com/marmelab/react-admin",
+    "https://github.com/saleor/saleor",
+    "https://github.com/pubkey/rxdb",
+    "https://github.com/parse-community/parse-server",
+    "https://github.com/apollographql/apollo-client",
+    "https://github.com/mountain-loop/yaak",
+    "https://github.com/graphql/graphiql"
   ],
-  "last_run": "2026-12-03T04:17:36.093560+00:00",
-  "last_run_id": "run-013881d593eb",
+  "last_run": "2026-12-03T08:54:12.949971+00:00",
+  "last_run_id": "run-94a24bb67101",
   "last_counts": {
     "saved": 8,
-    "skipped": 235,
+    "skipped": 243,
     "failed": 43,
     "run": 8,
     "day": 8,
     "per_category": {
-      "coding": 7,
-      "design": 1
+      "coding": 8
     }
   },
-  "runs": 30
+  "runs": 31
 }

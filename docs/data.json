@@ -1,5 +1,238 @@
 [
   {
+    "name": "graphql/graphiql",
+    "link": "https://github.com/graphql/graphiql",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: GraphiQL (pronounced like \"graphical\") is the reference implementation of this monorepo, GraphQL IDE, an official project under the GraphQL Foundation. The code uses the permissive MIT license. Whether you want a simple GraphiQL IDE instance for your server, or a more advanced web or desktop GraphQL IDE experience for your framework or plugin, or you want to build an IDE extension or plugin, you've come to the right place! The purpose of this monorepo is to give the GraphQL Community: - a to-specification official language service (see: [API Docs](https://graphiql-test.netlify.app/typedoc)) - a comprehensive LSP server and CLI service for use with IDEs - a codemirror mode - a monaco mode (in the works) - an example of how to use this ecosystem with GraphiQL. - examples of how to implement or extend GraphiQL.\n\nMain modules: > [](https://npmjs.com/graphiql) > > > > > _/ˈɡrafək(ə)l/_ A graphical interactive in-browser GraphQL IDE. [Try the live demo](https://graphql.org/swapi-graphql). We also have [a demo using our latest netlify build](http://graphiql-test.netlify.app) for the `main` branch. The GraphiQL IDE, implemented in React, currently using [GraphQL mode for CodeMirror](packages/codemirror-graphql#readme) & [GraphQL Language Service](packages/graphql-language-service#readme). **Learn more about [GraphiQL in `packages/graphiql/README.md`](packages/graphiql#readme)**\n\nUsage: Install with: npm install",
+    "tags": [
+      "codemirror",
+      "graphiql",
+      "graphql",
+      "lsp-mode",
+      "lsp-server",
+      "monaco-editor",
+      "vscode"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 16952,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T08:54:12.936023+00:00"
+  },
+  {
+    "name": "mountain-loop/yaak",
+    "link": "https://github.com/mountain-loop/yaak",
+    "installing": [
+      "npm install",
+      "cargo build"
+    ],
+    "description": "Problem: 💫 Yaak ➟ Desktop API Client 💫 A fast, privacy-first API client for REST, GraphQL, SSE, WebSocket, and gRPC – built with Tauri, Rust, and React. Development is funded by community-purchased licenses . You can also become a sponsor to have your logo appear below. 💖 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;\n\nMain modules: Yaak is an offline-first API client designed to stay out of your way while giving you everything you need when you need it. Built with [Tauri](https://tauri.app), Rust, and React, it’s fast, lightweight, and private. No telemetry, no VC funding, and no cloud lock-in.\n\nUsage: Download Yaak for macOS, Windows, or Linux from [yaak.app/download](https://yaak.app/download). Package managers and other install methods are in the [installation docs](https://yaak.app/docs/getting-started/installation).",
+    "tags": [
+      "bruno-alternative",
+      "graphql",
+      "grpc",
+      "http",
+      "http-client",
+      "insomnia-alternative",
+      "postman-alternative",
+      "sse",
+      "tauri",
+      "websocket"
+    ],
+    "category": "coding",
+    "language": "Rust",
+    "stars": 19585,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T08:54:11.312244+00:00"
+  },
+  {
+    "name": "apollographql/apollo-client",
+    "link": "https://github.com/apollographql/apollo-client",
+    "installing": [
+      "npm install @apollo/client graphql",
+      "npm install"
+    ],
+    "description": "Problem: Apollo Client **The industry-leading GraphQL client for TypeScript, JavaScript, React, Vue, Angular, and more.** Apollo Client delivers powerful caching, intuitive APIs, and comprehensive developer tools to accelerate your app development. ➡️ [**Get Started with Apollo Client →**](https://www.apollographql.com/docs/react/get-started?utm_source=github&utm_medium=apollographql_apollo-client&utm_campaign=readme) [](https://badge.fury.io/js/%40apollo%2Fclient) [](https://circleci.com/gh/apollographql/apollo-client) [](https://community.apollographql.com)\n\nMain modules: Top-level directories and files: CHANGELOG.md, CLAUDE.md, COLLABORATORS.md, CONTRIBUTING.md, LICENSE, README.md, ROADMAP.md, VERSIONING_POLICY.md, api-extractor.json, codegen, config, docs, eslint-local-rules, eslint.config.mjs, integration-tests, jsconfig.json, knip.config.js, package-lock.json, package.json, patches, renovate.json, scripts, src, tsconfig.build.json, tsconfig.json\n\nUsage: ```sh npm install @apollo/client graphql ```",
+    "tags": [
+      "apollo-client",
+      "apollographql",
+      "graphql",
+      "graphql-client",
+      "typescript"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 19781,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T08:54:09.525205+00:00"
+  },
+  {
+    "name": "parse-community/parse-server",
+    "link": "https://github.com/parse-community/parse-server",
+    "installing": [
+      "npm install -g parse-server mongodb-runner",
+      "git clone https://github.com/parse-community/parse-server",
+      "docker build --tag parse-server .",
+      "docker run --name my-mongo -d mongo",
+      "docker run --name my-parse-server -v config-vol:/parse-server/config -p 1337:1337 --link my-mongo:mongo -d parse-server --appId APPLICATION_ID --masterKey MASTER_KEY --databaseURI mongodb://mongo/test",
+      "npm install parse-server express --save",
+      "npm install"
+    ],
+    "description": "Problem: --- [](https://github.com/parse-community/parse-server/actions/workflows/ci.yml?query=workflow%3Aci+branch%3Aalpha) [](https://github.com/parse-community/parse-server/actions/workflows/ci.yml?query=workflow%3Aci+branch%3Arelease) [](https://snyk.io/test/github/parse-community/parse-server) [](https://app.codecov.io/github/parse-community/parse-server/tree/alpha) [](https://github.com/parse-community/parse-dashboard/releases) [](https://nodejs.org) [](https://www.mongodb.com) [](https://www.postgresql.org) [](https://www.npmjs.com/package/parse-server) [](https://www.npmjs.com/package/parse-server) [][open-collective-link] [][open-collective-link] [](https://community.parseplatform.org/c/parse-server) [](https://twitter.com/intent/follow?screen_name=ParsePlatform) [](https://chat.parseplatform.org) --- Parse Server is an open source backend that can be deployed to any infrastructure that can run Node.js. Parse Server works with the Express web application framework. It can be added to existing web applications, or run by itself. The full documentation for Parse Server is available in the [wiki](https://github.com/parse-community/parse-server/wiki). The [Parse Server guide](http://docs.parseplatform.org/parse-server/guide/) is a good place to get started. An [API reference](http://parseplatform.org/parse-server/api/) and [Cloud Code guide](https://docs.parseplatform.org/cloudcode/guide/) are also available. If you're interested in developing for Parse Server, the [Development guide](http://docs.parseplatform.org/parse-server/guide/#development-guide) will help you get set up. --- A big _thank you_ 🙏 to our [sponsors](#sponsors) and [backers](#backers) who support the development of Parse Platform!\n\nMain modules: Top-level directories and files: 6.0.0.md, 8.0.0.md, 9.0.0.md, CHANGELOG.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, DEPRECATIONS.md, Dockerfile, LICENSE, NOTICE, README.md, SECURITY.md, benchmark, bin, bootstrap.sh, changelogs, ci, eslint.config.js, jsconfig.json, jsdoc-conf.json, package-lock.json, package.json, postinstall.js, public, release_docs.sh\n\nUsage: The fastest and easiest way to get started is to run MongoDB and Parse Server locally.",
+    "tags": [
+      "baas",
+      "backend",
+      "file-storage",
+      "graphql",
+      "graphql-api",
+      "graphql-relay",
+      "graphql-server",
+      "hacktoberfest",
+      "mbaas",
+      "mongodb"
+    ],
+    "category": "coding",
+    "language": "JavaScript",
+    "stars": 21401,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T08:54:07.938771+00:00"
+  },
+  {
+    "name": "pubkey/rxdb",
+    "link": "https://github.com/pubkey/rxdb",
+    "installing": [
+      "npm install rxdb rxjs --save",
+      "npm install"
+    ],
+    "description": "Problem: A fast, local-first , reactive Database for JavaScript Applications &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;What is RxDB? RxDB (short for R eactive D ata b ase) is a local-first , NoSQL-database for JavaScript Applications. Reactive means that you can not only query the current state, but subscribe to all state changes like the result of a query or even a single field of a document. This is great for UI-based realtime applications in a way that makes it easy to develop and also has great performance benefits. Use the [quickstart](https://rxdb.info/quickstart.html), read the [documentation](https://rxdb.info/install.html) or explore the [example projects](https://github.com/pubkey/rxdb/tree/master/examples). &nbsp;&nbsp;Used by many RxDB is a proven technology used by [thousands of developers](https://github.com/pubkey/rxdb/network/dependents) worldwide. With its flexibility, RxDB is used in a diverse range of apps and services. ( add yours ) &nbsp;&nbsp;Multiplayer realtime applications &nbsp;&nbsp;Replicate with your existing infrastructure RxDB provides an easy to implement, battle-tested Sync Engine for realtime replication with your existing infrastructure. You do not have to use a specific cloud or backend database. The protocol works by implementing three simple HTTP endpoints. There are also production-ready plugins to easily replicate with GraphQL , CouchDB , Websocket , WebRTC (P2P) , Supabase , Firestore , NATS or Google Drive . &nbsp;&nbsp; Flexible storage layer RxDB is based on a [storage interface](https://rxdb.info/rx-storage.html) that enables you to swap out the underlying storage engine. This increases **code reuse** because the same database code can be used in different JavaScript environments by just switching out the storage se\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, LICENSE.txt, README.md, babel.config.js, config, context7.json, docs-src, eslint.config.mjs, examples, orga, package.json, renovate.json, scripts, src, test, tsconfig.json, tsconfig.lint.json\n\nUsage: ```sh npm install rxdb rxjs --save ```",
+    "tags": [
+      "angular",
+      "browser-database",
+      "couchdb",
+      "crdt",
+      "database",
+      "firebase",
+      "graphql",
+      "indexeddb",
+      "ionic",
+      "local-first"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 23452,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T08:54:06.383723+00:00"
+  },
+  {
+    "name": "saleor/saleor",
+    "link": "https://github.com/saleor/saleor",
+    "installing": [
+      "pip install .",
+      "npm install"
+    ],
+    "description": "Problem: Commerce that works with your language and stack GraphQL native, API-only platform for scalable composable commerce. Get to know Saleor: Talk to a human | Talk to the API Join our community: Website | Twitter | Discord Blog | Subscribe to newsletter\n\nMain modules: - **Enterprise ready**: Secure, scalable, and stable. Battle-tested by big brands - **Dashboard**: User-friendly, fast, and productive. (Decoupled project [repo](https://github.com/saleor/saleor-dashboard) ) - **Global by design** Multi-currency, multi-language, multi-warehouse, tutti multi! - **CMS**: Manage product or marketing content. - **Product management**: A rich content model for large and complex catalogs. - **Orders**: Flexible order model, split payments, multi-warehouse, returns, and more. - **Customers**: Order history and preferences. - **Promotion engine**: Sales, vouchers, cart rules, giftcards. - **Payment orchestration**: multi-gateway, extensible payment API, flexible flows. - **Cart**: Advanced payment and tax options, with full control over discounts and promotions. - **Payments**: Flexible API architecture allows integration of any payment method. - **Translations**: Fully translatable catalog. - **SEO**: Unlimited SEO freedom with headless architecture. - **Apps**: Extend dashboard via iframe with any web stack.\n\nUsage: [See the Saleor docs](https://docs.saleor.io/setup/docker-compose) for step-by-step installation and deployment instructions. For local development without Docker, follow our [Contributing Guide](./CONTRIBUTING.md). Note: The `main` branch is the development version of Saleor and it may be unstable. To use the latest stable version, download it from the [Releases](https://github.com/saleor/saleor/releases/) page or switch to a release tag. The current production-ready version is 3.x and you should use this version for all three components: - Saleor: - Dashboard: - Storefront:",
+    "tags": [
+      "cart",
+      "checkout",
+      "commerce",
+      "composable",
+      "e-commerce",
+      "ecommerce",
+      "graphql",
+      "headless",
+      "headless-commerce",
+      "multichannel"
+    ],
+    "category": "coding",
+    "language": "Python",
+    "stars": 23630,
+    "license": "BSD-3-Clause",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T08:54:04.888996+00:00"
+  },
+  {
+    "name": "marmelab/react-admin",
+    "link": "https://github.com/marmelab/react-admin",
+    "installing": [
+      "npm install react-admin",
+      "yarn add react-admin",
+      "make install",
+      "yarn install",
+      "make run-simple",
+      "make build",
+      "make run-tutorial",
+      "make run-demo",
+      "make test",
+      "make prettier",
+      "make doc",
+      "npm install",
+      "make"
+    ],
+    "description": "Problem: A frontend Framework for single-page applications on top of REST/GraphQL APIs, using TypeScript, React and Material Design\n\nMain modules: * 🔌 **Backend Agnostic**: Connects to any API (REST or GraphQL, see the [list of more than 45 adapters](https://marmelab.com/react-admin/DataProviderList.html)) * 🧩 **All The Building Blocks You Need**: Provides hooks and components for authentication, routing, forms & validation, datagrid, search & filter, relationships, validation, roles & permissions, rich text editor, i18n, notifications, menus, theming, caching, etc. * 🪡 **High Quality**: Accessibility, responsive, secure, fast, testable * 💻 **Great Developer Experience**: Complete documentation, IDE autocompletion, type safety, storybook, demo apps with source code, modular architecture, declarative API * 👑 **Great User Experience**: Optimistic rendering, filter-as-you-type, undo, preferences, saved queries * 🛠 **Complete Customization**: Replace any component with your own * ☂️ **Opt-In Types**: Develop either in TypeScript or JavaScript * 👨‍👩‍👧‍👦 Powered by [Material UI](https://mui.com/material-ui/getting-started/), [react-hook-form](https://react-hook-form.com), [react-router](https://reacttraining.com/react-router/), [react-query](https://tanstack.com/query/latest/docs/framework/react/overview), [TypeScript](https://www.typescriptlang.org/) and a few more\n\nUsage: React-admin is available from npm. You can install it (and its required dependencies) using: ```sh npm install react-admin #or yarn add react-admin ```",
+    "tags": [
+      "admin",
+      "admin-dashboard",
+      "admin-on-rest",
+      "admin-ui",
+      "frontend-framework",
+      "graphql",
+      "material-ui",
+      "react",
+      "react-admin",
+      "reactjs"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 27017,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T08:54:03.340756+00:00"
+  },
+  {
+    "name": "slymnoyann/hey.xyz",
+    "link": "https://github.com/slymnoyann/hey.xyz",
+    "installing": [
+      "git clone https://github.com/slymnoyann/hey.xyz.git",
+      "npm install -g pnpm",
+      "pnpm install",
+      "npm install"
+    ],
+    "description": "Problem: Hey is a decentralized social network built on top of the Lens Protocol. The application provides a social experience where users can create profiles, publish content, interact with other users, and participate in a permissionless social network powered by blockchain technology. This repository contains the source code for the open-source version of Hey that was available before **May 15, 2026**.\n\nMain modules: The repository follows a monorepo-style structure. Some of the main directories and files include: ```text . ├── .github/ ├── .husky/ ├── .vscode/ ├── public/ ├── script/ ├── src/ ├── .gitignore ├── .nvmrc ├── biome.json ├── ecosystem.config.cjs ├── generated.ts ├── index.html ├── package.json ├── pnpm-lock.yaml ├── possible-types.ts ├── tsconfig.json └── vite.config.mjs ``` The exact structure may vary between historical commits and branches. ---\n\nUsage: If the repository contains an `.nvmrc` file, you can use: ```bash nvm install nvm use ``` Verify your Node.js version: ```bash node -v ```",
+    "tags": [
+      "blockchain",
+      "crypto",
+      "dapp",
+      "graphql",
+      "hacktoberfest",
+      "lens-protocol",
+      "nextjs",
+      "react",
+      "social-media",
+      "tailwindcss"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 29328,
+    "license": "GPL-3.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T08:54:01.817064+00:00"
+  },
+  {
     "name": "vxcontrol/pentagi",
     "link": "https://github.com/vxcontrol/pentagi",
     "installing": [
