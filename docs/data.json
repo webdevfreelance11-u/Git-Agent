@@ -1,5 +1,222 @@
 [
   {
+    "name": "vxcontrol/pentagi",
+    "link": "https://github.com/vxcontrol/pentagi",
+    "installing": [
+      "docker compose up -d",
+      "docker compose down",
+      "docker compose up -d --force-recreate",
+      "docker compose -f docker-compose.yml -f docker-compose-langfuse.yml up -d",
+      "docker compose -f docker-compose.yml -f docker-compose-observability.yml up -d",
+      "docker compose -f docker-compose.yml -f docker-compose-graphiti.yml up -d",
+      "docker compose -f docker-compose.yml -f docker-compose-graphiti.yml ps graphiti neo4j",
+      "docker compose -f docker-compose.yml -f docker-compose-graphiti.yml logs -f graphiti",
+      "go install github.com/swaggo/swag/cmd/swag@v1.8.7",
+      "docker run --rm -v $(pwd):/src -w /src --network pentagi-network -e DATABASE_URL=\"{URL}\" sqlc/sqlc:1.27.0 generate -f sqlc/sqlc.yml",
+      "pnpm add -g fern-api",
+      "pnpm add -g graphql-codegen",
+      "docker run --rm -v $(pwd)/.env:/opt/pentagi/.env vxcontrol/pentagi /opt/pentagi/bin/ctester -verbose",
+      "docker run --rm \\",
+      "docker compose restart pentagi",
+      "docker build \\",
+      "docker build `",
+      "docker build -t pentagi:dev ."
+    ],
+    "description": "Problem: PentAGI is an open-source, self-hosted multi-agent system for autonomous penetration testing. You describe a target and a goal in plain language; a team of specialized AI agents plans the work, runs 20+ professional tools such as nmap, Metasploit and sqlmap inside an isolated Docker sandbox, remembers what it learned and hands you a report. - **Who it is for.** Security engineers, penetration testers, researchers and red teams who want an autonomous assistant on their own infrastructure, for authorized testing only. - **What sets it apart.** It runs on your own servers with the model of your choice: 10+ cloud LLM providers, your own OpenAI-compatible gateway, or local models through Ollama or vLLM. Results and successful approaches are kept in PostgreSQL with pgvector for later flows, an optional Neo4j knowledge graph tracks hosts, services and findings, execution monitoring and task planning help smaller open models, and REST and GraphQL APIs automate it. PentAGI Enterprise adds agent profiles, plugins and MCP servers, customer-ready reports and a real-time attack-chain view. - **How to install.** An interactive installer for Linux, macOS and Windows sets PentAGI up with Docker Compose — see [Quick Start](#quick-start). PentAGI is developed by [VXControl](https://vxcontrol.com), a security engineering company based in Dubai. You can watch the video **PentAGI overview**: [](https://youtu.be/R70x5Ddzs1o)\n\nMain modules: - Secure & Isolated. All operations are performed in a sandboxed Docker environment with complete isolation. - Fully Autonomous. AI-powered agent that automatically determines and executes penetration testing steps with optional execution monitoring and intelligent task planning for enhanced reliability. - Professional Pentesting Tools. Built-in suite of 20+ professional security tools including nmap, metasploit, sqlmap, and more. - Smart Memory System. Long-term storage of research results and successful approaches for future use. - Optional Knowledge Graph Integration. Graphiti-powered knowledge graph using Neo4j for semantic relationship tracking and advanced context understanding. - Web Intelligence. Built-in browser via [scraper](https://hub.docker.com/r/vxcontrol/scraper) for gathering latest information from web sources. - External Search Systems. Integration with advanced search APIs including [Tavily](https://tavily.com), [Firecrawl](https://www.firecrawl.dev), [Traversaal](https://traversaal.ai), [Perplexity](https://www.perplexity.ai), [DuckDuckGo](https://duckduckgo.com/), [Google Custom Search](https://programmablesearchengine.google.com/), [Sploitus Search](https://sploitus.com) and [SearXNG](https://searxng.org) for comprehensive information gathering. - Team of Specialists. Delegation system with specialized AI agents for research, development, and infrastructure tasks, enhanced with optional execution monitoring and intelligent task planning for optimal performance with smaller models. - Comprehensive Monitoring. Detailed logging and integration with Grafana/Prometheus for real-time system observation. - Detailed Reporting. Generation of thorough vulnerability reports with exploitation guides. - Smart Container Management. Automatic Docker image selecti\n\nUsage: For a step-by-step walkthrough that connects installation, configuration, LLM and embedding provider testing, and your first login, see the [Installing and Configuring PentAGI](examples/guides/installation_configuration.md) guide. The sections below remain the detailed reference for each step.",
+    "tags": [
+      "ai-agents",
+      "ai-security-tool",
+      "anthropic",
+      "autonomous-agents",
+      "golang",
+      "gpt",
+      "graphql",
+      "multi-agent-system",
+      "offensive-security",
+      "open-source"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 35558,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T04:17:36.075965+00:00"
+  },
+  {
+    "name": "refinedev/refine",
+    "link": "https://github.com/refinedev/refine",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Home Page | Documentation | Examples | Discord | Blog | Refine The sweet spot between the low/no code and “starting from scratch” for CRUD-heavy applications. Refine Core is an open source, React meta-framework for enterprise. It provides a headless solution for everything from admin panels to dashboards and internal tools. Refine CORE also powers Refine's purpose built AI agent. [](https://github.com/refinedev/awesome-refine) [](https://www.bestpractices.dev/projects/8101) [](https://www.npmjs.com/package/@refinedev/core) [](CODE_OF_CONDUCT.md) [](https://discord.gg/refine) [](https://twitter.com/refine_dev) [](https://refine.dev/core)\n\nMain modules: - Refine CORE Devtools - dive deeper into your app and provide useful insights - Connectors for **15+ backend services** including [REST API](https://github.com/refinedev/refine/tree/main/packages/simple-rest), [GraphQL](https://github.com/refinedev/refine/tree/main/packages/graphql), [NestJs CRUD](https://github.com/refinedev/refine/tree/main/packages/nestjsx-crud), [Airtable](https://github.com/refinedev/refine/tree/main/packages/airtable), [Strapi](https://github.com/refinedev/refine/tree/main/packages/strapi), [Strapi v4](https://github.com/refinedev/refine/tree/main/packages/strapi-v4), [Supabase](https://github.com/refinedev/refine/tree/main/packages/supabase), [Hasura](https://github.com/refinedev/refine/tree/main/packages/hasura), [Appwrite](https://github.com/refinedev/refine/tree/main/packages/appwrite), [Nestjs-Query](https://github.com/refinedev/refine/tree/main/packages/nestjs-query), [Firebase](https://firebase.google.com/), [Sanity](https://www.sanity.io/), and [Directus](https://directus.io/). - SSR support with Next.js & Remix and Advanced routing with any router library of your choice - Auto-generation of CRUD UIs based on your API data structure - Perfect state management & mutations with React Query - Providers for seamless authentication and access control flows - Out-of-the-box support for live / real-time applications - Easy audit logs & document versioning\n\nUsage: Here's Refine CORE in action, the below code is an example of a simple CRUD application using Refine CORE + React Router + Material UI: ```tsx import React from \"react\"; import { Refine, useMany } from \"@refinedev/core\"; import { ThemedLayout } from \"@refinedev/mui\"; import dataProvider from \"@refinedev/simple-rest\"; import routerProvider from \"@refinedev/react-router\"; import { BrowserRouter, Outlet, Route, Routes } from \"react-router\"; import CssBaseline from \"@mui/material/CssBaseline\"; export default function App() { return ( } > } /> ); } // src/pages/products/list.tsx import { List, useDataGrid, DateField } from \"@refinedev/mui\"; import { DataGrid, GridColDef } from \"@mui/x-data-grid\"; export const ProductList = () => { const { dataGridProps } = useDataGrid(); const { data: categories, isLoading } = useMany({ resource: \"categories\", ids: dataGridProps?.rows?.map((item) => item?.category?.id).filter(Boolean) ?? [], queryOptions: { enabled: !!dataGridProps?.rows, }, }); const columns = React.useMemo ( () => [ { field: \"id\", headerName: \"ID\", type: \"number\" }, { field: \"name\", flex: 1, headerName: \"Name\" }, { field: \"category\", flex: 1, headerName: \"Category\", display: \"flex\", renderCell: ({ value }) => isLoading ? \"Loading...\" : categories?.data?.find((item) => item.id === value?.id)?.title, }, { field: \"createdAt\", flex: 1, headerName: \"Created at\", display: \"flex\", renderCell: ({ value }) => , }, ], [categories?.data, isLoading], ); return ( ); }; ``` The result will look like this: [](https://refine.new/preview/c85442a8-8df1-4101-a09a-47d3ca641798)",
+    "tags": [
+      "admin",
+      "admin-ui",
+      "ant-design",
+      "crud",
+      "developer-tools",
+      "frontend-framework",
+      "good-first-issue",
+      "graphql",
+      "hacktoberfest",
+      "headless"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 36100,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T04:17:34.614062+00:00"
+  },
+  {
+    "name": "payloadcms/payload",
+    "link": "https://github.com/payloadcms/payload",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Explore the Docs &nbsp;·&nbsp; Community Help &nbsp;·&nbsp; Roadmap &nbsp;·&nbsp; View G2 Reviews > [!IMPORTANT] > Star this repo or keep an eye on it to follow along. Payload is the first-ever Next.js native CMS that can install directly in your existing `/app` folder. It's the start of a new era for headless CMS. Benefits over a regular CMS It's both an app framework & headless CMS Deploy anywhere, including serverless on Vercel for free Combine your front+backend in the same /app folder if you want Don't sign up for yet another SaaS - Payload is open source Query your database in React Server Components Both admin and backend are 100% extensible No vendor lock-in Never touch ancient WP code again Build faster, never hit a roadblock\n\nMain modules: - Completely free and open-source - Next.js native, built to run inside _your_ `/app` folder - Use server components to extend Payload UI - Query your database directly in server components, no need for REST / GraphQL - Fully TypeScript with automatic types for your data - [Auth out of the box](https://payloadcms.com/docs/authentication/overview) - [Versions and drafts](https://payloadcms.com/docs/versions/overview) - [Localization](https://payloadcms.com/docs/configuration/localization) - [Block-based layout builder](https://payloadcms.com/docs/fields/blocks) - [Customizable React admin](https://payloadcms.com/docs/admin/overview) - [Lexical rich text editor](https://payloadcms.com/docs/fields/rich-text) - [Conditional field logic](https://payloadcms.com/docs/fields/overview#conditional-logic) - Extremely granular [Access Control](https://payloadcms.com/docs/access-control/overview) - [Document and field-level hooks](https://payloadcms.com/docs/hooks/overview) for every action Payload provides - Intensely fast API - Highly secure thanks to HTTP-only cookies, CSRF protection, and more Request Feature\n\nUsage: Before beginning to work with Payload, make sure you have all of the [required software](https://payloadcms.com/docs/getting-started/installation). ```text pnpx create-payload-app@latest ``` **If you're new to Payload, you should start with the website template** (`pnpx create-payload-app@latest -t website`). It shows how to do _everything_ - including custom Rich Text blocks, on-demand revalidation, live preview, and more. It comes with a frontend built with Tailwind all in one `/app` folder.",
+    "tags": [
+      "cms",
+      "content-management",
+      "content-management-system",
+      "express",
+      "graphql",
+      "headless",
+      "headless-cms",
+      "jamstack",
+      "javascript",
+      "mit-license"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 46110,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T04:17:33.207105+00:00"
+  },
+  {
+    "name": "TanStack/query",
+    "link": "https://github.com/TanStack/query",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.\n\nMain modules: Top-level directories and files: AGENTS.md, AI_POLICY.md, CONTRIBUTING.md, FUNDING.json, LICENSE, README.md, docs, examples, integrations, knip.config.ts, media, nx.json, oxfmt.config.ts, oxlint.config.ts, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, tsconfig.json\n\nUsage: Install with: npm install",
+    "tags": [
+      "async",
+      "cache",
+      "data",
+      "fetch",
+      "graphql",
+      "hooks",
+      "query",
+      "react",
+      "rest",
+      "solid"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 50792,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T04:17:31.752199+00:00"
+  },
+  {
+    "name": "prettier/prettier",
+    "link": "https://github.com/prettier/prettier",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: [](https://prettier.io) Opinionated Code Formatter JavaScript · TypeScript · Flow · JSX · JSON CSS · SCSS · Less HTML · Vue · Angular GraphQL · Markdown · YAML Your favorite language?\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, FUNDING.json, LICENSE, README.md, benchmarks, bin, changelog_unreleased, commands.md, cspell.json, docs, eslint.config.js, index.js, jest.config.js, knip.config.js, netlify.toml, package.json, packages, prettier.config.js, puppeteer.config.cjs, scripts, src, standalone.js, tests, tsconfig.json\n\nUsage: Install with: npm install",
+    "tags": [
+      "angular",
+      "ast",
+      "css",
+      "flow",
+      "formatter",
+      "graphql",
+      "html",
+      "javascript",
+      "json",
+      "jsx"
+    ],
+    "category": "design",
+    "language": "JavaScript",
+    "stars": 52491,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T04:17:30.340752+00:00"
+  },
+  {
+    "name": "gatsbyjs/gatsby",
+    "link": "https://github.com/gatsbyjs/gatsby",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Gatsby The future of web development is here. Gatsby is a free and open-source framework based on React that helps developers build blazing fast websites and apps. It combines the control and scalability of dynamically rendered sites with the speed of static-site generation, creating a whole new web of possibilities. Quickstart · Tutorial · Plugins · Starters · Showcase · Contribute Support: Discussions Gatsby helps professional developers efficiently create maintainable, highly-performant, content-rich websites. - **Load Data From Anywhere.** Gatsby pulls in data from any data source, whether it’s Markdown files, a headless CMS like Contentful or WordPress, or a REST or GraphQL API. Use source plugins to load your data, then develop using Gatsby’s uniform GraphQL interface. - **Go Beyond Static Websites.** Get all the benefits of static websites with none of the limitations. Gatsby sites are fully functional React apps, so you can create high-quality, dynamic web apps, from blogs to e-commerce sites to user dashboards. - **Choose your Rendering Options.** You can choose alternative [rendering options](https://gatsbyjs.com/docs/conceptual/rendering-options/), namely Deferred Static Generation (DSG) and Server-Side Rendering (SSR), in addition to Static Site Generation (SSG) — on a per-page basis. This type of granular control allows you to optimize for performance and productivity without sacrificing one for the other. - **Performance Is Baked In.** Ace your performance audits by default. Gatsby automates code splitting, image optimization, inlining critical styles, lazy-loading, prefetching resources, and more to ensure your site is fast — no manual tuning required. - **Use a Modern Stack for Every Site.** No matter where the data comes from, Gatsby sites are built usi\n\nMain modules: Top-level directories and files: CHANGELOG.md, CODEOWNERS, CODE_OF_CONDUCT.md, CONTRIBUTING.md, GOVERNANCE.md, LICENSE, README.md, SECURITY.md, benchmarks, deprecated-packages, docs, e2e-tests, examples, integration-tests, jest-transformer.js, jest.config.js, jest.environment.ts, lerna.json, markdown.config.js, package.json, packages, peril, peril.settings.json, renovate.json5, scripts\n\nUsage: Install with: npm install",
+    "tags": [
+      "blog",
+      "compiler",
+      "gatsby",
+      "graphql",
+      "react",
+      "static-site-generator",
+      "web-app"
+    ],
+    "category": "coding",
+    "language": "JavaScript",
+    "stars": 55919,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T04:17:28.719735+00:00"
+  },
+  {
+    "name": "supabase/pg_graphql",
+    "link": "https://github.com/supabase/pg_graphql",
+    "installing": [
+      "cargo build"
+    ],
+    "description": "Problem: `pg_graphql` reflects a GraphQL schema from the existing SQL schema. The extension keeps schema translation and query resolution neatly contained on your database server. This enables any programming language that can connect to PostgreSQL to query the database via GraphQL with no additional servers, processes, or libraries.\n\nMain modules: Top-level directories and files: Cargo.lock, Cargo.toml, LICENSE, README.md, SECURITY.md, bin, docker-compose.yaml, dockerfiles, docs, mkdocs.yaml, pg_graphql.control, sql, src, test\n\nUsage: Install with: cargo build",
+    "tags": [
+      "api",
+      "graphql",
+      "graphql-server",
+      "postgres",
+      "postgresql",
+      "sql"
+    ],
+    "category": "coding",
+    "language": "Rust",
+    "stars": 3367,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T04:17:27.247418+00:00"
+  },
+  {
+    "name": "apollographql/graphql-tag",
+    "link": "https://github.com/apollographql/graphql-tag",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: GraphQL strings are the right way to write queries in your code, because they can be statically analyzed using tools like [eslint-plugin-graphql](https://github.com/apollographql/eslint-plugin-graphql). However, strings are inconvenient to manipulate, if you are trying to do things like add extra fields, merge multiple queries together, or other interesting stuff. That's where this package comes in - it lets you write your queries with [ES2015 template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) and compile them into an AST with the `gql` tag.\n\nMain modules: Top-level directories and files: CHANGELOG.md, CODEOWNERS, CONTRIBUTING.md, LICENSE, README.md, loader.js, main.js, package-lock.json, package.json, rollup.config.js, run_tsc.sh, scripts, src, tsconfig.json\n\nUsage: Install with: npm install",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 2324,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-03T04:17:25.569655+00:00"
+  },
+  {
     "name": "glideapps/quicktype",
     "link": "https://github.com/glideapps/quicktype",
     "installing": [

@@ -231,19 +231,28 @@
     "https://github.com/maticzav/graphql-shield",
     "https://github.com/nhost/nhost",
     "https://github.com/graphql-hive/graphql-inspector",
-    "https://github.com/glideapps/quicktype"
+    "https://github.com/glideapps/quicktype",
+    "https://github.com/apollographql/graphql-tag",
+    "https://github.com/supabase/pg_graphql",
+    "https://github.com/gatsbyjs/gatsby",
+    "https://github.com/prettier/prettier",
+    "https://github.com/TanStack/query",
+    "https://github.com/payloadcms/payload",
+    "https://github.com/refinedev/refine",
+    "https://github.com/vxcontrol/pentagi"
   ],
-  "last_run": "2026-12-03T00:02:04.506346+00:00",
-  "last_run_id": "run-8cdc61dec9d4",
+  "last_run": "2026-12-03T04:17:36.093560+00:00",
+  "last_run_id": "run-013881d593eb",
   "last_counts": {
     "saved": 8,
-    "skipped": 227,
+    "skipped": 235,
     "failed": 43,
     "run": 8,
     "day": 8,
     "per_category": {
-      "coding": 8
+      "coding": 7,
+      "design": 1
     }
   },
-  "runs": 29
+  "runs": 30
 }
