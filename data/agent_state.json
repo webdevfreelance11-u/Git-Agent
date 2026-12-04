@@ -263,21 +263,30 @@
     "https://github.com/leopard627/fire-your-seo-agency",
     "https://github.com/harlan-zw/nuxt-seo",
     "https://github.com/TahaHachana/OpenSEO",
-    "https://github.com/avansaber/seo-monster"
+    "https://github.com/avansaber/seo-monster",
+    "https://github.com/Blazity/next-enterprise",
+    "https://github.com/aimeos/aimeos",
+    "https://github.com/AgriciDaniel/claude-blog",
+    "https://github.com/docmd-io/docmd",
+    "https://github.com/zhuyansen/new-term-radar",
+    "https://github.com/stevenvachon/broken-link-checker",
+    "https://github.com/tsingyuai/growth-lab",
+    "https://github.com/karust/openserp"
   ],
-  "last_run": "2026-12-04T04:20:52.496905+00:00",
-  "last_run_id": "run-8fad0af3b5ca",
+  "last_run": "2026-12-04T13:34:10.811385+00:00",
+  "last_run_id": "run-53fe9aebb62c",
   "last_counts": {
     "saved": 8,
-    "skipped": 260,
-    "failed": 47,
+    "skipped": 269,
+    "failed": 49,
     "run": 8,
     "day": 8,
     "per_category": {
-      "ai": 3,
+      "design": 1,
       "coding": 2,
-      "marketing": 3
+      "marketing": 4,
+      "ai": 1
     }
   },
-  "runs": 33
+  "runs": 34
 }

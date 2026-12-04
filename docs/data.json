@@ -1,5 +1,238 @@
 [
   {
+    "name": "karust/openserp",
+    "link": "https://github.com/karust/openserp",
+    "installing": [
+      "docker run --rm --init -p 127.0.0.1:7000:7000 karust/openserp serve -a 0.0.0.0 -p 7000",
+      "docker compose up",
+      "go install github.com/karust/openserp@latest",
+      "git clone https://github.com/karust/openserp.git",
+      "go mod download",
+      "make"
+    ],
+    "description": "Problem: - **Browser-backed search.** Chromium loads the rendered SERP, including supported answer boxes, related searches and AI summaries. Raw HTTP mode is also available for Google, Yandex, Baidu and Ecosia. - **Six engines, one schema.** Google, Bing, Yandex, Baidu, DuckDuckGo and Ecosia return the same JSON. Engine and rank survive a multi-engine merge, so you can see who ranked what. - **Search and read in one call.** `extract=N` adds page Markdown under the top organic results, `/extract/batch` reads up to 20 URLs, and a dead link comes back as an error item instead of failing the batch. - **Yours to run.** One Go binary or Docker image, with HTTP/SOCKS5 proxies, cache, retries, rate limits and circuit breakers. No per-query fees; you cover compute and proxies.\n\nMain modules: Top-level directories and files: Dockerfile, LICENSE, Makefile, README.md, baidu, bing, cmd, config.yaml, core, docker-compose.yaml, docs, duckduckgo, ecosia, examples, extract, go.mod, go.sum, google, logo.svg, main.go, scripts, skills, testutil, yandex\n\nUsage: ```sh",
+    "tags": [
+      "ai-agents",
+      "baidu",
+      "bing",
+      "duckduckgo",
+      "google",
+      "google-search",
+      "headless-browser",
+      "llm",
+      "mcp",
+      "mcp-server"
+    ],
+    "category": "ai",
+    "language": "Go",
+    "stars": 1640,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T13:34:10.792192+00:00"
+  },
+  {
+    "name": "tsingyuai/growth-lab",
+    "link": "https://github.com/tsingyuai/growth-lab",
+    "installing": [
+      "git clone https://github.com/tsingyuai/growth-lab.git",
+      "make"
+    ],
+    "description": "Problem: An end-to-end growth tool that understands the product, fetch the data it needs, researches the market, executes campaigns, and reviews results to improve the next round of growth. 从代码到市场的开源端到端增长工具。理解产品、接入信息渠道、研究市场、执行增长行动，并基于真实数据自我改进。\n\nMain modules: Top-level directories and files: AGENTS.md, CONFIGURATION.md, LICENSE, Makefile, README.en.md, README.md, README.zh-CN.md, SECURITY.md, SOUL.md, collectors, docs, executors, memory, models\n\nUsage: Install with: make",
+    "tags": [
+      "agentic-marketing",
+      "ai-agent",
+      "claude-code",
+      "codex",
+      "growth",
+      "growth-hacking",
+      "marketing-automation",
+      "open-source",
+      "seo",
+      "skills"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 1984,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T13:34:06.372732+00:00"
+  },
+  {
+    "name": "stevenvachon/broken-link-checker",
+    "link": "https://github.com/stevenvachon/broken-link-checker",
+    "installing": [
+      "npm install broken-link-checker -g",
+      "npm install broken-link-checker",
+      "npm install"
+    ],
+    "description": "Problem: Find broken links, missing images, etc within your HTML.\n\nMain modules: * `'info'` event with messaging such as 'Site does not support HTTP HEAD method' (regarding `retryHeadFail` option) * add cheerio support by using parse5's htmlparser2 tree adaptor? * load sitemap.xml at *start* of each `SiteChecker` site (since cache can expire) to possibly check pages that were not linked to, removing from list as *discovered* links are checked * change order of checking to: tcp error, 4xx code (broken), 5xx code (undetermined), 200 * abort download of body when `options.retryHeadFail===true` * option to retry broken links a number of times (default=0) * option to scrape `response.body` for erroneous sounding text (using [fathom](https://npmjs.com/fathom-web)?), since an error page could be presented but still have code 200 * option to detect parked domain (302 with no redirect?) * option to check broken link on archive.org for archived version (using [this lib](https://npmjs.com/archive.org)) * option to run `HtmlUrlChecker` checks on page load (using [jsdom](https://npmjs.com/jsdom)) to include links added with JavaScript? * option to check if hashes exist in target URL document? * option to parse Markdown in `HtmlChecker` for links * option to check plain text URLs * add throttle profiles (0–9, -1 for \"custom\") for easy configuring * check [ftp:](https://npmjs.com/ftp), [sftp:](https://npmjs.com/ssh2) (for downloadable files) * check ~~mailto:~~, news:, nntp:, telnet:? * check that data URLs are valid (with [valid-data-url](https://www.npmjs.com/valid-data-url))? * supply CORS error for file:// links on sites with a different protocol * create an example with http://astexplorer.net * use [debug](https://npmjs.com/debug) * use [bunyan](https://npmjs.com/bunyan) with JSON output for CLI * store request object/headers (or just auth) in `Link`? * suppl\n\nUsage: [Node.js](https://nodejs.org) `>= 14` is required. There're two ways to use it:",
+    "tags": [
+      "html5",
+      "http",
+      "link-checker",
+      "links",
+      "nodejs",
+      "seo",
+      "urls",
+      "whatwg"
+    ],
+    "category": "marketing",
+    "language": "JavaScript",
+    "stars": 2082,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T13:34:01.818335+00:00"
+  },
+  {
+    "name": "zhuyansen/new-term-radar",
+    "link": "https://github.com/zhuyansen/new-term-radar",
+    "installing": [
+      "git clone https://github.com/zhuyansen/new-term-radar",
+      "pip install google-auth-oauthlib",
+      "pip install pytest markdown",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: A new name leaves a trail, in this order: 1. A lab or a well-followed account says it on X; a model enters Hugging Face's trending list. 2. One GitHub repo takes off on its own. 3. Directories and competitors add pages for it; someone registers a domain for it and the site starts to rank. 4. Your own site gets its first search impressions for it. 5. Google Trends shows the curve. Keyword tools read step 5. This radar reads steps 1 to 4 every day and uses step 5 only to check itself. One example it was built around: [Niko1221/Strata](https://github.com/Niko1221/Strata) was created on 2026-09-24 and had 7,700 stars nine days later. People were searching \"niko strata\" from 9/26, while no second repo carried the name and no keyword tool listed it. A single repo gaining 800 stars a day is the whole signal, and it is public.\n\nMain modules: Top-level directories and files: CHANGELOG.md, LICENSE, PRIVACY.md, README.md, README.zh-CN.md, config.example.json, docs, plugin.json, pyproject.toml, radar, requirements.txt, scripts, server.json, skills, tests\n\nUsage: [uv](https://docs.astral.sh/uv/)'s `uvx` runs the radar straight from PyPI, with nothing to clone or install: ```bash export GLASSER_API_KEY=... # from https://link.glasser.ai/JasonZhuX (a referral link) export AISA_API_KEY=... # optional: site: searches and the model; or `aisa login` with the AIsa CLI uvx new-term-radar daily --out report.md # today's new names and the keyword table behind them uvx new-term-radar keywords \"photocraft\" # the keyword table for names you already have ``` With no `config.json` in the folder, `daily` watches the example X accounts and sitemaps that ship with the radar and keeps its snapshots in `./state`; copy [config.example.json](config.example.json) to `config.json` there and edit it to watch your own. `uvx new-term-radar@latest …` picks up a new release; `pip install new-term-radar` (or `uv tool install new-term-radar`) keeps a `new-term-radar` command installed. Python 3.10 or newer; the radar uses only the standard library. From a clone it is the same program, with the same keys: ```bash git clone https://github.com/zhuyansen/new-term-radar cd new-term-radar cp config.example.json config.json # then edit: your X accounts, sitemaps, topics python -m radar daily --out report.md ``` The first run builds its snapshots: yesterday's X vocabulary, star counts and sitemap URLs do not exist yet, so only GitHub breakouts (which need no yesterday) are reported. From the second run on, every signal reports what changed. Two commands (without a clone, `uvx new-term-radar` in place of `python -m radar`): ```bash python -m radar sources --out sources.md # ① only: X and Hugging Face. Run every few hours. python -m radar daily --skip x,hf --out report.md # everything else, once a day ``` `sources` writes a report only when there is a new name. `daily`",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "aisa",
+      "claude-code",
+      "claude-skills",
+      "deepseek-harness",
+      "dsh-plugin",
+      "google-trends",
+      "keyword-research",
+      "mcp"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 2259,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T13:33:59.413573+00:00"
+  },
+  {
+    "name": "docmd-io/docmd",
+    "link": "https://github.com/docmd-io/docmd",
+    "installing": [
+      "npm install -g @docmd/core",
+      "pnpm add -g @docmd/core",
+      "docker run -p 3000:3000 ghcr.io/docmd-io/docmd:latest",
+      "npm install"
+    ],
+    "description": "Problem: EN &nbsp;|&nbsp; DE &nbsp;|&nbsp; 中文 &nbsp;|&nbsp; ES &nbsp;|&nbsp; 日本語 &nbsp;|&nbsp; FR &nbsp;|&nbsp; RU &nbsp;|&nbsp; TR &nbsp;|&nbsp; العربية Documentation for humans and machines. One Markdown source → website, search, AI context, agents, and knowledge formats. Website &nbsp;·&nbsp; Documentation &nbsp;·&nbsp; Cloud Relay &nbsp;·&nbsp; Live Editor &nbsp;·&nbsp; Agent Skills &nbsp;·&nbsp; Issues\n\nMain modules: Top-level directories and files: LICENSE, README.ar.md, README.de.md, README.es.md, README.fr.md, README.ja.md, README.md, README.ru.md, README.tr.md, README.zh.md, _playground, assets, docker, eslint.config.mjs, funding.json, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, tests, tools, tsconfig.base.json\n\nUsage: Point docmd at a folder of Markdown files: ```bash npx @docmd/core dev ``` Open `http://127.0.0.1:3000`. That's it. Navigation is generated from your file structure. No config file, frontmatter, or framework required. When you're ready to deploy: ```bash npx @docmd/core build ``` docmd generates a static site that can be deployed to Vercel, Cloudflare Pages, Netlify, GitHub Pages, S3, NGINX, Caddy, or any other static host. **Requires Node.js 20+.** Global installation and Docker Install globally: ```bash npm install -g @docmd/core",
+    "tags": [
+      "ai-skills",
+      "api",
+      "context-api",
+      "docker",
+      "docmd",
+      "documentation",
+      "i18n",
+      "javascript",
+      "markdown",
+      "mcp"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 2579,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T13:33:57.364946+00:00"
+  },
+  {
+    "name": "AgriciDaniel/claude-blog",
+    "link": "https://github.com/AgriciDaniel/claude-blog",
+    "installing": [
+      "git clone https://github.com/AgriciDaniel/claude-blog.git",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: Claude Blog Free, open-source AI blog writer for Claude Code . Posts that are researched, sourced and reviewed before you read a word. Install · Demo · Commands · Team · Pricing · How it works · FAQ **Claude Blog is a free blog writing skill for Claude Code.** Give it a topic and it researches current sources, writes the post, checks the SEO, has an independent reviewer score it and runs five delivery gates. You only see the post once it passes. What you get: - **A finished post.** Markdown, rendered HTML and PDF, a hero image with its license, and screenshots at phone, tablet and desktop widths plus dark mode. - **A reviewer that can say no.** The `blog-reviewer` agent scores every post out of 100 and blocks anything under 90 or with a P0 issue. - **Sources you can check.** Statistics come from tier 1 to 3 sources with dates, and `/blog factcheck` fetches every cited page to confirm the claim is there. - **SEO for Google and AI answers.** Answer-first structure, Schema.org markup and Google's latest guidance, so one post works for rankings and for citations in Google AI Overviews, ChatGPT, Perplexity and Gemini. - **Any language.** `/blog multilingual` writes the post, translates and localizes it, and adds the hreflang tags. Claude Blog is built from 32 skills and 5 specialist agents, with 30 `/blog` commands for everything around the post: strategy, topic clusters, audits, refreshes, images and audio.\n\nMain modules: Top-level directories and files: CHANGELOG.md, CITATION.cff, CLAUDE.md, LICENSE, NOTICE, README.md, agents, assets, brain, branding, data, docs, install.ps1, install.sh, pyproject.toml, requirements.lock, requirements.txt, scripts, skills, tests, uninstall.ps1, uninstall.sh, uv.lock\n\nUsage: You need [Claude Code](https://claude.com/product/claude-code) and Python 3.11.5 or newer. Run these two commands inside Claude Code, then restart it: ```bash /plugin marketplace add AgriciDaniel/claude-blog /plugin install claude-blog@agricidaniel-blog ``` The analyzer's two packages install with `pip install -r requirements.txt`. Rendering, screenshots and generated heroes use the optional `presentation` extra in [`pyproject.toml`](pyproject.toml) (Patchright, WeasyPrint, Markdown, Pillow, requests and google-genai); without a renderer, gate 3 blocks delivery instead of skipping it. Standalone installer for Unix, macOS and Windows, with digests and uninstall Recommended: clone, review, then install. ` ` is a release from `v2.3.0` on or a commit you reviewed, ideally a full commit SHA. ```bash git clone https://github.com/AgriciDaniel/claude-blog.git cd claude-blog git checkout",
+    "tags": [
+      "agent-skills",
+      "ai",
+      "ai-citations",
+      "ai-content",
+      "ai-marketing",
+      "ai-marketing-hub",
+      "blog",
+      "blog-writing",
+      "claude-code",
+      "claude-code-skill"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 2978,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T13:33:54.964349+00:00"
+  },
+  {
+    "name": "aimeos/aimeos",
+    "link": "https://github.com/aimeos/aimeos",
+    "installing": [
+      "composer require laravel/passport",
+      "npm install",
+      "composer install"
+    ],
+    "description": "Problem: :star: Star us on GitHub — it motivates us a lot! 😀 Aimeos - THE Laravel ecommerce platform [Aimeos](https://aimeos.org/Laravel) is THE ultra-fast, cloud-native and API-first e-commerce platform! You can install it within 5 minutes and can adapt, extend, overwrite and customize anything to your needs. [](https://laravel.demo.aimeos.org)\n\nMain modules: Aimeos is a full-featured e-commerce package: * JSON REST API based on jsonapi.org * GraphQL API for administration * Perfect fit for AWS, Google, Azure and Kubernetes based clouds * Multi vendor, multi channel and multi warehouse * From one to 1,000,000,000+ items * Extremly fast down to 20ms * For multi-tentant e-commerce SaaS solutions with unlimited vendors * Bundles, vouchers, virtual, configurable, custom and event products * Subscriptions with recurring payments * 100+ payment gateways * Full RTL support (frontend and backend) * Block/tier pricing out of the box * Extension for customer/group based prices * Discount and voucher support * Flexible basket rule system * Full-featured admin backend * Beautiful admin dashboard * Configurable product data sets * Completly modular structure * Extremely configurable and extensible * Extension for market places with millions of vendors * Fully SEO optimized including rich snippets * Translated to 30+ languages * AI-based text translation * Optimized for smart phones and tablets * Secure and reviewed implementation * High quality source code ... and [more Aimeos features](https://aimeos.org/features) Supported languages: &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp; Check out the demos: * [Aimeos frontend demo](https://laravel.demo.aimeos.org) * [Aimeos admin demo](https://admin.demo.aimeos.org)\n\nUsage: To install the Aimeos shop application, you need [composer 2.2+](https://getcomposer.org). On the CLI, execute this command for a complete installation including a working setup: ``` wget --compression=auto https://getcomposer.org/download/latest-stable/composer.phar -O composer php composer create-project aimeos/aimeos myshop ``` You will be asked for the parameters of your database and mail server as well as an e-mail and password used for creating the administration account. In a local environment, you can use the integrated PHP web server to test your new Aimeos installation. Simply execute the following command to start the web server: ``` cd myshop php artisan serve ``` **Note:** In an hosting environment, the document root of your virtual host must point to the **/.../myshop/public/** directory and you have to change the `APP_URL` setting in your `.env` file to your domain without port, e.g.: ``` APP_URL=http://myhostingdomain.com ```",
+    "tags": [
+      "aimeos",
+      "b2b",
+      "cart",
+      "e-commerce",
+      "e-commerce-platform",
+      "ecommerce",
+      "ecommerce-platform",
+      "laravel",
+      "laravel-admin",
+      "performance"
+    ],
+    "category": "coding",
+    "language": "JavaScript",
+    "stars": 5481,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T13:33:52.965633+00:00"
+  },
+  {
+    "name": "Blazity/next-enterprise",
+    "link": "https://github.com/Blazity/next-enterprise",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: While most Next.js boilerplates focus on individual developer needs with excessive complexity, **next-enterprise** prioritizes strategic simplicity for enterprise teams. It offers a streamlined foundation with high-impact features that maximize developer productivity and accelerate time-to-market for business-critical applications. > [!NOTE] > **Blazity** is a group of Next.js architects. We help organizations architect, optimize, and deploy high-performance Next.js applications at scale. Contact us at [contact@blazity.com](https://blazity.com) if you’d like to talk about your project.\n\nMain modules: * **AWS (Amazon Web Services)** * Automated provisioning of AWS infrastructure * Scalable & secure setup using: * VPC - Isolated network infrastructure * Elastic Container Service (ECS) - Container orchestration * Elastic Container Registry (ECR) - Container image storage * Application Load Balancer - Traffic distribution * S3 + CloudFront - Static asset delivery and caching * AWS WAF - Web Application Firewall protection * Redis Cluster - Caching * CI/CD ready - Continuous integration and deployment pipeline *... more coming soon*\n\nUsage: Install with: npm install",
+    "tags": [
+      "boilerplate",
+      "chatgpt",
+      "cva",
+      "eslint",
+      "jamstack",
+      "javascript-ai",
+      "next",
+      "next-js",
+      "next-theme",
+      "nextjs"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 7470,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T13:33:50.907942+00:00"
+  },
+  {
     "name": "avansaber/seo-monster",
     "link": "https://github.com/avansaber/seo-monster",
     "installing": [
