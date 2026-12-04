@@ -1,5 +1,197 @@
 [
   {
+    "name": "iannuttall/seo",
+    "link": "https://github.com/iannuttall/seo",
+    "installing": [
+      "npm i -g seo",
+      "npm install"
+    ],
+    "description": "Problem: I built this because agents kept failing at SEO in the same few ways.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, CONTENT.md, CONTRIBUTING.md, LICENSE, PRIVACY.md, PRODUCT.md, README.md, SECURITY.md, TERMS.md, TRADEMARKS.md, apps, assets, biome.json, evals, fixtures, package.json, packages, pnpm-lock.yaml, pnpm-workspace.yaml, scripts, server.json, site-kit, skills\n\nUsage: Install with: npm install",
+    "tags": [
+      "ai-agents",
+      "cli",
+      "google-analytics",
+      "google-search-console",
+      "mcp",
+      "search-console",
+      "seo",
+      "technical-seo",
+      "typescript"
+    ],
+    "category": "marketing",
+    "language": "TypeScript",
+    "stars": 667,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T00:59:15.616108+00:00"
+  },
+  {
+    "name": "garmeeh/next-seo",
+    "link": "https://github.com/garmeeh/next-seo",
+    "installing": [
+      "npm install next-seo",
+      "yarn add next-seo",
+      "pnpm add next-seo",
+      "npm install"
+    ],
+    "description": "Problem: **Outrank** Get traffic and outrank competitors with Backlinks & SEO-optimized content while you sleep! I've been keeping a close eye on this new tool and it seems to be gaining a lot of traction and delivering great results. [Try it now!](https://outrank.so/?via=next-seo) [](https://outrank.so/?via=next-seo) **The only SEO skill your agent needs.** [Install it now](https://dub.sh/xTIubnj) [ ](https://dub.sh/xTIubnj) Want Next.js news in your inbox each week? [Subscribe to Next.js Weekly →](https://dub.sh/nextjsweekly)\n\nMain modules: ```tsx import { MerchantReturnPolicyJsonLd } from \"next-seo\"; ; ``` ```tsx ```\n\nUsage: ```bash npm install next-seo",
+    "tags": [
+      "hacktoberfest",
+      "hacktoberfest-accepted",
+      "json-ld",
+      "nextjs",
+      "react",
+      "seo",
+      "typescript"
+    ],
+    "category": "marketing",
+    "language": "TypeScript",
+    "stars": 8546,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T00:59:13.925476+00:00"
+  },
+  {
+    "name": "zubair-trabzada/geo-seo-claude",
+    "link": "https://github.com/zubair-trabzada/geo-seo-claude",
+    "installing": [
+      "git clone https://github.com/zubair-trabzada/geo-seo-claude.git",
+      "pip install -r requirements.txt"
+    ],
+    "description": "Problem: GEO-first, SEO-supported. Optimize websites for AI-powered search engines (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews) while maintaining traditional SEO foundations. AI search is eating traditional search. This tool optimizes for where traffic is going, not where it was. ---\n\nMain modules: Top-level directories and files: CLAUDE.md, CONTRIBUTING.md, LICENSE, README.md, agents, assets, docs, examples, geo, install-win.sh, install.sh, pr-draft-agent-http-checks.md, pr-draft-content-signals.md, requirements.txt, schema, scripts, skills, templates, tests, uninstall.sh, white-label\n\nUsage: ```bash curl -fsSL https://raw.githubusercontent.com/zubair-trabzada/geo-seo-claude/main/install.sh | bash ```",
+    "tags": [],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 12106,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T00:59:12.138091+00:00"
+  },
+  {
+    "name": "TheCraigHewitt/seomachine",
+    "link": "https://github.com/TheCraigHewitt/seomachine",
+    "installing": [
+      "git clone https://github.com/TheCraigHewitt/seomachine.git",
+      "pip install -r data_sources/requirements.txt"
+    ],
+    "description": "Problem: SEO Machine is built on Claude Code and provides: - **Custom Commands**: `/research`, `/write`, `/rewrite`, `/analyze-existing`, `/optimize`, `/performance-review`, `/publish-draft`, `/article`, `/priorities`, plus specialized research and landing page commands - **Specialized Agents**: Content analyzer, SEO optimization, meta element creation, internal linking, keyword mapping, editor, performance analysis, headline generator, CRO analyst, landing page optimizer - **Marketing Skills**: 26 marketing skills for copywriting, CRO, A/B testing, email sequences, pricing strategy, and more - **Advanced SEO Analysis**: Search intent detection, keyword density & clustering, content length comparison, readability scoring, SEO quality rating (0-100) - **Data Integrations**: Google Analytics 4, Google Search Console, DataForSEO for real-time performance insights - **Context-Driven**: Brand voice, style guide, SEO guidelines, and examples guide all content - **Workflow Organization**: Structured directories for topics, research, drafts, and published content\n\nMain modules: SEO Machine includes 5 specialized Python modules for comprehensive content analysis: **Search Intent Analyzer** (`search_intent_analyzer.py`): - Classifies queries into informational, navigational, transactional, or commercial intent - Analyzes SERP features and content patterns - Provides confidence scores and content alignment recommendations **Keyword Analyzer** (`keyword_analyzer.py`): - Calculates exact keyword density and distribution - Detects keyword stuffing risk with warnings - Performs topic clustering using TF-IDF and K-means - Generates distribution heatmap by section - Identifies LSI (semantically related) keywords **SEO Quality Rater** (`seo_quality_rater.py`): - Rates content against SEO best practices (0-100 score) - Category breakdowns: content, keywords, meta, structure, links, readability - Identifies critical issues, warnings, and suggestions - Determines publishing readiness **Content Length Comparator** (`content_length_comparator.py`): - Fetches and analyzes top 10-20 SERP competitor word counts - Calculates median, 75th percentile, and optimal length - Shows competitive positioning and gap to target - Provides data-driven expansion recommendations **Readability Scorer** (`readability_scorer.py`): - Flesch Reading Ease and Flesch-Kincaid Grade Level - Sentence and paragraph structure analysis - Passive voice detection and ratio calculation - Complex word identification - Transition word usage analysis - Overall readability score (0-100) All modules can be used directly in Python or through the Content Analyzer agent.\n\nUsage: 1. Clone this repository: ```bash git clone https://github.com/TheCraigHewitt/seomachine.git cd seomachine ``` > Planning to contribute? Fork this repo first, then clone your fork instead: > `git clone https://github.com/ /seomachine.git` 2. Install Python dependencies for analysis modules: ```bash pip install -r data_sources/requirements.txt ``` This installs: - Google Analytics/Search Console integrations - DataForSEO API client - NLP libraries (nltk, textstat) - Machine learning (scikit-learn) - Web scraping tools (beautifulsoup4) 3. Open in Claude Code: ```bash claude ``` 4. **Customize Context Files** (Important!): All context files are provided as templates. Fill them out with your company's information: - `context/brand-voice.md` - Define your brand voice and messaging *(see examples/castos/ for reference)* - `context/writing-examples.md` - Add 3-5 exemplary blog posts from your site - `context/features.md` - List your product/service features and benefits - `context/internal-links-map.md` - Map your key pages for internal linking - `context/style-guide.md` - Fill in your style preferences - `context/target-keywords.md` - Add your keyword research and topic clusters - `context/competitor-analysis.md` - Add competitor analysis and insights - `context/seo-guidelines.md` - Review and adjust SEO requirements **Quick Start**: Check out `examples/castos/` to see a complete real-world example of all context files filled out for a podcast hosting SaaS company.",
+    "tags": [],
+    "category": "coding",
+    "language": "Python",
+    "stars": 7661,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T00:59:10.437336+00:00"
+  },
+  {
+    "name": "every-app/open-seo",
+    "link": "https://github.com/every-app/open-seo",
+    "installing": [
+      "npm install -g everyapp",
+      "npm install"
+    ],
+    "description": "Problem: - Best in class MCP and AI Skills. - Modern, simple UI. - Focused workflows instead of a bloated, complex SEO suite. - No subscriptions. - Bring your own DataForSEO API key and pay only for what you use. - Fork and vibe code your own custom tool.\n\nMain modules: Top-level directories and files: AGENTS.md, LICENSE, README.md, SECURITY.md, cloudflare.config.ts, components.json, compose.yaml, deploy, docs, drizzle, everyapp.config.ts, knip.jsonc, package.json, patches, plugins, pnpm-lock.yaml, pnpm-workspace.yaml, retroactive-contributions.md, scripts, server.json, specs, src, tests, tsconfig.json, tsconfig.report-widgets.json\n\nUsage: Install with: npm install",
+    "tags": [
+      "backlink-analysis",
+      "google-search-console-mcp",
+      "keyword-research",
+      "mcp",
+      "seo",
+      "seo-agent",
+      "seo-audit",
+      "seo-automation",
+      "seo-skills",
+      "seo-tools"
+    ],
+    "category": "marketing",
+    "language": "TypeScript",
+    "stars": 29568,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T00:59:08.707284+00:00"
+  },
+  {
+    "name": "AgriciDaniel/claude-seo",
+    "link": "https://github.com/AgriciDaniel/claude-seo",
+    "installing": [
+      "git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: Claude SEO Free, open-source SEO audits inside Claude Code . Rank higher in Google and get cited by AI search. Install · Demo · Results · Team · Commands · Pricing · FAQ **Claude SEO is a free SEO plugin for Claude Code.** Give it any website and it runs a full SEO audit in 10 to 15 minutes, then hands you a clear action plan, sorted by what matters most. It checks everything a good SEO consultant would: - **Technical SEO.** Crawlability, indexing, sitemaps, robots.txt, redirects, page speed and Core Web Vitals. - **Content quality.** E-E-A-T (experience, expertise, authority and trust), thin pages and topic coverage. - **Structured data.** Finds, validates and writes Schema.org markup for rich results. - **AI search (GEO).** How likely Google AI Overviews, AI Mode, ChatGPT, Perplexity and Gemini are to cite your pages. - **Local and e-commerce SEO.** Google Business Profile, reviews, map pack, product pages and international sites. Claude SEO is built from 29 sub-skills and 20 specialist agents, and up to 18 agents work on your site at the same time. Every recommendation explains why it matters and how you will know it worked.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CITATION.cff, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, CONTRIBUTORS.md, LICENSE, PRIVACY.md, README.md, SECURITY.md, agents, assets, data, docs, extensions, hooks, install.ps1, install.sh, pyproject.toml, requirements.txt, schema, screenshots, scripts, skills\n\nUsage: You need [Claude Code](https://claude.com/product/claude-code) 1.0.33 or newer. Run these three commands inside it: ```bash /plugin marketplace add AgriciDaniel/claude-seo /plugin install claude-seo@agricidaniel-claude-seo /seo setup ``` `/seo setup` prepares everything Claude SEO needs (its own Python environment and a headless browser) without touching the rest of your system. Run `/seo doctor` any time to check it. Manual install: macOS and Linux ```bash git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git bash claude-seo/install.sh ``` The clone is there so you can read `install.sh` first. The script does not install from that clone: it downloads the release tag pinned inside it and installs those files. Set `CLAUDE_SEO_TAG` to install another tag or branch. Download, review, then run (curl): ```bash curl -fsSL https://raw.githubusercontent.com/AgriciDaniel/claude-seo/v2.7.1/install.sh > install.sh cat install.sh # review before running bash install.sh rm install.sh ``` Manual install: Windows (PowerShell) ```powershell git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git powershell -ExecutionPolicy Bypass -File claude-seo\\install.ps1 ``` > **Why `git clone` instead of `irm | iex`?** Claude Code's own security guardrails flag `irm ... | iex` as a supply chain risk: downloading and executing remote code without verification. The `git clone` approach lets you inspect `claude-seo\\install.ps1` before running it. > **Free, and complete on its own.** Claude SEO is MIT licensed. Everything in this README is in the free version. > > **Want the whole team, not just SEO?** [AI Marketing Hub Pro](https://www.skool.com/ai-marketing-hub-pro) members get **Home**: your entire AI marketing team. Clients, checklists, a team of AI agents you start and wat",
+    "tags": [
+      "ai",
+      "ai-seo",
+      "claude-code",
+      "claude-code-skill",
+      "marketing-automation",
+      "open-source",
+      "seo"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 34503,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T00:59:06.961173+00:00"
+  },
+  {
+    "name": "figma/sds",
+    "link": "https://github.com/figma/sds",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Simple Design System (SDS) is a base design system that shows how Figma’s Variables, Styles, Components, and Code Connect can be used alongside a React codebase to form a complete picture of a responsive web design system.\n\nMain modules: Top-level directories and files: LICENSE, README.md, figma.config.json, index.html, package-lock.json, package.json, scripts, src, tsconfig.json, vite.config.ts\n\nUsage: Install with: npm install",
+    "tags": [],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 879,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T00:59:05.410950+00:00"
+  },
+  {
+    "name": "dagger/dagger",
+    "link": "https://github.com/dagger/dagger",
+    "installing": [
+      "brew install dagger/tap/dagger",
+      "go mod download"
+    ],
+    "description": "Problem: Dagger makes your software delivery *programmable*, *local-first*, *repeatable* and *observable*. **Programmable**. Shell scripts and proprietary YAML are no longer acceptable for automating software delivery. Dagger provides: a complete execution engine and system API; SDKs for 8 languages; an interactive REPL; a rich ecosystem of reusable modules; and more. **Local-first**. Once you automate a task with Dagger, it will reliably run on any supported system: your laptop, AI sandbox, CI server, or dedicated cloud infrastructure. The only dependency is a container runtime like Docker. **Repeatable**. Tools run in containers, orchestrated by sandboxed functions. Host dependencies are explicit and strictly typed. Intermediate artifacts are built just-in-time. Every operation is incremental by default, with advanced cache control. Whether it's a test report, a build or a deployment, Dagger gives you an output you can trust. **Observable**. Every operation emits a full OpenTelemetry trace, enriched by granular logs and metrics. Visualize the trace in directly in the terminal, or in a web view. Debug complex workflows immediately instead of guessing what went wrong from a wall of text logs.\n\nMain modules: **System API**. A cross-language API for orchestrating containers, filesystems, secrets, git repositories, network tunnels, and more. Every operation is typed and composable. **SDKs in 8 languages**. Native SDKs for Go, Python, TypeScript, PHP, Java, .NET, Elixir and Rust. Each SDK is generated from the API schema, so you get idiomatic code with full type safety and editor support. **Typed artifacts**. Define custom object types with encapsulated state and functions. Types are content-addressed and can be passed across SDK language boundaries and module boundaries without serialization. **Incremental execution**. Every operation is keyed by its inputs. Change one file and only the affected operations re-run. Caching is content-addressed and works automatically across local runs and CI. **Runs anywhere**. The only requirement is a Linux container runtime. Runs natively on Linux, or via Docker Desktop and similar products on macOS and Windows. Local and CI behavior are identical. **Built-in tracing**. Every operation emits OpenTelemetry spans. The CLI includes a live TUI; traces can also be exported to Jaeger, Honeycomb, or any OTel-compatible backend.\n\nUsage: - [Documentation](https://docs.dagger.io) - [Quickstart](https://docs.dagger.io/quickstart)",
+    "tags": [
+      "agents",
+      "caching",
+      "ci-cd",
+      "containers",
+      "continuous-deployment",
+      "continuous-integration",
+      "devops",
+      "docker",
+      "graphql",
+      "workflows"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 16674,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T00:59:01.585122+00:00"
+  },
+  {
     "name": "graphql/graphiql",
     "link": "https://github.com/graphql/graphiql",
     "installing": [
