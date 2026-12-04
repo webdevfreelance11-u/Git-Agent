@@ -271,22 +271,27 @@
     "https://github.com/zhuyansen/new-term-radar",
     "https://github.com/stevenvachon/broken-link-checker",
     "https://github.com/tsingyuai/growth-lab",
-    "https://github.com/karust/openserp"
+    "https://github.com/karust/openserp",
+    "https://github.com/google-research/harness2",
+    "https://github.com/google-research/paper-orchestra",
+    "https://github.com/google-research/arxiv-latex-cleaner",
+    "https://github.com/google-research/text-to-text-transfer-transformer",
+    "https://github.com/google-research/scenic",
+    "https://github.com/google-research/tabfm",
+    "https://github.com/google-research/rrsi"
   ],
-  "last_run": "2026-12-04T13:34:10.811385+00:00",
-  "last_run_id": "run-53fe9aebb62c",
+  "last_run": "2026-12-04T21:53:27.438835+00:00",
+  "last_run_id": "run-47a89f109501",
   "last_counts": {
-    "saved": 8,
-    "skipped": 269,
-    "failed": 49,
-    "run": 8,
-    "day": 8,
+    "saved": 7,
+    "skipped": 276,
+    "failed": 53,
+    "run": 7,
+    "day": 7,
     "per_category": {
-      "design": 1,
-      "coding": 2,
-      "marketing": 4,
-      "ai": 1
+      "coding": 4,
+      "ai": 3
     }
   },
-  "runs": 34
+  "runs": 35
 }

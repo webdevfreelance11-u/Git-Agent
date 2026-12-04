@@ -1,5 +1,157 @@
 [
   {
+    "name": "google-research/rrsi",
+    "link": "https://github.com/google-research/rrsi",
+    "installing": [
+      "git clone https://github.com/google-research/rrsi.git && cd rrsi",
+      "pip install -e \".[dev]\"            # the search core (Python 3.10 or newer)",
+      "git clone https://github.com/harveyai/harvey-labs.git && (cd harvey-labs && git checkout 1da4750 && uv sync)",
+      "git clone https://github.com/AGI4Engineering/EngDesign.git",
+      "pip install ."
+    ],
+    "description": "Problem: An LLM agent's capability is largely set by its harness: the prompts, control flow, tools, memory and context management around a frozen model. Evolving the harness against a fixed evolve set is effective but overfits: the harness memorizes the training tasks, and large in-distribution gains shrink or vanish out of distribution. RRSI keeps the harness edit space open and regularizes the search trajectory through it instead. On the proposal side, an annealed budget caps how many independent edits one candidate may bundle, the proposer is conditioned on the full edit history so a falsified hypothesis is not redrawn, and a stalled run is redirected toward components it has never exercised. On the selection side, a critic screens every candidate for suite-specific logic before it is evaluated, a noise-adjusted floor blocks gains within evaluation variance, a cost rule requires added inference tokens to be paid for by measured gain, and components that stop helping are pruned.\n\nMain modules: * **Open edit space, regularized search.** Prompts, control flow, configuration, context management, tools, skills, memory and sub-agents may all be modified; the constraints act on how the search moves, not on what the harness may contain. * **One method, three instances.** The same loop drives a terminal agent (Terminal-Bench 2.1), a document-work agent (Harvey LAB) and an engineering-design agent (EngDesign); each instance is a `Domain` adapter plus its starting harness. * **Candidates in git worktrees.** Every candidate harness is drafted, screened and evaluated in its own worktree on a branch off `evolve/ `; accepting one fast-forwards the branch, so the incumbent is always a commit. * **Evidence you can audit.** The edit history records, per edit, the component, the hypothesis, the measured score and cost change and the verdict; the prompts the proposer, analyst and critic receive are plain files in `domains/ /`.\n\nUsage: ```bash git clone https://github.com/google-research/rrsi.git && cd rrsi pip install -e \".[dev]\" # the search core (Python 3.10 or newer) python3 -m pytest tests ``` The benchmark runners live in their own environments: harbor for the coding instance (`domains/coding/.venv`), and a Python 3.11 environment with `pip install -e \".[agentic]\"` for the workspace and engineering instances (`RRSI_AGENT_PYTHON`).",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1860,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T21:53:25.834629+00:00"
+  },
+  {
+    "name": "google-research/tabfm",
+    "link": "https://github.com/google-research/tabfm",
+    "installing": [
+      "git clone https://github.com/google-research/tabfm.git",
+      "pip install -e \".[jax]\"",
+      "pip install -e \".[jax,cuda]\"",
+      "pip install -e \".[pytorch]\"",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: TabFM (Tabular Foundation Model) is a pretrained tabular foundation model developed by Google Research for tabular data regression and classification.\n\nMain modules: X_train = pd.DataFrame({ \"age\": [25.0, 45.0, 35.0, 50.0], \"job\": [\"engineer\", \"manager\", \"engineer\", \"manager\"], \"income\": [80000, 120000, 90000, 130000] }) y_train = np.array([\"low_risk\", \"high_risk\", \"low_risk\", \"high_risk\"]) X_test = pd.DataFrame({ \"age\": [30.0, 48.0], \"job\": [\"engineer\", \"manager\"], \"income\": [85000, 125000] })\n\nUsage: To install TabFM, clone the repository and install it locally with the backend of your choice: **JAX (CPU):** ```bash git clone https://github.com/google-research/tabfm.git cd tabfm pip install -e \".[jax]\" ``` **JAX (GPU):** ```bash git clone https://github.com/google-research/tabfm.git cd tabfm pip install -e \".[jax,cuda]\" ``` **PyTorch (CPU/GPU):** ```bash git clone https://github.com/google-research/tabfm.git cd tabfm pip install -e \".[pytorch]\" ``` *Note: For PyTorch with GPU support, ensure you have the appropriate PyTorch version installed for your CUDA version before installing TabFM.*",
+    "tags": [],
+    "category": "coding",
+    "language": "Python",
+    "stars": 2869,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T21:53:24.259982+00:00"
+  },
+  {
+    "name": "google-research/scenic",
+    "link": "https://github.com/google-research/scenic",
+    "installing": [
+      "git clone https://github.com/google-research/scenic.git",
+      "pip install ."
+    ],
+    "description": "Problem: Scenic: A Jax Library for Computer Vision Research and Beyond\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, images, pylintrc, scenic, setup.py\n\nUsage: * See `projects/baselines/README.md` for a walk-through baseline models and instructions on how to run the code. * If you would like to contribute to *Scenic*, please check out the [Philisophy](#philosophy), [Code structure](#code_structure) and [Contributing](CONTRIBUTING.md) sections. Should your contribution be a part of the shared libraries, please send us a pull request!",
+    "tags": [
+      "attention",
+      "computer-vision",
+      "deep-learning",
+      "jax",
+      "research",
+      "transformers",
+      "vision-transformer"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 3852,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T21:53:21.090802+00:00"
+  },
+  {
+    "name": "google-research/text-to-text-transfer-transformer",
+    "link": "https://github.com/google-research/text-to-text-transfer-transformer",
+    "installing": [
+      "pip install tfds-nightly[c4]",
+      "pip install t5[gcp]",
+      "pip install ."
+    ],
+    "description": "Problem: Code for the paper \"Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer\"\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, notebooks, pytest.ini, released_checkpoints.md, setup.py, t5\n\nUsage: The easiest way to try out T5 is with a free TPU in our [Colab Tutorial](https://colab.research.google.com/github/google-research/text-to-text-transfer-transformer/blob/main/notebooks/t5-trivia.ipynb). Below we provide examples for how to pre-train, fine-tune, evaluate, and decode from a model from the command-line with our codebase. You can use these instructions to reproduce our results, fine-tune one of our released checkpoints with your own data and/or hyperparameters, or pre-train a model from scratch.",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 6567,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T21:53:19.395763+00:00"
+  },
+  {
+    "name": "google-research/arxiv-latex-cleaner",
+    "link": "https://github.com/google-research/arxiv-latex-cleaner",
+    "installing": [
+      "pip install arxiv-latex-cleaner",
+      "brew install arxiv_latex_cleaner",
+      "git clone https://github.com/google-research/arxiv-latex-cleaner",
+      "pip install .",
+      "pip install -r requirements.txt absl-py",
+      "pip install -r requirements.txt"
+    ],
+    "description": "Problem: arXiv LaTeX Cleaner: Easily clean the LaTeX code of your paper to submit to arXiv\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, MANIFEST.in, README.md, __init__.py, arxiv_latex_cleaner, cleaner_config.yaml, requirements.txt, setup.py, test_data\n\nUsage: ```bash arxiv_latex_cleaner /path/to/latex --resize_images --im_size 500 --images_allowlist='{\"images/im.png\":2000}' ``` Or pass a YAML configuration file (see [cleaner_config.yaml](cleaner_config.yaml)): ```bash arxiv_latex_cleaner /path/to/latex --config cleaner_config.yaml ``` Options explicitly set in the YAML file (for example, `keep_bib: true`, `verbose: true`, or `im_size: 800`) are retained unless the corresponding command-line option is supplied. CLI values take precedence when provided; list options add CLI entries before YAML entries, and image allowlist mappings are merged. Without a config file, the normal CLI defaults apply.",
+    "tags": [
+      "arxiv",
+      "latex"
+    ],
+    "category": "coding",
+    "language": "Python",
+    "stars": 7179,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T21:53:17.693621+00:00"
+  },
+  {
+    "name": "google-research/paper-orchestra",
+    "link": "https://github.com/google-research/paper-orchestra",
+    "installing": [
+      "pip install -r requirements.txt"
+    ],
+    "description": "Problem: PaperOrchestra is a multi-agent framework for automated AI research paper writing.\n\nMain modules: - **Multi-Agent Pipeline**: Orchestrates specialized agents (Outline, Literature Review, Section Writing, Content Refinement, Plotting) for end-to-end paper generation. - **Comprehensive Literature Synthesis**: Automatically searches, prioritizes, and integrates relevant literature into the manuscript. - **Visuals Generation**: Generates plots and supports the inclusion of conceptual diagrams. - **LaTeX Automation**: Produces submission-ready LaTeX manuscripts adhering to target conference templates.\n\nUsage: 1. **Environment Setup**: The project relies on a Conda environment named `paper_orchestra`. You can set up a similar environment with Python 3.11 and install the required dependencies. ```bash conda create -n paper_orchestra python=3.11 conda activate paper_orchestra pip install -r requirements.txt ``` 2. **Environment Variables**: Create a `.env` file in the root of the project and add your API keys: ```env # Add keys if you have them, otherwise leave them empty # You need to specify related keys if you want to use the model # For example, if you want to use Gemini models, you need to specify either VERTEX_AI_PROJECT and VERTEX_AI_LOCATION, or GEMINI_API_KEY # If you want to use OpenAI models, you need to specify OPENAI_API_KEY SEMANTIC_SCHOLAR_API_KEY=your_semantic_scholar_api_key OPENAI_API_KEY=your_openai_api_key VERTEX_AI_PROJECT=your_vertex_ai_project VERTEX_AI_LOCATION=your_vertex_ai_location GEMINI_API_KEY=your_gemini_api_key # if you want to run demo and send emails to yourself at the end, set these 2 fields as well SMTP_EMAIL=your_email SMTP_PASSWORD=your_password ```",
+    "tags": [
+      "ai-research-assistant",
+      "multi-agent-systems"
+    ],
+    "category": "coding",
+    "language": "Python",
+    "stars": 7270,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T21:53:15.810988+00:00"
+  },
+  {
+    "name": "google-research/harness2",
+    "link": "https://github.com/google-research/harness2",
+    "installing": [
+      "uv pip install -e '.[render]'",
+      "pip install ."
+    ],
+    "description": "Problem: Recursive Agent Harnessing for an Open World A **harness** is the system around a model that enables it to act as an agent: prompts, tools, memory, skills, orchestration, and more. **Harnessing** is the process of optimizing that system. Harness² is a plug-and-play framework for **recursive agent harnessing** in an open world, where agents encounter tasks unseen during harness design. It connects two levels of recursion while keeping model weights fixed: * **Task-level recursion** refines the execution harness for the current task through a contrastive **Propose–Probe–Compose** step: propose edits, probe their effects on the same task, and compose a refined harness from behavioral contrasts between executions, without ground-truth feedback. * **Harnessing-level recursion** updates a persistent *improvement harness* with adopted harnesses and evidence-supported lessons from each task to guide future refinement. Across three professional benchmarks and four model–harness configurations, a single Harness² step improves GLM-5 and Gemini 3.5 Flash over their base harnesses, with gains of up to 11.5 points on WorkBuddy-Bench, 4.5 points on JobBench, and 11.8 percentage points on LAB's partial pass rate. Increasing the task-level recursion budget brings further gains. The release supports **parallel and sequential recursion**, **OpenCode and Codex executors**, and **JobBench, LAB, and WorkBuddy-Bench**.\n\nMain modules: Harness² exposes eight editable components around the model: **system prompt, guardrails, memory, tool guidance, subagents, skills, scripts, and plugins**. They control context construction, the tool interface, delegation, and behavior inside the tool loop.\n\nUsage: Use **Linux, Python 3.12, and [uv](https://docs.astral.sh/uv/getting-started/installation/)**. From the repository root: ```bash uv venv --python 3.12 .venv source .venv/bin/activate uv pip install -e '.[render]' harness2-demo --output runs/demo --k 2 ``` The local demo runs both recursion modes with deterministic editors and real Python executions. It requires no model credentials. For model-backed benchmarks, install **Node.js 20+, the Google Cloud CLI**, and the [benchmark dependencies](docs/SETUP.md#requirements). LAB needs Pandoc and Poppler; WorkBuddy-Bench needs Docker. Then configure your models: ```bash cp .env.example .env",
+    "tags": [],
+    "category": "coding",
+    "language": "Python",
+    "stars": 27015,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T21:53:14.055325+00:00"
+  },
+  {
     "name": "karust/openserp",
     "link": "https://github.com/karust/openserp",
     "installing": [
