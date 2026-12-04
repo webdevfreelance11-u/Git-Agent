@@ -1,5 +1,205 @@
 [
   {
+    "name": "avansaber/seo-monster",
+    "link": "https://github.com/avansaber/seo-monster",
+    "installing": [
+      "git clone https://github.com/avansaber/seo-monster",
+      "uv sync --locked --extra dev",
+      "pip install ."
+    ],
+    "description": "Problem: Don't learn another SEO dashboard. Just ask. The open-source SEO analyst that lives inside the AI assistant you already use — working from your own Search Console, Analytics, and PageSpeed data, on your machine. &nbsp; &nbsp; --- You don't open a new tool — you just ask, in plain English, inside **Claude** (or Cursor / Cline / Codex): > **You** &nbsp; *\"What should I write about next?\"* > > **🦖 SEOMonster** &nbsp; Pulls your Search Console and surfaces three topics you're *almost* ranking for — positions 8–20 with real demand — ranked by opportunity. Say the word and it drafts the brief. | You ask … | … SEOMonster does | | :-- | :-- | | *\"What should I write about next?\"* | Surfaces near-ranking topics from **your own** Search Console demand | | *\"Is this page ready to publish?\"* | Runs the technical-SEO + structured-data checks before you ship | | *\"Get this indexed.\"* | Nudges Google (Indexing API) and Bing / Yandex (IndexNow) | | *\"Did my change actually move rankings?\"* | Before/after attribution vs a matched control group — with a confidence interval, not a guess | | *\"Is ChatGPT recommending us, or our competitors?\"* | Tracks your brand's **share of voice** across the AI answer engines | **70 tools** across Search Console, GA4, PageSpeed, Cloudflare, AI-citation tracking, keyword discovery, and technical SEO — every one returning the same JSON result envelope, every one driven by your own credentials. No new dashboard to learn; you chat with the assistant you already use. > [!NOTE] > Published on PyPI as **`seo-monster`** (so the command is `uvx seo-monster`). The import package is `seo_mcp`; `seo-mcp` is a dev/local alias. The package ships **zero secrets** — every credential is resolved at runtime from your own environment or config file. - **Your data, your mac\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, DESIGN.md, LICENSE, PART1_VALIDATION.md, PRIVACY.md, README.md, assets, companion, llms-install.md, manifest.json, pyproject.toml, scripts, server.json, src, tests, uv.lock\n\nUsage: > [!TIP] > Fastest path: the **one-click install** buttons above. Or add it to any MCP client by hand: ```json { \"mcpServers\": { \"seomonster\": { \"command\": \"uvx\", \"args\": [\"seo-monster\"] } } } ``` Run the one-time Google sign-in once — `uvx --from seo-monster seo-monster auth` — then ask your assistant to call **`system_status`** to confirm what's connected. Full per-client setup and credentials are in [Install](#install) and [Auth](#auth).",
+    "tags": [
+      "ai",
+      "anthropic",
+      "claude",
+      "cloudflare",
+      "core-web-vitals",
+      "crux",
+      "ga4",
+      "indexnow",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 480,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T04:20:52.475696+00:00"
+  },
+  {
+    "name": "TahaHachana/OpenSEO",
+    "link": "https://github.com/TahaHachana/OpenSEO",
+    "installing": [
+      "cargo build"
+    ],
+    "description": "Problem: OpenSEO Checks a single web page for common technical and on-page SEO problems. A desktop app and command-line tool for Linux, Windows and macOS that runs on your computer.\n\nMain modules: Top-level directories and files: Cargo.lock, Cargo.toml, LICENSE-APACHE, LICENSE-MIT, PLAN.md, README.md, app, crates, docs\n\nUsage: Download the installer for your system from the [Releases page](https://github.com/TahaHachana/OpenSEO/releases): | System | File | |---|---| | Linux | `.AppImage` (any distribution), `.deb` (Debian, Ubuntu), `.rpm` (Fedora, openSUSE) | | Windows 10/11 | `.msi` or `_x64-setup.exe` | | macOS 10.15+ | `.dmg` (universal: Apple Silicon and Intel) | The builds are not code-signed, so your system will warn you the first time: - **macOS**: if the app \"is damaged\" or \"can't be opened\", run `xattr -cr /Applications/OpenSEO.app`, or right-click the app and choose **Open**. - **Windows**: if SmartScreen warns, choose **More info → Run anyway**. - **AppImage**: make it executable first (`chmod +x OpenSEO_*.AppImage`).",
+    "tags": [
+      "rust",
+      "seo",
+      "seo-tool",
+      "tauri"
+    ],
+    "category": "coding",
+    "language": "Rust",
+    "stars": 350,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T04:20:51.166926+00:00"
+  },
+  {
+    "name": "harlan-zw/nuxt-seo",
+    "link": "https://github.com/harlan-zw/nuxt-seo",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: @nuxtjs/seo [![npm version][npm-version-src]][npm-version-href] [![npm downloads][npm-downloads-src]][npm-downloads-href] [![License][license-src]][license-href] [![Nuxt][nuxt-src]][nuxt-href] [![Skill repository on skilld.dev][skilld-src]][skilld-href] Nuxt SEO installs and configures nine SEO modules for Nuxt. Use the bundle, or install each module separately. Made possible by my Sponsor Program 💖 Follow me @harlan_zw 🐦 • Join Discord for help\n\nMain modules: - 🤖 **[Robots](https://github.com/nuxt-modules/robots):** Generate `robots.txt`, robots meta tags, and `X-Robots-Tag` headers. - 📄 **[Sitemap](https://github.com/nuxt-modules/sitemap):** Generate sitemaps from routes and data sources, with i18n support. - 🔎 **[Schema.org](https://github.com/harlan-zw/nuxt-schema-org):** Add JSON-LD structured data to your pages. - 🖼️ **[OG Image](https://github.com/nuxt-modules/og-image):** Generate Open Graph images from Vue components. - △ **[SEO Utils](https://github.com/harlan-zw/nuxt-seo-utils):** Manage titles, meta tags, canonical URLs, breadcrumbs, favicons, and social share links. - ✅ **[Link Checker](https://github.com/harlan-zw/nuxt-link-checker):** Find broken links during development and builds. - 🔧 **[Site Config](https://github.com/harlan-zw/nuxt-site-config):** Share site URLs, names, and locales across modules. - 🧠 **[AI Ready](https://github.com/harlan-zw/nuxt-ai-ready):** Provide `llms.txt` and Markdown versions of your pages. - 🛡️ **[Skew Protection](https://github.com/harlan-zw/nuxt-skew-protection):** Keep previous build assets available after deployment.\n\nUsage: Nuxt SEO v6 requires Nuxt `^4.6.1 || ^5.0.0` and Node `^22.22.3 || ^24.15.0 || >=26.0.0`. Nuxt 3 projects stay on Nuxt SEO v5. If you use v5, read the [migration guide](https://nuxtseo.com/docs/nuxt-seo/migration-guide/v5-to-v6). From your Nuxt project, install all nine modules: ```bash npx nuxt module add seo ``` Or install individual modules: ```bash npx nuxt module add sitemap robots ``` Site Config installs automatically with any SEO module. The bundle checks module versions at build time and configuration during development. It uses polling for Skew Protection and disables its version cookie. Your module options take precedence. > [!TIP] > Using an AI agent? Get the @nuxtjs/seo Skill on [skilld.dev/gh/harlan-zw/nuxt-seo](https://skilld.dev/gh/harlan-zw/nuxt-seo).",
+    "tags": [],
+    "category": "marketing",
+    "language": "TypeScript",
+    "stars": 1463,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T04:20:46.832535+00:00"
+  },
+  {
+    "name": "leopard627/fire-your-seo-agency",
+    "link": "https://github.com/leopard627/fire-your-seo-agency",
+    "installing": [],
+    "description": "Problem: Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 'AI 검색 최적화' 대행, AI 에이전트가 대체합니다\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.ko.md, README.md, SKILL.md, assets, references, tests, tools\n\nUsage: As a plugin (recommended — one command, easy updates): ``` /plugin marketplace add leopard627/fire-your-seo-agency /plugin install fire-your-seo-agency@fire-your-seo-agency ``` Or via git clone: ```bash",
+    "tags": [
+      "aeo",
+      "ai-search",
+      "claude-code",
+      "claude-skills",
+      "geo",
+      "llmo",
+      "llms-txt",
+      "naver",
+      "seo"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 1027,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T04:20:45.300560+00:00"
+  },
+  {
+    "name": "Bhanunamikaze/Agentic-SEO-Skill",
+    "link": "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
+    "installing": [
+      "git clone https://github.com/Bhanunamikaze/Agentic-SEO-Skill.git",
+      "pip install requests beautifulsoup4",
+      "pip install playwright && playwright install chromium",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.\n\nMain modules: | Sub-Skill | Description | |-----------|-------------| | [seo audit](resources/skills/seo-audit.md) | Full website audit with evidence-backed scoring | | [seo article](resources/skills/seo-article.md) | Article data extraction & LLM-driven content optimization | | [seo page](resources/skills/seo-page.md) | Deep single-page analysis | | [seo technical](resources/skills/seo-technical.md) | Crawlability, indexability, security, Core Web Vitals, AI crawlers | | [seo content](resources/skills/seo-content.md) | Content quality & E-E-A-T assessment (Sept 2025 QRG) | | [seo schema](resources/skills/seo-schema.md) | Schema.org detection, validation & JSON-LD generation | | [seo sitemap](resources/skills/seo-sitemap.md) | XML sitemap analysis & generation | | [seo images](resources/skills/seo-images.md) | Image optimization audit (alt text, formats, lazy loading, CLS) | | [seo geo](resources/skills/seo-geo.md) | Generative Engine Optimization — AI Overviews, ChatGPT, Perplexity | | [seo aeo](resources/skills/seo-aeo.md) | Answer Engine Optimization — Featured Snippets, PAA, Knowledge Panel | | [seo links](resources/skills/seo-links.md) | Link profile analysis — internal links, backlinks, anchor text, orphan pages | | [seo programmatic](resources/skills/seo-programmatic.md) | Programmatic SEO safeguards & quality gates | | [seo competitors](resources/skills/seo-competitor-pages.md) | Comparison & alternatives page generation | | [seo hreflang](resources/skills/seo-hreflang.md) | International SEO / hreflang validation | | [seo plan](resources/skills/seo-plan.md) | Strategic SEO planning with topical clusters & industry templates | | [seo github](resources/skills/seo-github.md) | GitHub repository SEO: metadata/topics, README quality, community profile, query benchmarking, traffic\n\nUsage: All `--online` commands below download the latest release package from GitHub automatically. With no `--target`, `--online` installs to every supported IDE.",
+    "tags": [
+      "ai-skill",
+      "ai-skills",
+      "antigravity-ai",
+      "antigravity-skills",
+      "antigravity-tools",
+      "claude-skill",
+      "claude-skills",
+      "codex-skill",
+      "codex-skills",
+      "seo"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 1110,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T04:20:43.857105+00:00"
+  },
+  {
+    "name": "AgriciDaniel/chatgpt-seo",
+    "link": "https://github.com/AgriciDaniel/chatgpt-seo",
+    "installing": [],
+    "description": "Problem: **Choose your path:** [Inspect a page](#quest-01-inspect-a-page) · [Plan a brief](#quest-02-brief-a-writer) · [Decode an export](#quest-03-read-a-search-console-export) New here? [Install SEO-pro first](#quick-start). Open a quest, copy its prompt, and bring your evidence to ChatGPT.\n\nMain modules: Top-level directories and files: AGENTS.md, CONTRIBUTING.md, LICENSE, NOTICE.md, README.md, SUPPORT.md, assets, docs, downloads, plugins, rollout, tests, tools\n\nUsage: 1. [Download SEO-pro 0.2.16](downloads/ai-marketing-hub-seo-0.2.16.zip), then choose **View raw** on GitHub's file page. Use this plugin ZIP, not GitHub's source-code ZIP. 2. In ChatGPT, open **Plugins**, choose **Add**, then **Upload plugin archive**. Upload the ZIP and choose **Add plugin**. 3. Open the plugin's settings and choose **Install plugin**. 4. Choose **Try in chat**, or start a new chat with **SEO-pro** selected. 5. Paste a public page URL or attach a draft/export, then ask one of the questions below. The upload option and available tools depend on your ChatGPT account and workspace. If the option is unavailable, see [installation help](docs/INSTALL.md). Downloading this repository does not install the plugin. No separate SEO account, API key, or Google connection is required.",
+    "tags": [
+      "agent-skills",
+      "ai-search",
+      "chatgpt",
+      "chatgpt-plugin",
+      "content-briefs",
+      "content-strategy",
+      "ecommerce-seo",
+      "generative-engine-optimization",
+      "google-search-console",
+      "international-seo"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 960,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T04:20:42.543763+00:00"
+  },
+  {
+    "name": "AgriciDaniel/jev-seo",
+    "link": "https://github.com/AgriciDaniel/jev-seo",
+    "installing": [
+      "git clone https://github.com/AgriciDaniel/jev-seo.git",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: | What you get | Why it matters | | --- | --- | | A live crawl, not a template | robots.txt, sitemaps, redirects, broken links, canonicals, structured data and JavaScript-only pages, checked on the real site in about a minute. | | Meaning, judged by Jev | Page type, search intent, importance, helpfulness, specificity, trust, citability, title and meta fit, and pages competing for the same searches, each a typed answer with its probabilities kept. | | Ranked, explained fixes | Every action has an ID, priority, impact, effort, evidence, a fix and an official source. Heuristics are labelled as heuristics. | | Honest numbers | Missing data stays missing. Scores rank work; they never predict rankings or traffic. The written summary is checked against the audit before it renders. | | Three formats, one source | PDF for the client, XLSX to track the work, Markdown for GitHub and Obsidian, all from one `audit.json`. | **Start here:** [Example report](examples/claude-seo.md/) · [Skill workflow](SKILL.md) · [How Jev is asked](references/judgments.md) · [How far to trust it](references/evaluation.md) · [Method and formulas](references/method.md)\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.md, SECURITY.md, SKILL.md, bin, docs, examples, jevseo, pyproject.toml, references, requirements.txt, tests\n\nUsage: Install with: pip install -r requirements.txt; pip install .",
+    "tags": [],
+    "category": "coding",
+    "language": "Python",
+    "stars": 1094,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T04:20:41.155951+00:00"
+  },
+  {
+    "name": "umutxyp/Seo-Promt-Master",
+    "link": "https://github.com/umutxyp/Seo-Promt-Master",
+    "installing": [
+      "git clone https://github.com/umutxyp/Seo-Promt-Master.git",
+      "npm install"
+    ],
+    "description": "Problem: Most SEO checklists are shallow, generic, or quietly out of date. This one is: - **Current** (reviewed November 2026; Google's update timeline tracked through the November 2026 core update — see [What's new](#-whats-new)). It is explicit about what changed: INP replaced FID in March 2024; FAQ rich results are gone (May 2026); `HowTo` rich results are gone; `rel=next/prev` has been unused by Google since 2019; Google doesn't support IndexNow but Bing and Yandex do; Bing still obeys `Crawl-delay`; `llms.txt` is not a ranking or citation lever. Advice that repeats the old version is out of date, and the knowledge base says so. - **Not Google-only.** Google is the reference engine, but Bing's index sits behind DuckDuckGo, Yahoo and Copilot, and Applebot sits behind Siri and Safari's suggestions. [`docs/18`](docs/18-other-search-engines.md) covers where the engines differ, and the auditor checks all of them. - **Cited.** Every claim links to official documentation. If something isn't in `docs/`, the agent is told to say \"not covered by the knowledge base\" rather than recall it from training data. - **Executable and tested.** An agent can run it against your code *and* your server. The tools are themselves tested against a healthy and a deliberately broken fixture site on every push. - **Honest about its limits.** It separates ranking factors from hygiene, logs deliberate skips, and names what it can't measure. ---\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, CONTRIBUTING.md, GEMINI.md, GUIDE.md, GUIDE.tr.md, LICENSE, README.md, SECURITY.md, START.md, VERSION, checklists, docs, examples, install.sh, package.json, prompt-library, prompts, templates, tests, tools, verticals\n\nUsage: | You want… | Do this | Time | |---|---|---| | **A score and a findings list for a live site** | `npx github:umutxyp/Seo-Promt-Master --url https://your-site.com --md seo-report.md` | 1 min | | **An agent to audit *and fix* your codebase** | `bash /path/to/Seo-Promt-Master/install.sh` inside your project, then tell your agent *\"run the SEO audit\"* | 1 min to set up | | **A ready-made prompt for one task** (robots.txt, hreflang, JSON-LD, traffic drop…) | Open the [prompt library](prompt-library/README.md), copy, fill in `{{variables}}`, paste | 30 s | | **To read the rules** | [`docs/README.md`](docs/README.md) — a current, cited reference to SEO and GEO | — | No account, no API key, and zero dependencies. Node 18+ is the only requirement for the tool. ---",
+    "tags": [
+      "ai-agents",
+      "ai-search",
+      "chatgpt",
+      "claude-code",
+      "core-web-vitals",
+      "cursor",
+      "generative-engine-optimization",
+      "geo",
+      "google-seo",
+      "hreflang"
+    ],
+    "category": "ai",
+    "language": "JavaScript",
+    "stars": 605,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-04T04:20:39.754291+00:00"
+  },
+  {
     "name": "iannuttall/seo",
     "link": "https://github.com/iannuttall/seo",
     "installing": [

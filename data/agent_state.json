@@ -255,21 +255,29 @@
     "https://github.com/TheCraigHewitt/seomachine",
     "https://github.com/zubair-trabzada/geo-seo-claude",
     "https://github.com/garmeeh/next-seo",
-    "https://github.com/iannuttall/seo"
+    "https://github.com/iannuttall/seo",
+    "https://github.com/umutxyp/Seo-Promt-Master",
+    "https://github.com/AgriciDaniel/jev-seo",
+    "https://github.com/AgriciDaniel/chatgpt-seo",
+    "https://github.com/Bhanunamikaze/Agentic-SEO-Skill",
+    "https://github.com/leopard627/fire-your-seo-agency",
+    "https://github.com/harlan-zw/nuxt-seo",
+    "https://github.com/TahaHachana/OpenSEO",
+    "https://github.com/avansaber/seo-monster"
   ],
-  "last_run": "2026-12-04T00:59:15.635617+00:00",
-  "last_run_id": "run-f87becff75f5",
+  "last_run": "2026-12-04T04:20:52.496905+00:00",
+  "last_run_id": "run-8fad0af3b5ca",
   "last_counts": {
     "saved": 8,
-    "skipped": 252,
-    "failed": 44,
+    "skipped": 260,
+    "failed": 47,
     "run": 8,
     "day": 8,
     "per_category": {
+      "ai": 3,
       "coding": 2,
-      "design": 1,
-      "marketing": 5
+      "marketing": 3
     }
   },
-  "runs": 32
+  "runs": 33
 }

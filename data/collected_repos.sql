@@ -7772,3 +7772,394 @@ ON DUPLICATE KEY UPDATE profile = VALUES(profile), note = VALUES(note);
 INSERT INTO agent_state (id, state, paused, last_run, next_run) VALUES (1, 'active', 0, '2026-12-04 00:59:15', NULL)
 ON DUPLICATE KEY UPDATE state = 'active', paused = 0, last_run = VALUES(last_run);
 
+INSERT INTO repositories_ai (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('umutxyp/Seo-Promt-Master', 'https://github.com/umutxyp/Seo-Promt-Master', '["git clone https://github.com/umutxyp/Seo-Promt-Master.git","npm install"]', 'Problem: Most SEO checklists are shallow, generic, or quietly out of date. This one is: - **Current** (reviewed November 2026; Google''s update timeline tracked through the November 2026 core update — see [What''s new](#-whats-new)). It is explicit about what changed: INP replaced FID in March 2024; FAQ rich results are gone (May 2026); `HowTo` rich results are gone; `rel=next/prev` has been unused by Google since 2019; Google doesn''t support IndexNow but Bing and Yandex do; Bing still obeys `Crawl-delay`; `llms.txt` is not a ranking or citation lever. Advice that repeats the old version is out of date, and the knowledge base says so. - **Not Google-only.** Google is the reference engine, but Bing''s index sits behind DuckDuckGo, Yahoo and Copilot, and Applebot sits behind Siri and Safari''s suggestions. [`docs/18`](docs/18-other-search-engines.md) covers where the engines differ, and the auditor checks all of them. - **Cited.** Every claim links to official documentation. If something isn''t in `docs/`, the agent is told to say "not covered by the knowledge base" rather than recall it from training data. - **Executable and tested.** An agent can run it against your code *and* your server. The tools are themselves tested against a healthy and a deliberately broken fixture site on every push. - **Honest about its limits.** It separates ranking factors from hygiene, logs deliberate skips, and names what it can''t measure. ---\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, CONTRIBUTING.md, GEMINI.md, GUIDE.md, GUIDE.tr.md, LICENSE, README.md, SECURITY.md, START.md, VERSION, checklists, docs, examples, install.sh, package.json, prompt-library, prompts, templates, tests, tools, verticals\n\nUsage: | You want… | Do this | Time | |---|---|---| | **A score and a findings list for a live site** | `npx github:umutxyp/Seo-Promt-Master --url https://your-site.com --md seo-report.md` | 1 min | | **An agent to audit *and fix* your codebase** | `bash /path/to/Seo-Promt-Master/install.sh` inside your project, then tell your agent *"run the SEO audit"* | 1 min to set up | | **A ready-made prompt for one task** (robots.txt, hreflang, JSON-LD, traffic drop…) | Open the [prompt library](prompt-library/README.md), copy, fill in `{{variables}}`, paste | 30 s | | **To read the rules** | [`docs/README.md`](docs/README.md) — a current, cited reference to SEO and GEO | — | No account, no API key, and zero dependencies. Node 18+ is the only requirement for the tool. ---', '["ai-agents","ai-search","chatgpt","claude-code","core-web-vitals","cursor","generative-engine-optimization","geo","google-seo","hreflang"]', 'ai', 'JavaScript', 605, 'MIT', '[]', 864689466, '2026-12-04 04:20:39')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/umutxyp/Seo-Promt-Master', 'ai', 'repositories_ai', id FROM repositories_ai WHERE link = 'https://github.com/umutxyp/Seo-Promt-Master'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('AgriciDaniel/jev-seo', 'https://github.com/AgriciDaniel/jev-seo', '["git clone https://github.com/AgriciDaniel/jev-seo.git","pip install -r requirements.txt","pip install ."]', 'Problem: | What you get | Why it matters | | --- | --- | | A live crawl, not a template | robots.txt, sitemaps, redirects, broken links, canonicals, structured data and JavaScript-only pages, checked on the real site in about a minute. | | Meaning, judged by Jev | Page type, search intent, importance, helpfulness, specificity, trust, citability, title and meta fit, and pages competing for the same searches, each a typed answer with its probabilities kept. | | Ranked, explained fixes | Every action has an ID, priority, impact, effort, evidence, a fix and an official source. Heuristics are labelled as heuristics. | | Honest numbers | Missing data stays missing. Scores rank work; they never predict rankings or traffic. The written summary is checked against the audit before it renders. | | Three formats, one source | PDF for the client, XLSX to track the work, Markdown for GitHub and Obsidian, all from one `audit.json`. | **Start here:** [Example report](examples/claude-seo.md/) · [Skill workflow](SKILL.md) · [How Jev is asked](references/judgments.md) · [How far to trust it](references/evaluation.md) · [Method and formulas](references/method.md)\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.md, SECURITY.md, SKILL.md, bin, docs, examples, jevseo, pyproject.toml, references, requirements.txt, tests\n\nUsage: Install with: pip install -r requirements.txt; pip install .', '[]', 'coding', 'Python', 1094, 'MIT', '["tags"]', 864689466, '2026-12-04 04:20:41')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/AgriciDaniel/jev-seo', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/AgriciDaniel/jev-seo'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_marketing (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('AgriciDaniel/chatgpt-seo', 'https://github.com/AgriciDaniel/chatgpt-seo', NULL, 'Problem: **Choose your path:** [Inspect a page](#quest-01-inspect-a-page) · [Plan a brief](#quest-02-brief-a-writer) · [Decode an export](#quest-03-read-a-search-console-export) New here? [Install SEO-pro first](#quick-start). Open a quest, copy its prompt, and bring your evidence to ChatGPT.\n\nMain modules: Top-level directories and files: AGENTS.md, CONTRIBUTING.md, LICENSE, NOTICE.md, README.md, SUPPORT.md, assets, docs, downloads, plugins, rollout, tests, tools\n\nUsage: 1. [Download SEO-pro 0.2.16](downloads/ai-marketing-hub-seo-0.2.16.zip), then choose **View raw** on GitHub''s file page. Use this plugin ZIP, not GitHub''s source-code ZIP. 2. In ChatGPT, open **Plugins**, choose **Add**, then **Upload plugin archive**. Upload the ZIP and choose **Add plugin**. 3. Open the plugin''s settings and choose **Install plugin**. 4. Choose **Try in chat**, or start a new chat with **SEO-pro** selected. 5. Paste a public page URL or attach a draft/export, then ask one of the questions below. The upload option and available tools depend on your ChatGPT account and workspace. If the option is unavailable, see [installation help](docs/INSTALL.md). Downloading this repository does not install the plugin. No separate SEO account, API key, or Google connection is required.', '["agent-skills","ai-search","chatgpt","chatgpt-plugin","content-briefs","content-strategy","ecommerce-seo","generative-engine-optimization","google-search-console","international-seo"]', 'marketing', 'Python', 960, 'MIT', '["installing"]', 864689466, '2026-12-04 04:20:42')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/AgriciDaniel/chatgpt-seo', 'marketing', 'repositories_marketing', id FROM repositories_marketing WHERE link = 'https://github.com/AgriciDaniel/chatgpt-seo'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_ai (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('Bhanunamikaze/Agentic-SEO-Skill', 'https://github.com/Bhanunamikaze/Agentic-SEO-Skill', '["git clone https://github.com/Bhanunamikaze/Agentic-SEO-Skill.git","pip install requests beautifulsoup4","pip install playwright && playwright install chromium","pip install -r requirements.txt","pip install ."]', 'Problem: An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.\n\nMain modules: | Sub-Skill | Description | |-----------|-------------| | [seo audit](resources/skills/seo-audit.md) | Full website audit with evidence-backed scoring | | [seo article](resources/skills/seo-article.md) | Article data extraction & LLM-driven content optimization | | [seo page](resources/skills/seo-page.md) | Deep single-page analysis | | [seo technical](resources/skills/seo-technical.md) | Crawlability, indexability, security, Core Web Vitals, AI crawlers | | [seo content](resources/skills/seo-content.md) | Content quality & E-E-A-T assessment (Sept 2025 QRG) | | [seo schema](resources/skills/seo-schema.md) | Schema.org detection, validation & JSON-LD generation | | [seo sitemap](resources/skills/seo-sitemap.md) | XML sitemap analysis & generation | | [seo images](resources/skills/seo-images.md) | Image optimization audit (alt text, formats, lazy loading, CLS) | | [seo geo](resources/skills/seo-geo.md) | Generative Engine Optimization — AI Overviews, ChatGPT, Perplexity | | [seo aeo](resources/skills/seo-aeo.md) | Answer Engine Optimization — Featured Snippets, PAA, Knowledge Panel | | [seo links](resources/skills/seo-links.md) | Link profile analysis — internal links, backlinks, anchor text, orphan pages | | [seo programmatic](resources/skills/seo-programmatic.md) | Programmatic SEO safeguards & quality gates | | [seo competitors](resources/skills/seo-competitor-pages.md) | Comparison & alternatives page generation | | [seo hreflang](resources/skills/seo-hreflang.md) | International SEO / hreflang validation | | [seo plan](resources/skills/seo-plan.md) | Strategic SEO planning with topical clusters & industry templates | | [seo github](resources/skills/seo-github.md) | GitHub repository SEO: metadata/topics, README quality, community profile, query benchmarking, traffic\n\nUsage: All `--online` commands below download the latest release package from GitHub automatically. With no `--target`, `--online` installs to every supported IDE.', '["ai-skill","ai-skills","antigravity-ai","antigravity-skills","antigravity-tools","claude-skill","claude-skills","codex-skill","codex-skills","seo"]', 'ai', 'Python', 1110, 'MIT', '[]', 864689466, '2026-12-04 04:20:43')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/Bhanunamikaze/Agentic-SEO-Skill', 'ai', 'repositories_ai', id FROM repositories_ai WHERE link = 'https://github.com/Bhanunamikaze/Agentic-SEO-Skill'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_marketing (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('leopard627/fire-your-seo-agency', 'https://github.com/leopard627/fire-your-seo-agency', NULL, 'Problem: Fire your SEO·GEO agency 🔥 A Claude Code skill that audits and optimizes SEO·AEO·GEO·LLMO·NEO(Naver) by itself — 월 50~350만 원짜리 ''AI 검색 최적화'' 대행, AI 에이전트가 대체합니다\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.ko.md, README.md, SKILL.md, assets, references, tests, tools\n\nUsage: As a plugin (recommended — one command, easy updates): ``` /plugin marketplace add leopard627/fire-your-seo-agency /plugin install fire-your-seo-agency@fire-your-seo-agency ``` Or via git clone: ```bash', '["aeo","ai-search","claude-code","claude-skills","geo","llmo","llms-txt","naver","seo"]', 'marketing', 'Python', 1027, 'MIT', '["installing"]', 864689466, '2026-12-04 04:20:45')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/leopard627/fire-your-seo-agency', 'marketing', 'repositories_marketing', id FROM repositories_marketing WHERE link = 'https://github.com/leopard627/fire-your-seo-agency'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_marketing (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('harlan-zw/nuxt-seo', 'https://github.com/harlan-zw/nuxt-seo', '["npm install"]', 'Problem: @nuxtjs/seo [![npm version][npm-version-src]][npm-version-href] [![npm downloads][npm-downloads-src]][npm-downloads-href] [![License][license-src]][license-href] [![Nuxt][nuxt-src]][nuxt-href] [![Skill repository on skilld.dev][skilld-src]][skilld-href] Nuxt SEO installs and configures nine SEO modules for Nuxt. Use the bundle, or install each module separately. Made possible by my Sponsor Program 💖 Follow me @harlan_zw 🐦 • Join Discord for help\n\nMain modules: - 🤖 **[Robots](https://github.com/nuxt-modules/robots):** Generate `robots.txt`, robots meta tags, and `X-Robots-Tag` headers. - 📄 **[Sitemap](https://github.com/nuxt-modules/sitemap):** Generate sitemaps from routes and data sources, with i18n support. - 🔎 **[Schema.org](https://github.com/harlan-zw/nuxt-schema-org):** Add JSON-LD structured data to your pages. - 🖼️ **[OG Image](https://github.com/nuxt-modules/og-image):** Generate Open Graph images from Vue components. - △ **[SEO Utils](https://github.com/harlan-zw/nuxt-seo-utils):** Manage titles, meta tags, canonical URLs, breadcrumbs, favicons, and social share links. - ✅ **[Link Checker](https://github.com/harlan-zw/nuxt-link-checker):** Find broken links during development and builds. - 🔧 **[Site Config](https://github.com/harlan-zw/nuxt-site-config):** Share site URLs, names, and locales across modules. - 🧠 **[AI Ready](https://github.com/harlan-zw/nuxt-ai-ready):** Provide `llms.txt` and Markdown versions of your pages. - 🛡️ **[Skew Protection](https://github.com/harlan-zw/nuxt-skew-protection):** Keep previous build assets available after deployment.\n\nUsage: Nuxt SEO v6 requires Nuxt `^4.6.1 || ^5.0.0` and Node `^22.22.3 || ^24.15.0 || >=26.0.0`. Nuxt 3 projects stay on Nuxt SEO v5. If you use v5, read the [migration guide](https://nuxtseo.com/docs/nuxt-seo/migration-guide/v5-to-v6). From your Nuxt project, install all nine modules: ```bash npx nuxt module add seo ``` Or install individual modules: ```bash npx nuxt module add sitemap robots ``` Site Config installs automatically with any SEO module. The bundle checks module versions at build time and configuration during development. It uses polling for Skew Protection and disables its version cookie. Your module options take precedence. > [!TIP] > Using an AI agent? Get the @nuxtjs/seo Skill on [skilld.dev/gh/harlan-zw/nuxt-seo](https://skilld.dev/gh/harlan-zw/nuxt-seo).', '[]', 'marketing', 'TypeScript', 1463, 'MIT', '["tags"]', 864689466, '2026-12-04 04:20:46')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/harlan-zw/nuxt-seo', 'marketing', 'repositories_marketing', id FROM repositories_marketing WHERE link = 'https://github.com/harlan-zw/nuxt-seo'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_coding (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('TahaHachana/OpenSEO', 'https://github.com/TahaHachana/OpenSEO', '["cargo build"]', 'Problem: OpenSEO Checks a single web page for common technical and on-page SEO problems. A desktop app and command-line tool for Linux, Windows and macOS that runs on your computer.\n\nMain modules: Top-level directories and files: Cargo.lock, Cargo.toml, LICENSE-APACHE, LICENSE-MIT, PLAN.md, README.md, app, crates, docs\n\nUsage: Download the installer for your system from the [Releases page](https://github.com/TahaHachana/OpenSEO/releases): | System | File | |---|---| | Linux | `.AppImage` (any distribution), `.deb` (Debian, Ubuntu), `.rpm` (Fedora, openSUSE) | | Windows 10/11 | `.msi` or `_x64-setup.exe` | | macOS 10.15+ | `.dmg` (universal: Apple Silicon and Intel) | The builds are not code-signed, so your system will warn you the first time: - **macOS**: if the app "is damaged" or "can''t be opened", run `xattr -cr /Applications/OpenSEO.app`, or right-click the app and choose **Open**. - **Windows**: if SmartScreen warns, choose **More info → Run anyway**. - **AppImage**: make it executable first (`chmod +x OpenSEO_*.AppImage`).', '["rust","seo","seo-tool","tauri"]', 'coding', 'Rust', 350, 'Apache-2.0', '[]', 864689466, '2026-12-04 04:20:51')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/TahaHachana/OpenSEO', 'coding', 'repositories_coding', id FROM repositories_coding WHERE link = 'https://github.com/TahaHachana/OpenSEO'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO repositories_ai (name, link, installing, description, tags, category, language, stars, license, missing_fields, training_version, collected_at)
+VALUES ('avansaber/seo-monster', 'https://github.com/avansaber/seo-monster', '["git clone https://github.com/avansaber/seo-monster","uv sync --locked --extra dev","pip install ."]', 'Problem: Don''t learn another SEO dashboard. Just ask. The open-source SEO analyst that lives inside the AI assistant you already use — working from your own Search Console, Analytics, and PageSpeed data, on your machine. &nbsp; &nbsp; --- You don''t open a new tool — you just ask, in plain English, inside **Claude** (or Cursor / Cline / Codex): > **You** &nbsp; *"What should I write about next?"* > > **🦖 SEOMonster** &nbsp; Pulls your Search Console and surfaces three topics you''re *almost* ranking for — positions 8–20 with real demand — ranked by opportunity. Say the word and it drafts the brief. | You ask … | … SEOMonster does | | :-- | :-- | | *"What should I write about next?"* | Surfaces near-ranking topics from **your own** Search Console demand | | *"Is this page ready to publish?"* | Runs the technical-SEO + structured-data checks before you ship | | *"Get this indexed."* | Nudges Google (Indexing API) and Bing / Yandex (IndexNow) | | *"Did my change actually move rankings?"* | Before/after attribution vs a matched control group — with a confidence interval, not a guess | | *"Is ChatGPT recommending us, or our competitors?"* | Tracks your brand''s **share of voice** across the AI answer engines | **70 tools** across Search Console, GA4, PageSpeed, Cloudflare, AI-citation tracking, keyword discovery, and technical SEO — every one returning the same JSON result envelope, every one driven by your own credentials. No new dashboard to learn; you chat with the assistant you already use. > [!NOTE] > Published on PyPI as **`seo-monster`** (so the command is `uvx seo-monster`). The import package is `seo_mcp`; `seo-mcp` is a dev/local alias. The package ships **zero secrets** — every credential is resolved at runtime from your own environment or config file. - **Your data, your mac\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, DESIGN.md, LICENSE, PART1_VALIDATION.md, PRIVACY.md, README.md, assets, companion, llms-install.md, manifest.json, pyproject.toml, scripts, server.json, src, tests, uv.lock\n\nUsage: > [!TIP] > Fastest path: the **one-click install** buttons above. Or add it to any MCP client by hand: ```json { "mcpServers": { "seomonster": { "command": "uvx", "args": ["seo-monster"] } } } ``` Run the one-time Google sign-in once — `uvx --from seo-monster seo-monster auth` — then ask your assistant to call **`system_status`** to confirm what''s connected. Full per-client setup and credentials are in [Install](#install) and [Auth](#auth).', '["ai","anthropic","claude","cloudflare","core-web-vitals","crux","ga4","indexnow","mcp","model-context-protocol"]', 'ai', 'Python', 480, 'MIT', '[]', 864689466, '2026-12-04 04:20:52')
+ON DUPLICATE KEY UPDATE name = VALUES(name), installing = VALUES(installing), description = VALUES(description), tags = VALUES(tags), category = VALUES(category), language = VALUES(language), stars = VALUES(stars), license = VALUES(license), missing_fields = VALUES(missing_fields), training_version = VALUES(training_version), collected_at = VALUES(collected_at);
+
+INSERT INTO repo_index (link, category, table_name, table_id)
+SELECT 'https://github.com/avansaber/seo-monster', 'ai', 'repositories_ai', id FROM repositories_ai WHERE link = 'https://github.com/avansaber/seo-monster'
+ON DUPLICATE KEY UPDATE category = VALUES(category), table_name = VALUES(table_name), table_id = VALUES(table_id);
+
+INSERT INTO agent_logs (run_id, repo_link, category, action, reason, timestamp)
+VALUES
+('run-8fad0af3b5ca', 'https://github.com/scikit-learn/scikit-learn', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/apache/tvm', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/onnx/onnx', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/stfc/qiskit-machine-learning', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/kubeflow/pipelines', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/replicate/cog', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/nabidalam/road-to-machine-learning', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/online-ml/river', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/lutzroeder/netron', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/sktime/sktime', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/nvidia/cuml', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/rushter/mlalgorithms', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/skrub-data/skrub', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/fastmachinelearning/hls4ml', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/nilearn/nilearn', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/yanshengjia/ml-road', NULL, 'skipped', 'excluded keyword (practice)', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/amitshekhariitbhu/build-your-own-x-machine-learning', NULL, 'skipped', 'excluded keyword (tutorial)', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/transformers', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/rohitg00/ai-engineering-from-scratch', NULL, 'skipped', 'excluded keyword (tutorial)', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/labmlai/annotated_deep_learning_paper_implementations', NULL, 'skipped', 'excluded keyword (tutorial)', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/keras-team/keras', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/deepfakes/faceswap', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/ageitgey/face_recognition', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/roboflow/supervision', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/microsoft/qlib', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/paperless-ngx/paperless-ngx', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/apache/airflow', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/streamlit/streamlit', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/ray-project/ray', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/gradio-app/gradio', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/deepspeedai/deepspeed', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/itzcrazykns/vane', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/qdrant/qdrant', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/explosion/spacy', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/lightning-ai/pytorch-lightning', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/codex', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/whisper', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/codex-plugin-cc', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/gpt-oss', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/tiktoken', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/codex-security', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/openai-node', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/parameter-golf', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/openai-agents-js', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/openai-go', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/human-eval', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/chatkit-js', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/openai-cua-sample-app', NULL, 'skipped', 'excluded keyword (sample)', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/mcp-extensions', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openai/openai-cli', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/salesforce/design-system-react', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/carbon-design-system/carbon', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/strapi/design-system', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/tencent/tdesign', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/seek-oss/braid-design-system', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/meta/astryx', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/intuit/design-systems-cli', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/hashicorp/design-system', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/teradata/covalent', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/cloudscape-design/components', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/carbon-design-system/carbon-components-svelte', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/razorpay/blade', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/primer/react', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/uxpin/adele', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/cosscom/ui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/arvindrk/extract-design-system', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/digital-go-jp/design-system-example-components-react', NULL, 'skipped', 'does not match include terms, topics or owners', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/leonxlnx/taste-skill', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/mui/material-ui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/saadeghi/daisyui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/chakra-ui/chakra-ui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/onlook-dev/onlook', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/markmead/hyperui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/mui/base-ui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/akveo/react-native-ui-kitten', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/grommet/grommet', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/unovue/reka-ui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/chakra-ui/panda', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/arco-design/arco-design', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/nateherkai/scroll-craft', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/system-ui/theme-ui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/alibaba-fusion/next', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/pinterest/gestalt', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/next.js', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/swr', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/turborepo', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/vercel', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/satori', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/micro', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/serve', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/ncc', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/styled-jsx', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/eve', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/examples', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/next-app-router-playground', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/workflow', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/chat', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/nft', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/avatar', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/coddingtonbear/obsidian-local-rest-api', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/bbernhard/signal-cli-rest-api', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/tableau/rest-api-samples', NULL, 'skipped', 'excluded keyword (sample)', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/lukeautry/tsoa', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/plutov/paypal', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/theowni/damn-vulnerable-restaurant-api-game', NULL, 'skipped', 'does not match include terms, topics or owners', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/go-goyave/goyave', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/devlikeapro/waha', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/rs/rest-layer', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/medaziz11/uptime-kuma-web-api', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/oxidecomputer/dropshot', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/wp-api/node-wpapi', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/microsoft/restler-fuzzer', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/watscho/express-mongodb-rest-api-boilerplate', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/octokit/rest.js', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/fastapi/fastapi', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/hoppscotch/hoppscotch', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/mudler/localai', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/ccxt/ccxt', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/trpc/trpc', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/kong/insomnia', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/the-vibe-company/quivr', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/hasura/graphql-engine', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/go-chi/chi', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/wwebjs/whatsapp-web.js', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/mswjs/msw', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/joeanamier/tiktokdownloader', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/rmyndharis/openwa', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/scalar/scalar', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/flaresolverr/flaresolverr', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/jsdoc/jsdoc', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/gotenberg/gotenberg', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/xszyou/fay', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/langchain', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/langgraph', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/deepagents', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/langchainjs', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/openwiki', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/local-deep-researcher', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/chat-langchain', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/langgraphjs', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/social-media-agent', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/langchain-nextjs-template', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/deepagentsjs', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/langgraph-swarm-py', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/openevals', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/react-agent', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/design-agent', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/agentevals', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/nexscope-ai/ecommerce-skills', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/leaperone/multipost-extension', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/aaron-he-zhu/aaron-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/illyism/seo-skills', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/gitcoffee-os/postbot', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/elvisun/newsjack', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/eliasdabbas/advertools', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/dansugc/reverse-engineer-marketing', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/pymc-labs/pymc-marketing', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/warmbly/warmbly', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/boringmarketer/boring-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/elmohq/elmo', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openclaudia/openclaudia-skills', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/brianrwagner/ai-marketing-skills', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/bcms/cms', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vercel-labs/marketing-team-eve-template', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/ai-search-guru/getcito-worlds-first-open-source-aio-aeo-or-geo-tool', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/proxy-intell/facebook-ads-library-mcp', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/shadcn-ui/ui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/shadcn-ui/lint', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/shadcn-ui/chatbot-template', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/catalyst-team/catalyst', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/apple/axlearn', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/deepchem/deepchem', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/nvidiagameworks/kaolin', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/facebookresearch/pytorchvideo', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/shenweichen/deepctr', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/open-mmlab/mmengine', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/pyt-team/topomodelx', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/openvinotoolkit/open_model_zoo', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/aleximmer/laplace', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/aeon-toolkit/aeon', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/hpcaitech/colossalai', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/datalab-to/marker', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/diffusers', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/jaidedai/easyocr', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/humansignal/label-studio', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/deezer/spleeter', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/systran/faster-whisper', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/pytorch-image-models', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/smolagents', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/lerobot', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/open-r1', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/datasets', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/peft', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/candle', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/trl', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/sentence-transformers', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/transformers.js', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/speech-to-speech', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/tokenizers', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/chat-ui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/accelerate', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/alignment-handbook', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/text-embeddings-inference', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/autotrain-advanced', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/react/react', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/storybookjs/storybook', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/unslothai/unsloth', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/dioxuslabs/dioxus', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/codex-team/editor.js', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/recharts/recharts', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/radix-ui/primitives', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/kivy/kivy', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/youzan/vant-weapp', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/oblador/react-native-vector-icons', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/rjsf-team/react-jsonschema-form', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/tamagui/tamagui', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/formkit/auto-animate', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/tomschimansky/customtkinter', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/mayswind/ariang', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/tailwindlabs/prettier-plugin-tailwindcss', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/tailwindlabs/tailwindcss-typography', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/redwoodjs/graphql', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/graphql-go/graphql', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/graphql/graphql-js', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/dotansimha/graphql-code-generator', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/ardatan/graphql-tools', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/michallytek/type-graphql', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/graphql-hive/graphql-yoga', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/99designs/gqlgen', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/graphql/graphql.github.io', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/ardatan/graphql-mesh', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/maticzav/graphql-shield', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/nhost/nhost', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/graphql-hive/graphql-inspector', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/glideapps/quicktype', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/apollographql/graphql-tag', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/supabase/pg_graphql', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/gatsbyjs/gatsby', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/prettier/prettier', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/tanstack/query', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/payloadcms/payload', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/refinedev/refine', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/vxcontrol/pentagi', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/slymnoyann/hey.xyz', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/marmelab/react-admin', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/saleor/saleor', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/pubkey/rxdb', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/parse-community/parse-server', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/apollographql/apollo-client', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/mountain-loop/yaak', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/graphql/graphiql', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/dagger/dagger', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/figma/sds', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/agricidaniel/claude-seo', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/every-app/open-seo', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/thecraighewitt/seomachine', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/zubair-trabzada/geo-seo-claude', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/garmeeh/next-seo', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/iannuttall/seo', NULL, 'skipped', 'already saved', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/seo-skills/seo-audit-skill', NULL, 'skipped', 'excluded keyword (practice)', '2026-12-04 04:19:32'),
+('run-8fad0af3b5ca', 'https://github.com/automl/auto-sklearn', 'ai', 'failed', 'description has 47 words; minimum is 60', '2026-12-04 04:19:34'),
+('run-8fad0af3b5ca', 'https://github.com/rust-ml/linfa', 'ai', 'failed', 'description has 35 words; minimum is 60', '2026-12-04 04:19:35'),
+('run-8fad0af3b5ca', 'https://github.com/gunthercox/chatterbot', 'ai', 'failed', 'description has 57 words; minimum is 60', '2026-12-04 04:19:36'),
+('run-8fad0af3b5ca', 'https://github.com/openai/openai-python', 'coding', 'failed', 'description has 59 words; minimum is 60', '2026-12-04 04:19:38'),
+('run-8fad0af3b5ca', 'https://github.com/openai/openai-agents-python', 'ai', 'failed', 'description has 51 words; minimum is 60', '2026-12-04 04:19:39'),
+('run-8fad0af3b5ca', 'https://github.com/openai/php2shell-checker', 'other', 'failed', 'description has 17 words; minimum is 60; description is missing the problem section; description is missing the usage section', '2026-12-04 04:19:41'),
+('run-8fad0af3b5ca', 'https://github.com/openai/frontier-evals', 'coding', 'failed', 'description has 22 words; minimum is 60', '2026-12-04 04:19:42'),
+('run-8fad0af3b5ca', 'https://github.com/openai/codex-action', 'coding', 'failed', 'description has 32 words; minimum is 60; description is missing the problem section', '2026-12-04 04:19:43'),
+('run-8fad0af3b5ca', 'https://github.com/priceline/design-system', 'design', 'failed', 'description is missing the usage section', '2026-12-04 04:19:45'),
+('run-8fad0af3b5ca', 'https://github.com/daangn/seed-design', 'design', 'failed', 'description has 57 words; minimum is 60', '2026-12-04 04:19:46'),
+('run-8fad0af3b5ca', 'https://github.com/skeletonlabs/skeleton', 'design', 'failed', 'description has 41 words; minimum is 60', '2026-12-04 04:19:49'),
+('run-8fad0af3b5ca', 'https://github.com/chakra-ui/ark', 'design', 'failed', 'description has 38 words; minimum is 60', '2026-12-04 04:19:50'),
+('run-8fad0af3b5ca', 'https://github.com/dickwu/apple-design-skill', 'design', 'failed', 'description has 40 words; minimum is 60; description is missing the usage section', '2026-12-04 04:19:52'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/next-learn', 'design', 'failed', 'description has 33 words; minimum is 60', '2026-12-04 04:19:53'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/react-tweet', 'other', 'failed', 'description has 32 words; minimum is 60', '2026-12-04 04:19:54'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/fun', 'coding', 'failed', 'description has 41 words; minimum is 60', '2026-12-04 04:19:56'),
+('run-8fad0af3b5ca', 'https://github.com/vercel/edge-runtime', 'coding', 'failed', 'description has 46 words; minimum is 60', '2026-12-04 04:19:57'),
+('run-8fad0af3b5ca', 'https://github.com/typicode/json-server', 'design', 'failed', 'description has 42 words; minimum is 60', '2026-12-04 04:19:59'),
+('run-8fad0af3b5ca', 'https://github.com/tableau/server-client-python', 'coding', 'failed', 'description has 46 words; minimum is 60', '2026-12-04 04:20:00'),
+('run-8fad0af3b5ca', 'https://github.com/markuspfundstein/mcp-obsidian', 'coding', 'failed', 'description has 39 words; minimum is 60', '2026-12-04 04:20:01'),
+('run-8fad0af3b5ca', 'https://github.com/nntaoli-project/goex', 'coding', 'failed', 'description has 51 words; minimum is 60', '2026-12-04 04:20:03'),
+('run-8fad0af3b5ca', 'https://github.com/hahn-th/homematicip-rest-api', 'coding', 'failed', 'description has 59 words; minimum is 60', '2026-12-04 04:20:05'),
+('run-8fad0af3b5ca', 'https://github.com/public-apis/public-apis', 'coding', 'failed', 'description is missing the usage section', '2026-12-04 04:20:06'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/open-swe', 'ai', 'failed', 'description has 54 words; minimum is 60', '2026-12-04 04:20:07'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/langmem', 'ai', 'failed', 'description is missing the problem section', '2026-12-04 04:20:09'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/langchain-skills', 'coding', 'failed', 'description has 52 words; minimum is 60; description is missing the problem section', '2026-12-04 04:20:10'),
+('run-8fad0af3b5ca', 'https://github.com/langchain-ai/lca-lc-foundations', 'coding', 'failed', 'description has 53 words; minimum is 60', '2026-12-04 04:20:12'),
+('run-8fad0af3b5ca', 'https://github.com/coreyhaines31/marketingskills', 'marketing', 'failed', 'description has 59 words; minimum is 60', '2026-12-04 04:20:13'),
+('run-8fad0af3b5ca', 'https://github.com/parthjadhav/app-store-screenshots', 'design', 'failed', 'description has 41 words; minimum is 60', '2026-12-04 04:20:14'),
+('run-8fad0af3b5ca', 'https://github.com/liyupi/ai-promo-video-maker', 'marketing', 'failed', 'description is missing the usage section', '2026-12-04 04:20:16'),
+('run-8fad0af3b5ca', 'https://github.com/shadcn-ui/cn', 'design', 'failed', 'description has 54 words; minimum is 60', '2026-12-04 04:20:17'),
+('run-8fad0af3b5ca', 'https://github.com/mbadry1/deeplearning.ai-summary', 'ai', 'failed', 'description is missing the usage section', '2026-12-04 04:20:19'),
+('run-8fad0af3b5ca', 'https://github.com/aymericdamien/topdeeplearning', 'ai', 'failed', 'description has 21 words; minimum is 60; description is missing the usage section', '2026-12-04 04:20:20'),
+('run-8fad0af3b5ca', 'https://github.com/ritchieng/deep-learning-wizard', 'ai', 'failed', 'description is missing the usage section', '2026-12-04 04:20:21'),
+('run-8fad0af3b5ca', 'https://github.com/picovoice/porcupine', 'coding', 'failed', 'description is missing the usage section', '2026-12-04 04:20:23'),
+('run-8fad0af3b5ca', 'https://github.com/minghuichen43/awesome-trustworthy-deep-learning', 'ai', 'failed', 'description has 48 words; minimum is 60; description is missing the usage section', '2026-12-04 04:20:24'),
+('run-8fad0af3b5ca', 'https://github.com/huggingface/skills', 'ai', 'failed', 'description has 43 words; minimum is 60', '2026-12-04 04:20:26'),
+('run-8fad0af3b5ca', 'https://github.com/sveltejs/svelte', 'design', 'failed', 'description has 54 words; minimum is 60', '2026-12-04 04:20:27'),
+('run-8fad0af3b5ca', 'https://github.com/palantir/blueprint', 'design', 'failed', 'description has 29 words; minimum is 60', '2026-12-04 04:20:28'),
+('run-8fad0af3b5ca', 'https://github.com/tailwindlabs/tailwindcss', 'design', 'failed', 'description has 52 words; minimum is 60', '2026-12-04 04:20:31'),
+('run-8fad0af3b5ca', 'https://github.com/nestjs/graphql', 'coding', 'failed', 'description has 44 words; minimum is 60', '2026-12-04 04:20:32'),
+('run-8fad0af3b5ca', 'https://github.com/neo4j/graphql', 'coding', 'failed', 'description has 56 words; minimum is 60', '2026-12-04 04:20:34'),
+('run-8fad0af3b5ca', 'https://github.com/vuejs/apollo', 'coding', 'failed', 'description has 39 words; minimum is 60', '2026-12-04 04:20:35'),
+('run-8fad0af3b5ca', 'https://github.com/figma/code-connect', 'design', 'failed', 'description has 40 words; minimum is 60; description is missing the usage section', '2026-12-04 04:20:36'),
+('run-8fad0af3b5ca', 'https://github.com/stjudewashere/seonaut', 'marketing', 'failed', 'description has 41 words; minimum is 60', '2026-12-04 04:20:38'),
+('run-8fad0af3b5ca', 'https://github.com/umutxyp/seo-promt-master', 'ai', 'saved', 'saved in ai; ai scored 8 above threshold (topics=ai-agents,prompt-engineering; keywords=agent,prompt); candidates: ai=8 (topics=ai-agents,prompt-engineering; keywords=agent,prompt); design=4 (keywords=css,dashboard; language=javascript); coding=4 (keywords=api,cli,framework,library); marketing=7 (topics=seo; keywords=analytics,seo; language=javascript)', '2026-12-04 04:20:39'),
+('run-8fad0af3b5ca', 'https://github.com/agricidaniel/jev-seo', 'coding', 'saved', 'saved in coding; coding scored 5 above threshold (keywords=api,cli,library; language=python); candidates: ai=3 (keywords=llm; language=python); design=1 (keywords=css); coding=5 (keywords=api,cli,library; language=python); marketing=3 (keywords=seo; language=python)', '2026-12-04 04:20:41'),
+('run-8fad0af3b5ca', 'https://github.com/agricidaniel/chatgpt-seo', 'marketing', 'saved', 'saved in marketing; marketing scored 7 above threshold (topics=seo; keywords=marketing,seo; language=python); candidates: ai=4 (keywords=agent,prompt; language=python); design=0; coding=5 (keywords=api,authentication,library; language=python); marketing=7 (topics=seo; keywords=marketing,seo; language=python)', '2026-12-04 04:20:42'),
+('run-8fad0af3b5ca', 'https://github.com/bhanunamikaze/agentic-seo-skill', 'ai', 'saved', 'saved in ai; ai scored 6 above threshold (keywords=agent,inference,llm,prompt; language=python); candidates: ai=6 (keywords=agent,inference,llm,prompt; language=python); design=1 (keywords=dashboard); coding=5 (keywords=api,cli,framework; language=python); marketing=6 (topics=seo; keywords=seo; language=python)', '2026-12-04 04:20:43'),
+('run-8fad0af3b5ca', 'https://github.com/leopard627/fire-your-seo-agency', 'marketing', 'saved', 'saved in marketing; marketing scored 6 above threshold (topics=seo; keywords=seo; language=python); candidates: ai=4 (keywords=agent,llm; language=python); design=0; coding=4 (keywords=api,library; language=python); marketing=6 (topics=seo; keywords=seo; language=python)', '2026-12-04 04:20:45'),
+('run-8fad0af3b5ca', 'https://github.com/harlan-zw/nuxt-seo', 'marketing', 'saved', 'saved in marketing; marketing scored 3 above threshold (keywords=seo; language=typescript); candidates: ai=1 (keywords=agent); design=2 (language=typescript); coding=2 (language=typescript); marketing=3 (keywords=seo; language=typescript)', '2026-12-04 04:20:46'),
+('run-8fad0af3b5ca', 'https://github.com/jeffli1993/seo-audit-skill', 'ai', 'failed', 'description has 49 words; minimum is 60', '2026-12-04 04:20:48'),
+('run-8fad0af3b5ca', 'https://github.com/aminforou/mcp-gsc', 'coding', 'failed', 'description has 48 words; minimum is 60', '2026-12-04 04:20:49'),
+('run-8fad0af3b5ca', 'https://github.com/tahahachana/openseo', 'coding', 'saved', 'saved in coding; coding scored 5 above threshold (keywords=api,cli,library; language=rust); candidates: ai=1 (keywords=agent); design=1 (keywords=css); coding=5 (keywords=api,cli,library; language=rust); marketing=4 (topics=seo; keywords=seo)', '2026-12-04 04:20:51'),
+('run-8fad0af3b5ca', 'https://github.com/avansaber/seo-monster', 'ai', 'saved', 'saved in ai; ai scored 7 above threshold (topics=ai; keywords=llm,prompt; language=python); candidates: ai=7 (topics=ai; keywords=llm,prompt; language=python); design=2 (keywords=dashboard,ux); coding=6 (keywords=api,cli,library,sdk; language=python); marketing=7 (topics=seo; keywords=analytics,seo; language=python)', '2026-12-04 04:20:52');
+
+INSERT INTO training_profile (id, profile, approved_version) VALUES (1, '{"name":"Quality-first AI, design, API and marketing profile","include_terms":["machine learning","design system","rest api","marketing automation","deep learning","ux design","graphql","seo","llm","ui kit","cli framework","growth marketing","rag","graphic design","sdk library","marketing analytics","computer vision","figma tailwind","compiler","content marketing","ai agent","component library","backend framework","crm","tokenizer","web design","devops tooling","email marketing"],"include_topics":["machine-learning","design-system","api","marketing","deep-learning","ui","graphql","seo","llm","ux","cli","growth","generative-ai","figma","developer-tools","analytics","ai-agents","web-design","framework","marketing-automation","transformers","tailwindcss","database","email-marketing","nlp","component-library","testing","advertising"],"languages":["Python","TypeScript","JavaScript","Go","Rust","Java","PHP","CSS","HTML","Jupyter Notebook"],"min_stars":200,"updated_within_months":6,"licenses":["MIT","Apache-2.0","BSD-3-Clause","GPL-3.0","MPL-2.0"],"owners_include":["openai","vercel","langchain-ai","shadcn-ui","huggingface","tailwindlabs","figma","google-research","meta-llama"],"owners_exclude":[],"repos_exclude":[],"keywords_exclude":["tutorial","homework","assignment","interview","practice","sample","awesome-list","cheatsheet"],"skip_forks":true,"skip_archived":true,"fields":["name","link","installing","description","tags","category","language","stars","license"],"description_rules":{"min_words":60,"required_sections":["problem","modules","usage"]},"limits":{"max_per_run":8,"max_per_day":200,"max_per_category_per_day":{"ai":70,"design":50,"coding":50,"marketing":20,"other":10},"run_interval_hours":1},"missing_data":{"store_null":true,"list_missing_fields":true},"categories":[{"slug":"ai","label":"AI / ML / DL / LLM","threshold":3.0,"position":1,"keywords":["machine learning","deep learning","llm","neural","transformer","rag","vector","nlp","computer vision","diffusion","agent","tokenizer","ai tokens","prompt","inference","fine-tuning"],"topics":["machine-learning","deep-learning","llm","ai","artificial-intelligence","generative-ai","ai-agents","transformers","nlp","computer-vision","rag","vector-database","tokenizer","prompt-engineering"],"languages":["Python","Jupyter Notebook","C++"],"daily_limit":70},{"slug":"design","label":"Graphic / UX / UI Design","threshold":3.0,"position":2,"keywords":["ui kit","design system","ux","user experience","graphic design","figma","tailwind","css","component library","icon","illustration","typography","web design","dashboard","landing page"],"topics":["design-system","ui","ux","figma","graphic-design","web-design","css","tailwindcss","component-library","icons","illustration","typography","frontend"],"languages":["CSS","HTML","TypeScript","JavaScript"],"daily_limit":50},{"slug":"coding","label":"Coding / API / Tools","threshold":3.0,"position":3,"keywords":["api","rest api","graphql","framework","cli","sdk","library","backend","database","devops","testing","compiler","tooling","authentication","api gateway"],"topics":["api","rest-api","graphql","cli","framework","backend","developer-tools","sdk","database","testing","devops","compiler"],"languages":["Python","Go","Rust","Java","TypeScript","PHP","Ruby"],"daily_limit":50},{"slug":"marketing","label":"Marketing / SEO / Growth","threshold":3.0,"position":4,"keywords":["marketing","seo","growth","campaign","analytics","content marketing","email marketing","crm","lead generation","advertising"],"topics":["marketing","seo","growth","analytics","marketing-automation","email-marketing","advertising","crm"],"languages":["TypeScript","JavaScript","Python","PHP"],"daily_limit":20},{"slug":"other","label":"Other","threshold":0.0,"position":5,"keywords":[],"topics":[],"languages":[],"daily_limit":10}]}', 864689466)
+ON DUPLICATE KEY UPDATE profile = VALUES(profile), approved_version = VALUES(approved_version);
+
+INSERT INTO training_versions (id, profile, note, approved_at) VALUES (864689466, '{"name":"Quality-first AI, design, API and marketing profile","include_terms":["machine learning","design system","rest api","marketing automation","deep learning","ux design","graphql","seo","llm","ui kit","cli framework","growth marketing","rag","graphic design","sdk library","marketing analytics","computer vision","figma tailwind","compiler","content marketing","ai agent","component library","backend framework","crm","tokenizer","web design","devops tooling","email marketing"],"include_topics":["machine-learning","design-system","api","marketing","deep-learning","ui","graphql","seo","llm","ux","cli","growth","generative-ai","figma","developer-tools","analytics","ai-agents","web-design","framework","marketing-automation","transformers","tailwindcss","database","email-marketing","nlp","component-library","testing","advertising"],"languages":["Python","TypeScript","JavaScript","Go","Rust","Java","PHP","CSS","HTML","Jupyter Notebook"],"min_stars":200,"updated_within_months":6,"licenses":["MIT","Apache-2.0","BSD-3-Clause","GPL-3.0","MPL-2.0"],"owners_include":["openai","vercel","langchain-ai","shadcn-ui","huggingface","tailwindlabs","figma","google-research","meta-llama"],"owners_exclude":[],"repos_exclude":[],"keywords_exclude":["tutorial","homework","assignment","interview","practice","sample","awesome-list","cheatsheet"],"skip_forks":true,"skip_archived":true,"fields":["name","link","installing","description","tags","category","language","stars","license"],"description_rules":{"min_words":60,"required_sections":["problem","modules","usage"]},"limits":{"max_per_run":8,"max_per_day":200,"max_per_category_per_day":{"ai":70,"design":50,"coding":50,"marketing":20,"other":10},"run_interval_hours":1},"missing_data":{"store_null":true,"list_missing_fields":true},"categories":[{"slug":"ai","label":"AI / ML / DL / LLM","threshold":3.0,"position":1,"keywords":["machine learning","deep learning","llm","neural","transformer","rag","vector","nlp","computer vision","diffusion","agent","tokenizer","ai tokens","prompt","inference","fine-tuning"],"topics":["machine-learning","deep-learning","llm","ai","artificial-intelligence","generative-ai","ai-agents","transformers","nlp","computer-vision","rag","vector-database","tokenizer","prompt-engineering"],"languages":["Python","Jupyter Notebook","C++"],"daily_limit":70},{"slug":"design","label":"Graphic / UX / UI Design","threshold":3.0,"position":2,"keywords":["ui kit","design system","ux","user experience","graphic design","figma","tailwind","css","component library","icon","illustration","typography","web design","dashboard","landing page"],"topics":["design-system","ui","ux","figma","graphic-design","web-design","css","tailwindcss","component-library","icons","illustration","typography","frontend"],"languages":["CSS","HTML","TypeScript","JavaScript"],"daily_limit":50},{"slug":"coding","label":"Coding / API / Tools","threshold":3.0,"position":3,"keywords":["api","rest api","graphql","framework","cli","sdk","library","backend","database","devops","testing","compiler","tooling","authentication","api gateway"],"topics":["api","rest-api","graphql","cli","framework","backend","developer-tools","sdk","database","testing","devops","compiler"],"languages":["Python","Go","Rust","Java","TypeScript","PHP","Ruby"],"daily_limit":50},{"slug":"marketing","label":"Marketing / SEO / Growth","threshold":3.0,"position":4,"keywords":["marketing","seo","growth","campaign","analytics","content marketing","email marketing","crm","lead generation","advertising"],"topics":["marketing","seo","growth","analytics","marketing-automation","email-marketing","advertising","crm"],"languages":["TypeScript","JavaScript","Python","PHP"],"daily_limit":20},{"slug":"other","label":"Other","threshold":0.0,"position":5,"keywords":[],"topics":[],"languages":[],"daily_limit":10}]}', 'Generated by GitHub Actions', NOW())
+ON DUPLICATE KEY UPDATE profile = VALUES(profile), note = VALUES(note);
+
+INSERT INTO agent_state (id, state, paused, last_run, next_run) VALUES (1, 'active', 0, '2026-12-04 04:20:52', NULL)
+ON DUPLICATE KEY UPDATE state = 'active', paused = 0, last_run = VALUES(last_run);
+
