@@ -282,21 +282,23 @@
     "https://github.com/google-research/morph-net",
     "https://github.com/google-research/android_world",
     "https://github.com/google-research/augmix",
-    "https://github.com/google-research/envharness"
+    "https://github.com/google-research/envharness",
+    "https://github.com/google-research/reasoning-bank",
+    "https://github.com/google-research/sam",
+    "https://github.com/simonw/llm"
   ],
-  "last_run": "2026-12-05T03:27:29.759535+00:00",
-  "last_run_id": "run-9aea2c2c1807",
+  "last_run": "2026-12-05T13:03:31.639277+00:00",
+  "last_run_id": "run-9312f003895e",
   "last_counts": {
-    "saved": 4,
-    "skipped": 283,
-    "failed": 56,
-    "run": 4,
-    "day": 4,
+    "saved": 3,
+    "skipped": 287,
+    "failed": 57,
+    "run": 3,
+    "day": 3,
     "per_category": {
       "ai": 2,
-      "coding": 1,
       "other": 1
     }
   },
-  "runs": 36
+  "runs": 37
 }

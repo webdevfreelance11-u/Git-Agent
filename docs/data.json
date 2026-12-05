@@ -1,5 +1,63 @@
 [
   {
+    "name": "simonw/llm",
+    "link": "https://github.com/simonw/llm",
+    "installing": [
+      "pip install llm",
+      "brew install llm",
+      "pip install ."
+    ],
+    "description": "Problem: <!-- [[[cog\n\nMain modules: Top-level directories and files: AGENTS.md, Justfile, LICENSE, MANIFEST.in, README.md, docs, llm, mypy.ini, pyproject.toml, pytest.ini, ruff.toml, scripts, tests\n\nUsage: First, install LLM using `pip` or Homebrew or `pipx` or `uv`: ```bash pip install llm ``` Or with Homebrew (see [warning note](https://llm.datasette.io/en/stable/setup.html#homebrew-warning)): ```bash brew install llm ``` Or with [pipx](https://pipx.pypa.io/): ```bash pipx install llm ``` Or with [uv](https://docs.astral.sh/uv/guides/tools/) ```bash uv tool install llm ``` Use LLM to run prompts or start chats against an arbitrary OpenAI-compatible Chat Completions endpoint, such as [LM Studio](https://lmstudio.ai). With `uvx`, you can do this without installing LLM first: ```bash uvx llm openai endpoint http://localhost:1234/v1 \\ -m google/gemma-4-12b \\ \"What is the capital of France?\" uvx llm openai endpoint http://localhost:1234/v1 \\ -m google/gemma-4-12b \\ --chat ``` Add `--key your-api-key` if the endpoint requires authentication. See [Run against an endpoint without configuring it](https://llm.datasette.io/en/stable/other-models.html#openai-endpoint) for more options. If you have an [OpenAI API key](https://platform.openai.com/api-keys) key you can run this: ```bash",
+    "tags": [
+      "ai",
+      "llms",
+      "openai"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 12935,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-05T13:03:31.617566+00:00"
+  },
+  {
+    "name": "google-research/sam",
+    "link": "https://github.com/google-research/sam",
+    "installing": [
+      "pip install -r requirements.txt"
+    ],
+    "description": "Problem: This code allows the user to replicate most of the experiments of the paper, including: * Training from scratch Wideresnets and Pyramidnets (with shake shake / shake drop) on CIFAR10/CIFAR100/SVHN/Fashion MNIST, with or without SAM, with or without cutout and AutoAugment. * Training Resnets and Efficientnet on Imagenet, with or without SAM or RandAugment. * Finetuning Efficientnet from checkpoints trained on Imagenet/JFT on imagenet.\n\nMain modules: Top-level directories and files: CONTRIBUTING, LICENSE, OWNERS, README.md, __init__.py, autoaugment, figures, requirements.txt, sam_jax\n\nUsage: Install with: pip install -r requirements.txt",
+    "tags": [],
+    "category": "other",
+    "language": "Python",
+    "stars": 644,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-05T13:03:30.296034+00:00"
+  },
+  {
+    "name": "google-research/reasoning-bank",
+    "link": "https://github.com/google-research/reasoning-bank",
+    "installing": [
+      "pip install ."
+    ],
+    "description": "Problem: We introduce ReasoningBank, a memory mechanism for agents that learns from both successful and failed trajectories, with reasoning stored as memory content. Building upon this memory formulation, we propose memory-aware test-time scaling, which leverages the bidirectional synergy between memory and test-time scaling, establishing experience-driven memory as another scaling dimension for agent systems.\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, SWE-Bench, WebArena, assets, main.py, pyproject.toml, third_party, uv.lock\n\nUsage: Install with: pip install .",
+    "tags": [],
+    "category": "ai",
+    "language": "Python",
+    "stars": 651,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-05T13:03:28.925391+00:00"
+  },
+  {
     "name": "google-research/envharness",
     "link": "https://github.com/google-research/envharness",
     "installing": [
