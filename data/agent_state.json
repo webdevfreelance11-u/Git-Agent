@@ -285,20 +285,22 @@
     "https://github.com/google-research/envharness",
     "https://github.com/google-research/reasoning-bank",
     "https://github.com/google-research/sam",
-    "https://github.com/simonw/llm"
+    "https://github.com/simonw/llm",
+    "https://github.com/openai/mcpfs",
+    "https://github.com/Mintplex-Labs/anything-llm"
   ],
-  "last_run": "2026-12-05T13:03:31.639277+00:00",
-  "last_run_id": "run-9312f003895e",
+  "last_run": "2026-12-05T21:48:11.250271+00:00",
+  "last_run_id": "run-ee270420aba2",
   "last_counts": {
-    "saved": 3,
-    "skipped": 287,
-    "failed": 57,
-    "run": 3,
-    "day": 3,
+    "saved": 2,
+    "skipped": 289,
+    "failed": 58,
+    "run": 2,
+    "day": 2,
     "per_category": {
-      "ai": 2,
-      "other": 1
+      "coding": 1,
+      "ai": 1
     }
   },
-  "runs": 37
+  "runs": 38
 }

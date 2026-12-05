@@ -1,5 +1,51 @@
 [
   {
+    "name": "Mintplex-Labs/anything-llm",
+    "link": "https://github.com/Mintplex-Labs/anything-llm",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: AnythingLLM: The all-in-one AI app you were looking for. Chat with your docs, use AI Agents, hyper-configurable, multi-user, & no frustrating setup required. | | | Docs | Hosted Instance English · 简体中文 · 日本語 · Türkçe 👉 AnythingLLM for desktop (Mac, Windows, & Linux)! Download Now 📱 AnythingLLM Mobile (Android) is open source! View the repo Chat with your docs. Automate complex workflows with AI Agents. Hyper-configurable, multi-user ready, battle-tested—and runs locally by default with zero setup friction. Watch the demo! [](https://youtu.be/f95rGD9trL0)\n\nMain modules: - [Built-in local LLM engine](/docker/HOW_TO_USE_DOCKER.md#built-in-llm-engine-optional) - Run local models on your CPU or GPU (NVIDIA via CUDA, AMD and Intel via Vulkan) with no extra setup, powered by [Lemonade](https://lemonade-server.ai) and [llama.cpp](https://github.com/ggml-org/llama.cpp). - [Dynamic Model Routing](https://docs.anythingllm.com/model-router/overview) - Automatically route chats to the best provider & model for the conversation based on rules you define. - [Automatic & User Managed Memories](https://docs.anythingllm.com/features/memories) - Have your LLM remember important information about you or your workspace. - [Scheduled Tasks](https://docs.anythingllm.com/scheduled-jobs/overview) - Run recurring tasks or prompts on a cron schedule with full agent capabilities. - [Intelligent Skill Selection](https://docs.anythingllm.com/agent/intelligent-tool-selection) Enable **unlimited** tools for your models while reducing token usage by up to 80% per query - [No-code AI Agent builder](https://docs.anythingllm.com/agent-flows/overview) - [MCP-compatibility](https://docs.anythingllm.com/mcp-compatibility/overview) - [Multi-modal support (both closed and open-source LLMs!)](https://docs.anythingllm.com/features/language-models) - [Custom AI Agents](https://docs.anythingllm.com/agent/custom/introduction) - 👤 Multi-user instance support and permissioning _Docker version only_ - 🎨 [Custom color themes & white-labeling](https://docs.anythingllm.com/features/branding) - Pick a built-in palette like True Dark or create your own from your brand colors, and set it for everyone on your instance. _Docker version only_ - 🦾 Agents inside your workspace (browse the web, etc) - 💬 [Custom Embeddable Chat widget for your website](https://github.com/Mintplex-Labs/anythingll\n\nUsage: Install with: npm install",
+    "tags": [
+      "agent-computer",
+      "agent-harness",
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai-agents",
+      "computer-use",
+      "hermes-agent",
+      "llm",
+      "local-ai"
+    ],
+    "category": "ai",
+    "language": "JavaScript",
+    "stars": 68939,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-05T21:48:11.236390+00:00"
+  },
+  {
+    "name": "openai/mcpfs",
+    "link": "https://github.com/openai/mcpfs",
+    "installing": [
+      "cargo build --workspace --locked --release",
+      "cargo build"
+    ],
+    "description": "Problem: MCP Filesystem Tools\n\nMain modules: Top-level directories and files: Cargo.lock, Cargo.toml, LICENSE, NOTICE, README.md, examples, fusefs, ioctl, scripts, src, tests, vfs, virtiofs\n\nUsage: To try mcpfs on a FUSE-capable host, run the single-server demo. It mounts the bundled Python fixture, reads a resource and a skill, invokes a tool, and unmounts on exit. ```sh ./examples/fuse-single/run.sh ``` | Adapter | One MCP server | Multiple MCP servers | | --- | --- | --- | | FUSE | [fuse-single](examples/fuse-single/README.md) | [fuse-multi](examples/fuse-multi/README.md) | | QEMU virtio-fs | [qemu-single](examples/qemu-single/README.md) | [qemu-multi](examples/qemu-multi/README.md) |",
+    "tags": [],
+    "category": "coding",
+    "language": "Rust",
+    "stars": 1427,
+    "license": "Apache-2.0",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-05T21:46:47.570515+00:00"
+  },
+  {
     "name": "simonw/llm",
     "link": "https://github.com/simonw/llm",
     "installing": [
