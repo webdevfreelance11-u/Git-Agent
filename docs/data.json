@@ -1,5 +1,65 @@
 [
   {
+    "name": "llmware-ai/llmware",
+    "link": "https://github.com/llmware-ai/llmware",
+    "installing": [
+      "git clone git@github.com:llmware-ai/llmware.git",
+      "docker compose up -d",
+      "pip install ."
+    ],
+    "description": "Problem: - **Privacy Policy** [AI.BLOKS.PRIVACY.POLICY.1.3.25.pdf](https://github.com/user-attachments/files/19289355/AI.BLOKS.PRIVACY.POLICY.1.3.25.pdf) - **Terms of Service** [AI.Bloks.Terms.of.Service.3.3.25.pdf](https://github.com/user-attachments/files/19289545/AI.Bloks.Terms.of.Service.3.3.25.pdf) - **Acceptable Use Policy**[Acceptable Use Policy for Model HQ by AI BLOKS LLC.docx](https://github.com/user-attachments/files/18291481/Acceptable.Use.Policy.for.Model.HQ.by.AI.BLOKS.LLC.docx)\n\nMain modules: Writing code with`llmware` is based on a few main concepts: Model Catalog : Access all models the same way with easy lookup, regardless of underlying implementation. ```python\n\nUsage: from llmware.models import ModelCatalog from llmware.prompts import Prompt",
+    "tags": [
+      "agents",
+      "generative-ai-tools",
+      "llamacpp",
+      "llm",
+      "onnx",
+      "openvino",
+      "parsing",
+      "retrieval-augmented-generation",
+      "small-specialized-models"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 14816,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-06T03:04:06.560539+00:00"
+  },
+  {
+    "name": "AlexsJones/llmfit",
+    "link": "https://github.com/AlexsJones/llmfit",
+    "installing": [
+      "brew install AlexsJones/llmfit/llmfit",
+      "brew install llmfit",
+      "docker run -it --rm ghcr.io/alexsjones/llmfit --tui",
+      "docker run ghcr.io/alexsjones/llmfit",
+      "docker run --rm -it ghcr.io/alexsjones/llmfit --tui",
+      "git clone https://github.com/AlexsJones/llmfit.git",
+      "cargo build --release",
+      "docker run -d -p 8787:8787 ghcr.io/alexsjones/llmfit serve",
+      "cargo build",
+      "make"
+    ],
+    "description": "Problem: Hundreds of models & providers. One command to find what runs on your hardware.\n\nMain modules: - **Hardware Auto-Detection**: Detects CPU cores, system RAM, available discrete/integrated GPUs, VRAM, and unified memory architecture (NVIDIA CUDA, Apple Silicon, AMD ROCm, Intel OneAPI). - **Model Compatibility Engine**: Analyzes model parameter counts, context lengths, and quantization formats (GGUF, AWQ, GPTQ, EXL2) to project memory footprints and tokens-per-second performance. - **Interactive TUI & Web Dashboard**: Choose between a lightweight, zero-dependency terminal interface or a feature-rich web dashboard. - **REST API Endpoint**: Exposes standard HTTP JSON endpoints (`/api/v1/system`, `/api/v1/models`) for integration into orchestrators, dashboards, and automated deployment pipelines. - **Multi-Platform Support**: macOS (Apple Silicon & Intel), Linux (x86_64 & ARM64), and Windows (x86_64). - **Hundreds of models & providers. One command to find what runs on your hardware.** A terminal tool that right-sizes LLM models to your system's RAM, CPU, and GPU. Detects your hardware, scores each model across quality, speed, fit, and context dimensions, and tells you which ones will actually run well on your machine. Ships with an interactive TUI (default) and a classic CLI mode. Supports multi-GPU setups, MoE architectures, dynamic quantization selection, speed estimation, and local runtime providers (Ollama, llama.cpp, MLX, Docker Model Runner, LM Studio). ---\n\nUsage: ```sh curl -fsSL https://llmfit.axjns.dev/install.sh | sh ``` Downloads the latest release binary from GitHub and installs it to `/usr/local/bin` (or `~/.local/bin` if no sudo). **Install to `~/.local/bin` without sudo:** ```sh curl -fsSL https://llmfit.axjns.dev/install.sh | sh -s -- --local ```",
+    "tags": [
+      "gguf",
+      "llm",
+      "localai",
+      "mlx",
+      "skill",
+      "unsloth"
+    ],
+    "category": "coding",
+    "language": "Rust",
+    "stars": 39626,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-06T03:04:05.017406+00:00"
+  },
+  {
     "name": "Mintplex-Labs/anything-llm",
     "link": "https://github.com/Mintplex-Labs/anything-llm",
     "installing": [
