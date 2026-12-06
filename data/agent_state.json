@@ -289,20 +289,21 @@
     "https://github.com/openai/mcpfs",
     "https://github.com/Mintplex-Labs/anything-llm",
     "https://github.com/AlexsJones/llmfit",
-    "https://github.com/llmware-ai/llmware"
+    "https://github.com/llmware-ai/llmware",
+    "https://github.com/mlc-ai/mlc-llm",
+    "https://github.com/mlc-ai/web-llm"
   ],
-  "last_run": "2026-12-06T03:04:06.582015+00:00",
-  "last_run_id": "run-3b48a119a94a",
+  "last_run": "2026-12-06T13:00:26.844302+00:00",
+  "last_run_id": "run-0f551dd9b1dc",
   "last_counts": {
     "saved": 2,
-    "skipped": 290,
+    "skipped": 292,
     "failed": 58,
     "run": 2,
     "day": 2,
     "per_category": {
-      "coding": 1,
-      "ai": 1
+      "ai": 2
     }
   },
-  "runs": 39
+  "runs": 40
 }

@@ -1,5 +1,54 @@
 [
   {
+    "name": "mlc-ai/web-llm",
+    "link": "https://github.com/mlc-ai/web-llm",
+    "installing": [
+      "npm install @mlc-ai/web-llm",
+      "yarn add @mlc-ai/web-llm",
+      "pnpm install @mlc-ai/web-llm",
+      "npm install",
+      "git clone https://github.com/mlc-ai/relax 3rdparty/tvm-unity --recursive"
+    ],
+    "description": "Problem: WebLLM is a high-performance in-browser LLM inference engine that brings language model inference directly onto web browsers with hardware acceleration. Everything runs inside the browser with no server support and is accelerated with WebGPU. WebLLM is **fully compatible with [OpenAI API](https://platform.openai.com/docs/api-reference/chat).** That is, you can use the same OpenAI API on **any open source models** locally, with functionalities including streaming, JSON-mode, function-calling (WIP), etc. We can bring a lot of fun opportunities to build AI assistants for everyone and enable privacy while enjoying GPU acceleration. You can use WebLLM as a base [npm package](https://www.npmjs.com/package/@mlc-ai/web-llm) and build your own web application on top of it by following the examples below. This project is a companion project of [MLC LLM](https://github.com/mlc-ai/mlc-llm), which enables universal deployment of LLM across hardware environments. **[Check out WebLLM Chat to try it out!](https://chat.webllm.ai/)**\n\nMain modules: - **In-Browser Inference**: WebLLM is a high-performance, in-browser language model inference engine that leverages WebGPU for hardware acceleration, enabling powerful LLM operations directly within web browsers without server-side processing. - [**Full OpenAI API Compatibility**](#full-openai-compatibility): Seamlessly integrate your app with WebLLM using OpenAI API with functionalities such as streaming, JSON-mode, logit-level control, seeding, and more. - **Structured JSON Generation**: WebLLM supports state-of-the-art JSON mode structured generation, implemented in the WebAssembly portion of the model library for optimal performance. Check [WebLLM JSON Playground](https://huggingface.co/spaces/mlc-ai/WebLLM-JSON-Playground) on HuggingFace to try generating JSON output with custom JSON schema. - [**Extensive Model Support**](#built-in-models): WebLLM natively supports a range of models including Llama 3, Phi 3, Gemma, Mistral, Qwen(通义千问), and many others, making it versatile for various AI tasks. For the complete supported model list, check [WebLLM Models](https://webllm.mlc.ai/models/). - [**Custom Model Integration**](#custom-models): Easily integrate and deploy custom models in MLC format, allowing you to adapt WebLLM to specific needs and scenarios, enhancing flexibility in model deployment. - **Plug-and-Play Integration**: Easily integrate WebLLM into your projects using package managers like NPM and Yarn, or directly via CDN, complete with comprehensive [examples](./examples/) and a modular design for connecting with UI components. - **Streaming & Real-Time Interactions**: Supports streaming chat completions, allowing real-time output generation which enhances interactive applications like chatbots and virtual assistants. - **Web Worker & Service Worker Support\n\nUsage: Learn how to use WebLLM to integrate large language models into your application and generate chat completions through this simple Chatbot example: [](https://jsfiddle.net/neetnestor/4nmgvsa2/) [](https://codepen.io/neetnestor/pen/vYwgZaG) For an advanced example of a larger, more complicated project, check [WebLLM Chat](https://github.com/mlc-ai/web-llm-chat/blob/main/app/client/webllm.ts). More examples for different use cases are available in the [examples](./examples/) folder.",
+    "tags": [
+      "chatgpt",
+      "deep-learning",
+      "language-model",
+      "llm",
+      "tvm",
+      "webgpu",
+      "webml"
+    ],
+    "category": "ai",
+    "language": "TypeScript",
+    "stars": 19443,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-06T13:00:26.825480+00:00"
+  },
+  {
+    "name": "mlc-ai/mlc-llm",
+    "link": "https://github.com/mlc-ai/mlc-llm",
+    "installing": [
+      "pip install ."
+    ],
+    "description": "Problem: MLC LLM is a machine learning compiler and high-performance deployment engine for large language models. The mission of this project is to enable everyone to develop, optimize, and deploy AI models natively on everyone's platforms. AMD GPU NVIDIA GPU Apple GPU Intel GPU Linux / Win ✅ Vulkan, ROCm ✅ Vulkan, CUDA N/A ✅ Vulkan macOS ✅ Metal (dGPU) N/A ✅ Metal ✅ Metal (iGPU) Web Browser ✅ WebGPU and WASM iOS / iPadOS ✅ Metal on Apple A-series GPU Android ✅ OpenCL on Adreno GPU ✅ OpenCL on Mali GPU MLC LLM compiles and runs code on MLCEngine -- a unified high-performance LLM inference engine across the above platforms. MLCEngine provides OpenAI-compatible API available through REST server, python, javascript, iOS, Android, all backed by the same engine and compiler that we keep improving with the community.\n\nMain modules: Top-level directories and files: 3rdparty, CMakeLists.txt, CONTRIBUTORS.md, LICENSE, NOTICE, README.md, android, ci, cmake, cpp, docs, examples, ios, pyproject.toml, python, scripts, site, tests, version.py, web\n\nUsage: Install with: pip install .",
+    "tags": [
+      "language-model",
+      "llm",
+      "machine-learning-compilation",
+      "tvm"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 23521,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-06T13:00:24.754293+00:00"
+  },
+  {
     "name": "llmware-ai/llmware",
     "link": "https://github.com/llmware-ai/llmware",
     "installing": [
