@@ -1,5 +1,23 @@
 [
   {
+    "name": "graniet/llm",
+    "link": "https://github.com/graniet/llm",
+    "installing": [
+      "cargo build"
+    ],
+    "description": "Problem: A powerful Rust library and CLI tool to unify and orchestrate multiple LLM, Agent and voice backends (OpenAI, Claude, Gemini, Ollama, ElevenLabs...) with a single, extensible API. Build, chain, evaluate, and serve complex multi-step AI workflows — including speech-to-text, text-to-speech, completions, vision, and reasoning.\n\nMain modules: - **Multi-backend**: Manage OpenAI, Anthropic, Ollama, DeepSeek, xAI, Phind, Groq, OpenRouter, Cohere, Elevenlabs and Google through a single entry point. - **Multi-step chains**: Create multi-step chains with different backends at each step. - **Templates**: Use templates to create complex prompts with variables. - **Builder pattern**: Configure your LLM (model, temperature, max_tokens, timeouts...) with a few simple calls. - **Chat & Completions**: Two unified traits (`ChatProvider` and `CompletionProvider`) to cover most use cases. - **Extensible**: Easily add new backends. - **Rust-friendly**: Designed with clear traits, unified error handling, and conditional compilation via *features*. - **Validation**: Add validation to your requests to ensure the output is what you expect. - **Resilience (retry/backoff)**: Enable resilient calls with exponential backoff and jitter. - **Evaluation**: Add evaluation to your requests to score the output of LLMs. - **Parallel Evaluation**: Evaluate multiple LLM providers in parallel and select the best response based on scoring functions. - **Function calling**: Add function calling to your requests to use tools in your LLMs. - **REST API**: Serve any LLM backend as a REST API with openai standard format. - **Vision**: Add vision to your requests to use images in your LLMs. - **Reasoning**: Add reasoning to your requests to use reasoning in your LLMs. - **Structured Output**: Request structured output from certain LLM providers based on a provided JSON schema. - **Speech to text**: Transcribe audio to text - **Text to speech**: Transcribe text to audio - **Memory**: Store and retrieve conversation history with sliding window (soon others) and shared memory support - **Agentic**: Build reactive agents that can cooperate via shared me\n\nUsage: | Name | Description | |------|-------------| | [`anthropic_example`](examples/anthropic_example.rs) | Demonstrates integration with Anthropic's Claude model for chat completion | | [`anthropic_streaming_example`](examples/anthropic_streaming_example.rs) | Anthropic streaming chat example demonstrating real-time token generation | | [`chain_example`](examples/chain_example.rs) | Shows how to create multi-step prompt chains for exploring programming language features | | [`deepseek_example`](examples/deepseek_example.rs) | Basic DeepSeek chat completion example with deepseek-chat models | | [`embedding_example`](examples/embedding_example.rs) | Basic embedding example with OpenAI's API | | [`multi_backend_example`](examples/multi_backend_example.rs) | Illustrates chaining multiple LLM backends (OpenAI, Anthropic, DeepSeek) together in a single workflow | | [`ollama_example`](examples/ollama_example.rs) | Example of using local LLMs through Ollama integration | | [`openai_example`](examples/openai_example.rs) | Basic OpenAI chat completion example with GPT models | | [`resilient_example`](examples/resilient_example.rs) | Simple retry/backoff wrapper usage | | [`openai_streaming_example`](examples/openai_streaming_example.rs) | OpenAI streaming chat example demonstrating real-time token generation | | [`phind_example`](examples/phind_example.rs) | Basic Phind chat completion example with Phind-70B model | | [`validator_example`](examples/validator_example.rs) | Basic validator example with Anthropic's Claude model | | [`xai_example`](examples/xai_example.rs) | Basic xAI chat completion example with Grok models | | [`xai_streaming_example`](examples/xai_streaming_example.rs) | X.AI streaming chat example demonstrating real-time token generation | | [`evaluation_example`](ex",
+    "tags": [],
+    "category": "coding",
+    "language": "Rust",
+    "stars": 369,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-06T21:14:10.915784+00:00"
+  },
+  {
     "name": "mlc-ai/web-llm",
     "link": "https://github.com/mlc-ai/web-llm",
     "installing": [

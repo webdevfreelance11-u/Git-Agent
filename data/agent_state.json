@@ -291,19 +291,20 @@
     "https://github.com/AlexsJones/llmfit",
     "https://github.com/llmware-ai/llmware",
     "https://github.com/mlc-ai/mlc-llm",
-    "https://github.com/mlc-ai/web-llm"
+    "https://github.com/mlc-ai/web-llm",
+    "https://github.com/graniet/llm"
   ],
-  "last_run": "2026-12-06T13:00:26.844302+00:00",
-  "last_run_id": "run-0f551dd9b1dc",
+  "last_run": "2026-12-06T21:14:12.550666+00:00",
+  "last_run_id": "run-3fbe4a636002",
   "last_counts": {
-    "saved": 2,
-    "skipped": 292,
-    "failed": 58,
-    "run": 2,
-    "day": 2,
+    "saved": 1,
+    "skipped": 294,
+    "failed": 59,
+    "run": 1,
+    "day": 1,
     "per_category": {
-      "ai": 2
+      "coding": 1
     }
   },
-  "runs": 40
+  "runs": 41
 }
