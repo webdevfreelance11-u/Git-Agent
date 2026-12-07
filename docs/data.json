@@ -1,5 +1,29 @@
 [
   {
+    "name": "vercel/next-devtools-mcp",
+    "link": "https://github.com/vercel/next-devtools-mcp",
+    "installing": [
+      "git clone https://github.com/vercel/next-devtools-mcp.git",
+      "pnpm install",
+      "npm install"
+    ],
+    "description": "Problem: Next.js Development for Coding Agent\n\nMain modules: Top-level directories and files: CHANGELOG.md, CLAUDE.md, LICENSE, README.md, package.json, pnpm-lock.yaml, server.json, src, test, tsconfig.json, vitest.config.ts\n\nUsage: Install for all your coding agents with [`add-mcp`](https://www.npmjs.com/package/add-mcp): ```bash npx add-mcp next-devtools-mcp@latest ``` Add `-y` to skip the prompt and install to all detected agents. Add `-g` to install globally across all projects. Or add the config to your MCP client manually: ```json { \"mcpServers\": { \"next-devtools\": { \"command\": \"npx\", \"args\": [\"-y\", \"next-devtools-mcp@latest\"] } } } ``` > [!NOTE] > `next-devtools-mcp@latest` keeps your client on the latest version.",
+    "tags": [
+      "coding-agents",
+      "mcp",
+      "mcp-server",
+      "next-devtools",
+      "nextjs"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 836,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-07T03:05:08.479750+00:00"
+  },
+  {
     "name": "graniet/llm",
     "link": "https://github.com/graniet/llm",
     "installing": [
