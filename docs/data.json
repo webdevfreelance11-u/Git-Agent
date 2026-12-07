@@ -1,5 +1,30 @@
 [
   {
+    "name": "t4t5/sweetalert",
+    "link": "https://github.com/t4t5/sweetalert",
+    "installing": [
+      "npm install --save sweetalert",
+      "npm install"
+    ],
+    "description": "Problem: A beautiful replacement for JavaScript's \"alert\" > [!WARNING] > **SweetAlert is no longer maintained.** It still works, but it won't get bug fixes or new features. For new projects, see [alternatives](#alternatives) below.\n\nMain modules: Top-level directories and files: LICENSE.md, README.md, assets, docs, docs-src, package-lock.json, package.json, postcss.config.js, src, test, tsconfig.json, tslint.json, typings, webpack.config.js\n\nUsage: ```bash $ npm install --save sweetalert ```",
+    "tags": [
+      "alert",
+      "dialog",
+      "javascript",
+      "modal",
+      "popup",
+      "sweetalert",
+      "ui"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 22226,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-07T14:51:48.633732+00:00"
+  },
+  {
     "name": "vercel/next-devtools-mcp",
     "link": "https://github.com/vercel/next-devtools-mcp",
     "installing": [
