@@ -297,21 +297,22 @@
     "https://github.com/t4t5/sweetalert",
     "https://github.com/Manavarya09/design-extract",
     "https://github.com/graphql/swapi-graphql",
-    "https://github.com/google-research/arco-era5"
+    "https://github.com/google-research/arco-era5",
+    "https://github.com/AminForou/mcp-gsc",
+    "https://github.com/bentoml/OpenLLM"
   ],
-  "last_run": "2026-12-08T04:05:39.614858+00:00",
-  "last_run_id": "run-6dc04121c39c",
+  "last_run": "2026-12-08T16:22:34.611257+00:00",
+  "last_run_id": "run-8807160fa7e5",
   "last_counts": {
-    "saved": 3,
-    "skipped": 287,
-    "failed": 57,
-    "run": 3,
-    "day": 3,
+    "saved": 2,
+    "skipped": 296,
+    "failed": 58,
+    "run": 2,
+    "day": 2,
     "per_category": {
-      "design": 1,
-      "coding": 1,
-      "other": 1
+      "marketing": 1,
+      "ai": 1
     }
   },
-  "runs": 44
+  "runs": 45
 }

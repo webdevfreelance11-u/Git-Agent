@@ -1,5 +1,65 @@
 [
   {
+    "name": "bentoml/OpenLLM",
+    "link": "https://github.com/bentoml/OpenLLM",
+    "installing": [
+      "pip install openllm  # or pip3 install openllm",
+      "pip install ."
+    ],
+    "description": "Problem: 🦾 OpenLLM: Self-Hosting LLMs Made Easy [](https://github.com/bentoml/OpenLLM/blob/main/LICENSE) [](https://pypi.org/project/openllm) [](https://results.pre-commit.ci/latest/github/bentoml/OpenLLM/main) [](https://twitter.com/bentomlai) [](https://l.bentoml.com/join-slack) OpenLLM allows developers to run **any open-source LLMs** (Llama 3.3, Qwen2.5, Phi3 and [more](#supported-models)) or **custom models** as **OpenAI-compatible APIs** with a single command. It features a [built-in chat UI](#chat-ui), state-of-the-art inference backends, and a simplified workflow for creating enterprise-grade cloud deployment with Docker and Kubernetes. Understand the [design philosophy of OpenLLM](https://www.bentoml.com/blog/from-ollama-to-openllm-running-llms-in-the-cloud).\n\nMain modules: Top-level directories and files: CITATION.cff, DEVELOPMENT.md, LICENSE, README.md, README.md.tpl, SECURITY.md, gen_readme.py, pyproject.toml, pyrightconfig.json, release.sh, src, uv.lock\n\nUsage: Install with: pip install .",
+    "tags": [
+      "bentoml",
+      "fine-tuning",
+      "llama",
+      "llama2",
+      "llama3-1",
+      "llama3-2",
+      "llama3-2-vision",
+      "llm",
+      "llm-inference",
+      "llm-ops"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 12623,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-08T16:22:32.629067+00:00"
+  },
+  {
+    "name": "AminForou/mcp-gsc",
+    "link": "https://github.com/AminForou/mcp-gsc",
+    "installing": [
+      "git clone https://github.com/AminForou/mcp-gsc.git",
+      "uv pip install -r requirements.txt",
+      "docker build -t mcp-gsc .",
+      "docker run \\",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: Google Search Console Insights with Claude AI for SEOs\n\nMain modules: Top-level directories and files: CHANGELOG.md, CLAUDE.md, Dockerfile, LICENSE, README.md, assets, gsc_server.py, manifest.json, mcp.json, pyproject.toml, requirements.txt, scripts, skills, test_gsc_server.py, uv.lock\n\nUsage: 1. Download `mcp-search-console- .mcpb` from the [latest release](https://github.com/AminForou/mcp-gsc/releases/latest). 2. Double-click it (or drag it into Claude Desktop, under **Settings > Extensions**). 3. In the install dialog, choose your OAuth client secrets file from Step 1, or a service account key. Leave **Allow add/delete tools** off unless you need them. Claude Desktop installs the Python dependencies for you. On first use a browser window opens for Google sign-in. Using another client (Cursor, Claude Code, Windsurf)? Use Option A below.",
+    "tags": [
+      "chatgpt-plugin",
+      "chatgpt-seo",
+      "claude",
+      "claude-code",
+      "claude-desktop",
+      "claude-plugin",
+      "google-search-console",
+      "google-search-console-api",
+      "google-search-console-mcp",
+      "grok-bot"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 2365,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-08T16:22:10.828483+00:00"
+  },
+  {
     "name": "google-research/arco-era5",
     "link": "https://github.com/google-research/arco-era5",
     "installing": [
