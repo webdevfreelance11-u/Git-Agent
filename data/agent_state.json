@@ -294,19 +294,24 @@
     "https://github.com/mlc-ai/web-llm",
     "https://github.com/graniet/llm",
     "https://github.com/vercel/next-devtools-mcp",
-    "https://github.com/t4t5/sweetalert"
+    "https://github.com/t4t5/sweetalert",
+    "https://github.com/Manavarya09/design-extract",
+    "https://github.com/graphql/swapi-graphql",
+    "https://github.com/google-research/arco-era5"
   ],
-  "last_run": "2026-12-07T14:52:24.076354+00:00",
-  "last_run_id": "run-163855173bb5",
+  "last_run": "2026-12-08T04:05:39.614858+00:00",
+  "last_run_id": "run-6dc04121c39c",
   "last_counts": {
-    "saved": 1,
-    "skipped": 294,
-    "failed": 59,
-    "run": 1,
-    "day": 1,
+    "saved": 3,
+    "skipped": 287,
+    "failed": 57,
+    "run": 3,
+    "day": 3,
     "per_category": {
-      "design": 1
+      "design": 1,
+      "coding": 1,
+      "other": 1
     }
   },
-  "runs": 43
+  "runs": 44
 }
