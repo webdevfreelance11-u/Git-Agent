@@ -301,20 +301,21 @@
     "https://github.com/AminForou/mcp-gsc",
     "https://github.com/bentoml/OpenLLM",
     "https://github.com/vercel/next-forge",
-    "https://github.com/llm-d/llm-d"
+    "https://github.com/llm-d/llm-d",
+    "https://github.com/microsoft/LLMLingua",
+    "https://github.com/confident-ai/deepeval"
   ],
-  "last_run": "2026-12-09T02:21:26.370733+00:00",
-  "last_run_id": "run-41510933b921",
+  "last_run": "2026-12-09T16:06:56.002382+00:00",
+  "last_run_id": "run-81966ae1bcf7",
   "last_counts": {
     "saved": 2,
-    "skipped": 296,
+    "skipped": 298,
     "failed": 58,
     "run": 2,
     "day": 2,
     "per_category": {
-      "design": 1,
-      "ai": 1
+      "ai": 2
     }
   },
-  "runs": 46
+  "runs": 47
 }
