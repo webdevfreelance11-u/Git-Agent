@@ -299,10 +299,12 @@
     "https://github.com/graphql/swapi-graphql",
     "https://github.com/google-research/arco-era5",
     "https://github.com/AminForou/mcp-gsc",
-    "https://github.com/bentoml/OpenLLM"
+    "https://github.com/bentoml/OpenLLM",
+    "https://github.com/vercel/next-forge",
+    "https://github.com/llm-d/llm-d"
   ],
-  "last_run": "2026-12-08T16:22:34.611257+00:00",
-  "last_run_id": "run-8807160fa7e5",
+  "last_run": "2026-12-09T02:21:26.370733+00:00",
+  "last_run_id": "run-41510933b921",
   "last_counts": {
     "saved": 2,
     "skipped": 296,
@@ -310,9 +312,9 @@
     "run": 2,
     "day": 2,
     "per_category": {
-      "marketing": 1,
+      "design": 1,
       "ai": 1
     }
   },
-  "runs": 45
+  "runs": 46
 }

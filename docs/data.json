@@ -1,5 +1,58 @@
 [
   {
+    "name": "llm-d/llm-d",
+    "link": "https://github.com/llm-d/llm-d",
+    "installing": [
+      "make"
+    ],
+    "description": "Problem: Achieve SOTA Inference Performance On Any Accelerator [](https://www.llm-d.ai) [](https://app.fossa.com/projects/git%2Bgithub.com%2Fllm-d%2Fllm-d?ref=badge_shield) [](https://github.com/llm-d/llm-d/releases) [](./LICENSE) [](https://llm-d.ai/slack) llm-d is a high-performance distributed inference serving stack optimized for production deployments on Kubernetes. We help you achieve the fastest \"time to state-of-the-art (SOTA) performance\" for key OSS large language models across most hardware accelerators and infrastructure providers, and sustain it in production operations with multi-tenant quality of service, zero-downtime upgrades, and agent-aware serving, all backed by well-tested guides and real-world benchmarks. llm-d is a [Cloud Native Computing Foundation (CNCF)](https://www.cncf.io/) sandbox project, founded by Red Hat, Google Cloud, IBM Research, CoreWeave, and NVIDIA.\n\nMain modules: Top-level directories and files: ADOPTERS.md, AGENTS.md, CLAUDE.md, CODEOWNERS, CODE_OF_CONDUCT.md, COMPONENTS.md, CONTRIBUTING.md, DCO, LICENSE, MAINTAINERS.md, Makefile, ONBOARDING.md, PROJECT.md, PR_SIGNOFF.md, README.md, SECURITY-INSIGHTS.md, SECURITY.md, SECURITY_CONTACTS.md, SIGS.md, THREAT-MODEL.md, _typos.toml, docker, docs, guides, helpers\n\nUsage: Install with: make",
+    "tags": [
+      "ai",
+      "cncf",
+      "distributed-inference",
+      "gpu",
+      "inference",
+      "intelligent-routing",
+      "kubernetes",
+      "llm",
+      "model-server"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 5424,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-09T02:21:26.353345+00:00"
+  },
+  {
+    "name": "vercel/next-forge",
+    "link": "https://github.com/vercel/next-forge",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: [next-forge](https://github.com/vercel/next-forge) is a production-grade [Turborepo](https://turborepo.com) template for [Next.js](https://nextjs.org/) apps. It's designed to be a comprehensive starting point for building SaaS applications, providing a solid, opinionated foundation with minimal configuration required. Built on a decade of experience building web applications, next-forge balances speed and quality to help you ship thoroughly-built products faster.\n\nMain modules: next-forge comes with batteries included:\n\nUsage: Create a new next-forge project: ```sh npx next-forge@latest init ```",
+    "tags": [
+      "betterstack",
+      "boilerplate",
+      "clerk",
+      "dark-mode",
+      "feature-flags",
+      "neon",
+      "nextjs",
+      "posthog",
+      "prisma",
+      "react"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 7813,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-09T02:20:17.704928+00:00"
+  },
+  {
     "name": "bentoml/OpenLLM",
     "link": "https://github.com/bentoml/OpenLLM",
     "installing": [
