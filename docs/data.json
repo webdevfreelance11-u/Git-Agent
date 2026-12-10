@@ -1,5 +1,48 @@
 [
   {
+    "name": "vllm-project/llm-compressor",
+    "link": "https://github.com/vllm-project/llm-compressor",
+    "installing": [
+      "pip install llmcompressor",
+      "pip install vllm",
+      "pip install .",
+      "make"
+    ],
+    "description": "Problem: [](https://docs.vllm.ai/projects/llm-compressor/en/latest/) [](https://pypi.org/project/llmcompressor/) [](https://inviter.co/vllm-slack) [](https://huggingface.co/RedHatAI) English · 简体中文 `llmcompressor` is the fast, efficient, and easy-to-use library for optimizing models for deployment with vLLM, including: * Comprehensive set of quantization algorithms and transforms for weight, activation, KV cache, and attention quantization * Seamless integration with Hugging Face models and repositories * Models saved in the `compressed-tensors` format, compatible with vLLM * DDP and disk offloading support for compressing very large models with hardware efficiency **✨ Read the announcement blog [here](https://neuralmagic.com/blog/llm-compressor-is-here-faster-inference-with-vllm/)! ✨** --- 💬 Join us on the [vLLM Community Slack](https://inviter.co/vllm-slack) and share your questions, thoughts, or ideas in: - `#sig-quantization` - `#llm-compressor` ---\n\nMain modules: Top-level directories and files: AGENTS.md, CITATION.cff, CODE_OF_CONDUCT.md, CONTRIBUTING.md, LICENSE, MANIFEST.in, Makefile, NOTICE, README.md, README.zh.md, SECURITY.md, benchmarks, docs, examples, experimental, overthink_tokens.json, pyproject.toml, pytest-xpu.ini, setup.py, src, tests, tools, zensical.toml\n\nUsage: ```bash pip install llmcompressor ```",
+    "tags": [
+      "compression",
+      "quantization"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 4014,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-10T06:37:19.097351+00:00"
+  },
+  {
+    "name": "erev0s/VAmPI",
+    "link": "https://github.com/erev0s/VAmPI",
+    "installing": [
+      "pip install -r requirements.txt"
+    ],
+    "description": "Problem: Vulnerable REST API with OWASP top 10 vulnerabilities for security testing\n\nMain modules: - Based on OWASP Top 10 vulnerabilities for APIs. - OpenAPI3 specs and Postman Collection included. - Global switch on/off to have a vulnerable environment or not. - Token-Based Authentication (Adjust lifetime from within app.py) - Available Swagger UI to directly interact with the API VAmPI's flow of actions is going like this: an unregistered user can see minimal information about the dummy users included in the API. A user can register and then login to be allowed using the token received during login to post a book. For a book posted the data accepted are the title and a secret about that book. Each book is unique for every user and only the owner of the book should be allowed to view the secret. A quick rundown of the actions included can be seen in the following table: | **Action** | **Path** | **Details** | |:----------:|:-----------------------------:|:--------------------------------------------------:| | GET | /createdb | Creates and populates the database with dummy data | | GET | / | VAmPI home | | GET | /me | Displays the user that is logged in | | GET | /users/v1 | Displays all users with basic information | | GET | /users/v1/_debug | Displays all details for all users | | POST | /users/v1/register | Register new user | | POST | /users/v1/login | Login to VAmPI | | GET | /users/v1/{username} | Displays user by username | | DELETE | /users/v1/{username} | Deletes user by username (Only Admins) | | PUT | /users/v1/{username}/email | Update a single users email | | PUT | /users/v1/{username}/password | Update users password | | GET | /books/v1 | Retrieves all books | | POST | /books/v1 | Add new book | | GET | /books/v1/{book} | Retrieves book by title along with secret | For more details you can either run VAmPI and visit `http://127.0.0.1:5000/ui/` or use a\n\nUsage: Install with: pip install -r requirements.txt",
+    "tags": [
+      "api",
+      "api-rest",
+      "security-tools",
+      "vulnerable-web-app"
+    ],
+    "category": "coding",
+    "language": "Python",
+    "stars": 1364,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-10T06:36:25.591788+00:00"
+  },
+  {
     "name": "confident-ai/deepeval",
     "link": "https://github.com/confident-ai/deepeval",
     "installing": [
