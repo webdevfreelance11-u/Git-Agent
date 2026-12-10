@@ -1,5 +1,35 @@
 [
   {
+    "name": "kLOsk/adloop",
+    "link": "https://github.com/kLOsk/adloop",
+    "installing": [
+      "pip install adloop",
+      "git clone https://github.com/kLOsk/adloop.git",
+      "uv sync",
+      "pip install ."
+    ],
+    "description": "Problem: Google Ads MCP server for Claude, ChatGPT and Cursor, with Microsoft Advertising, Reddit Ads, GA4 and Tag Manager. Every change is previewed first.\n\nMain modules: ``` src/adloop/ ├── __init__.py # Entry point — routes 'adloop init' to wizard, otherwise starts MCP server ├── server.py # FastMCP server — every tool registration with safety annotations and toolset tags ├── config.py # Config loader (~/.adloop/config.yaml) ├── auth.py # OAuth 2.0 flow (user-supplied credentials, headless fallback) + service accounts; GA4 / Ads / GTM scopes ├── cli.py # Interactive 'adloop init' setup wizard ├── crossref.py # Cross-reference tools (GA4 + Ads + GTM combined analysis) ├── tracking.py # Tracking validation + code generation tools ├── ga4/ │ ├── client.py # GA4 Data + Admin API clients │ ├── reports.py # Account summaries, reports, realtime │ └── tracking.py # Event discovery ├── ads/ │ ├── client.py # Google Ads API client (version-pinned) + retry/backoff for rate limits │ ├── gaql.py # GAQL query execution with human-readable error parsing │ ├── read.py # Campaign, ad, keyword, search term, negative keyword, shared sets, recommendations, audience reads │ ├── pmax.py # Performance Max tools — campaign/asset group performance, asset labels, top combinations │ ├── write.py # Draft campaign, RSA, keywords; pause, enable, remove, confirm │ └── forecast.py # Budget estimation + keyword discovery via Keyword Planner API ├── gtm/ │ ├── client.py # Google Tag Manager API v2 client │ └── read.py # Live container fetching, tag/trigger/variable parsing, workspace diff, version history ├── reddit/ │ ├── auth.py # Reddit OAuth2 (own app, permanent refresh token, loopback flow for adloop init) │ ├── client.py # Reddit Ads API v3 REST client — bearer refresh, per-user rate limits, pagination │ ├── read.py # Accounts, campaigns, ad groups, ads, performance reports, pixels, targeting lookups │ └── write.py # Draft/preflight/apply for status, budget, bid,\n\nUsage: Every tool exists because of an actual problem hit while running real Google Ads campaigns. The cross-reference tools exist because we kept manually asking the AI to \"get Ads data, then get GA4 data, then compare them\" — so we automated the join. The Broad Match + Manual CPC safety rule exists because the AI once created that exact combination and wasted budget. The GDPR consent awareness exists because the AI kept diagnosing normal EU cookie rejection as broken tracking. The best features come from real workflows. If you're using AdLoop and find yourself wishing it could do something it can't, **open an issue describing your situation** — not just \"add feature X\" but \"I was trying to do Y and couldn't because Z.\" The context matters more than the request.",
+    "tags": [
+      "ai",
+      "bing-ads",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "ga4",
+      "google-ads",
+      "google-ads-api",
+      "google-ads-mcp",
+      "google-analytics"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 309,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-10T23:50:24.593802+00:00"
+  },
+  {
     "name": "vllm-project/llm-compressor",
     "link": "https://github.com/vllm-project/llm-compressor",
     "installing": [

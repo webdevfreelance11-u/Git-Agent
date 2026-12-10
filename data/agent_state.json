@@ -305,20 +305,20 @@
     "https://github.com/microsoft/LLMLingua",
     "https://github.com/confident-ai/deepeval",
     "https://github.com/erev0s/VAmPI",
-    "https://github.com/vllm-project/llm-compressor"
+    "https://github.com/vllm-project/llm-compressor",
+    "https://github.com/kLOsk/adloop"
   ],
-  "last_run": "2026-12-10T06:37:19.117477+00:00",
-  "last_run_id": "run-a63ded19296c",
+  "last_run": "2026-12-10T23:51:10.537074+00:00",
+  "last_run_id": "run-d5789565ef15",
   "last_counts": {
-    "saved": 2,
-    "skipped": 299,
-    "failed": 58,
-    "run": 2,
-    "day": 2,
+    "saved": 1,
+    "skipped": 301,
+    "failed": 59,
+    "run": 1,
+    "day": 1,
     "per_category": {
-      "coding": 1,
-      "ai": 1
+      "marketing": 1
     }
   },
-  "runs": 48
+  "runs": 49
 }
