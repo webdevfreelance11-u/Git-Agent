@@ -1,5 +1,32 @@
 [
   {
+    "name": "mnfst/llm-gateway",
+    "link": "https://github.com/mnfst/llm-gateway",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Take control of your AI infrastructure. --- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, Dockerfile.heroku, LICENSE, README.md, SECURITY.md, app.json, codecov.yml, contracts, credentials, dashboard-redesign-brief.md, deploy, design-system, docker, docs, eslint.config.mjs, heroku.yml, integrations, nodes, package-lock.json, package.json, packages, railway.toml\n\nUsage: Install with: npm install",
+    "tags": [
+      "ai",
+      "ai-",
+      "ai-sdk",
+      "anthropic",
+      "byok",
+      "cost-tracking",
+      "gateway",
+      "hermes-agent",
+      "llm-observability",
+      "llm-router"
+    ],
+    "category": "ai",
+    "language": "TypeScript",
+    "stars": 7701,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-11T14:07:15.270710+00:00"
+  },
+  {
     "name": "kLOsk/adloop",
     "link": "https://github.com/kLOsk/adloop",
     "installing": [
