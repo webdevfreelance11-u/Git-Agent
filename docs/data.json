@@ -1,5 +1,29 @@
 [
   {
+    "name": "kostja94/marketing-skills",
+    "link": "https://github.com/kostja94/marketing-skills",
+    "installing": [],
+    "description": "Problem: Agent Skills for Marketing — SEO, Social, Influencer & More. 160+ open-source skills for SEO, content, 40+ page types, paid ads, channels, and strategies. Add project context; get tailored, production-ready output. Cursor, Claude Code, OpenClaw — no lock-in.\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, docs, scripts, skills, templates\n\nUsage: Install a focused set of skills for the task: ```bash npx skills add kostja94/marketing-skills \\ --skill seo-strategy keyword-research content-strategy ``` Then give your agent a real assignment: ```text Use seo-strategy to create a prioritized SEO plan for this product. Read {project}.md and the current website first. Separate verified facts, assumptions, opportunities, and next actions. ``` Other useful commands: ```bash",
+    "tags": [
+      "agent-skills",
+      "cursor",
+      "growth-marketing",
+      "marketing",
+      "seo",
+      "skills-sh",
+      "vibe-coding"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 1186,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-12T23:48:04.450762+00:00"
+  },
+  {
     "name": "graphql-editor/graphql-editor",
     "link": "https://github.com/graphql-editor/graphql-editor",
     "installing": [

@@ -308,10 +308,11 @@
     "https://github.com/vllm-project/llm-compressor",
     "https://github.com/kLOsk/adloop",
     "https://github.com/mnfst/llm-gateway",
-    "https://github.com/graphql-editor/graphql-editor"
+    "https://github.com/graphql-editor/graphql-editor",
+    "https://github.com/kostja94/marketing-skills"
   ],
-  "last_run": "2026-12-12T07:28:18.678610+00:00",
-  "last_run_id": "run-992948e691be",
+  "last_run": "2026-12-12T23:48:49.323580+00:00",
+  "last_run_id": "run-2e126cbba40e",
   "last_counts": {
     "saved": 1,
     "skipped": 301,
@@ -319,8 +320,8 @@
     "run": 1,
     "day": 1,
     "per_category": {
-      "coding": 1
+      "marketing": 1
     }
   },
-  "runs": 51
+  "runs": 52
 }
