@@ -307,19 +307,20 @@
     "https://github.com/erev0s/VAmPI",
     "https://github.com/vllm-project/llm-compressor",
     "https://github.com/kLOsk/adloop",
-    "https://github.com/mnfst/llm-gateway"
+    "https://github.com/mnfst/llm-gateway",
+    "https://github.com/graphql-editor/graphql-editor"
   ],
-  "last_run": "2026-12-11T14:07:15.287616+00:00",
-  "last_run_id": "run-a6fe461f1c7d",
+  "last_run": "2026-12-12T07:28:18.678610+00:00",
+  "last_run_id": "run-992948e691be",
   "last_counts": {
     "saved": 1,
-    "skipped": 302,
+    "skipped": 301,
     "failed": 59,
     "run": 1,
     "day": 1,
     "per_category": {
-      "ai": 1
+      "coding": 1
     }
   },
-  "runs": 50
+  "runs": 51
 }

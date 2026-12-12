@@ -1,5 +1,30 @@
 [
   {
+    "name": "graphql-editor/graphql-editor",
+    "link": "https://github.com/graphql-editor/graphql-editor",
+    "installing": [
+      "npm i -D worker-loader css-loader file-loader webpack",
+      "npm i  graphql-editor react react-dom monaco-editor @monaco-editor/react",
+      "npm install"
+    ],
+    "description": "Problem: Graph sorcery, that makes reading GraphQL schemas easier! [](https://github.com/graphql-editor/graphql-editor/blob/master/LICENSE.md) [](https://github.com/graphql-editor/graphql-editor/stargazers) [](https://www.npmjs.com/package/graphql-editor) [](https://www.npmjs.com/package/graphql-editor) [](https://twitter.com/GraphQLEditor) **[Website](https://graphqleditor.com)**&nbsp;&nbsp;|&nbsp;&nbsp;**[Documentation](https://graphqleditor.com/docs)**&nbsp;&nbsp;|&nbsp;&nbsp;**[Discord](https://discord.gg/wVcZdmd)** GraphQLEditor makes it easier to understand GraphQL schemas. Create a schema by using visual blocks system. GraphQL Editor will transform them into code. With GraphQL Editor you can create visual diagrams without writing any code or present your schema in a nice way! GraphQL Editor is Graph based system for reading and designing the GraphQL schema > GraphQL Editor is a GraphQL visualizer and designer. It allows you to create and display GraphQL schemas as a visual graph.\n\nMain modules: - Visual GraphQL Editing. - GraphQL Monaco based IDE - Selection observer. When node is clicked in visual Graph it automatically scrolls the code to the same node. When cursor is moved in code space - Automatically bound interfaces. When interface is implemented on type fields of the interface add to the type. If it is already implemented editing interface edits all implementing nodes - Writing,generating and displaying GraphQL Documentation in markdown. Generating GraphQL docs out of GraphQL descriptions in markdown - Comparing different versions of GraphQL schemas with special node-sort sorting nodes and its fields to show the real difference in GraphQL Schema on AST omitting line numbers\n\nUsage: ``` npm i -D worker-loader css-loader file-loader webpack ``` ``` npm i graphql-editor react react-dom monaco-editor @monaco-editor/react ```",
+    "tags": [
+      "graphql",
+      "ide",
+      "playground",
+      "tool",
+      "tools",
+      "visualisation"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 6061,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-12T07:27:55.668365+00:00"
+  },
+  {
     "name": "mnfst/llm-gateway",
     "link": "https://github.com/mnfst/llm-gateway",
     "installing": [
