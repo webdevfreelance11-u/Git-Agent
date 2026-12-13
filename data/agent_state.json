@@ -309,19 +309,20 @@
     "https://github.com/kLOsk/adloop",
     "https://github.com/mnfst/llm-gateway",
     "https://github.com/graphql-editor/graphql-editor",
-    "https://github.com/kostja94/marketing-skills"
+    "https://github.com/kostja94/marketing-skills",
+    "https://github.com/skyzh/tiny-llm"
   ],
-  "last_run": "2026-12-12T23:48:49.323580+00:00",
-  "last_run_id": "run-2e126cbba40e",
+  "last_run": "2026-12-13T12:15:18.425209+00:00",
+  "last_run_id": "run-fd3fbf5fd9b8",
   "last_counts": {
     "saved": 1,
-    "skipped": 301,
+    "skipped": 303,
     "failed": 59,
     "run": 1,
     "day": 1,
     "per_category": {
-      "marketing": 1
+      "ai": 1
     }
   },
-  "runs": 52
+  "runs": 53
 }

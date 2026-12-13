@@ -1,5 +1,29 @@
 [
   {
+    "name": "skyzh/tiny-llm",
+    "link": "https://github.com/skyzh/tiny-llm",
+    "installing": [
+      "pip install ."
+    ],
+    "description": "Problem: Apple silicon provides a practical local environment with one shared memory space and direct access to Metal kernels. Students can inspect the complete path on one machine instead of depending on an expensive CUDA GPU setup. Qwen3-4B is large enough to expose real weight-bandwidth, attention, and cache costs, but small enough to iterate on locally. Its grouped-query attention, QK normalization, BF16 activations, and 4-bit weights also keep the exercises close to current model-serving work.\n\nMain modules: Top-level directories and files: AGENTS.md, LICENSE, README.md, agent.py, agent_cli_receipts.py, batch-main.py, benches, benchmark_results, book, docs, main.py, model_names.py, pdm.lock, pyproject.toml, scripts, src, tests, tests_refsol, week4-capstone.py, week4_fixture.py, week4_live_fixture.py\n\nUsage: Install with: pip install .",
+    "tags": [
+      "course",
+      "large-language-model",
+      "llm",
+      "python",
+      "qwen",
+      "serving",
+      "vllm"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 5854,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-13T12:15:18.401435+00:00"
+  },
+  {
     "name": "kostja94/marketing-skills",
     "link": "https://github.com/kostja94/marketing-skills",
     "installing": [],
