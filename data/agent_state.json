@@ -311,19 +311,20 @@
     "https://github.com/graphql-editor/graphql-editor",
     "https://github.com/kostja94/marketing-skills",
     "https://github.com/skyzh/tiny-llm",
-    "https://github.com/everyinfra/seo-skills"
+    "https://github.com/everyinfra/seo-skills",
+    "https://github.com/mishushakov/llm-scraper"
   ],
-  "last_run": "2026-12-14T04:13:00.652670+00:00",
-  "last_run_id": "run-f4c729b82a79",
+  "last_run": "2026-12-14T22:04:44.420841+00:00",
+  "last_run_id": "run-61fa80f5dbd1",
   "last_counts": {
     "saved": 1,
-    "skipped": 298,
+    "skipped": 306,
     "failed": 59,
     "run": 1,
     "day": 1,
     "per_category": {
-      "marketing": 1
+      "ai": 1
     }
   },
-  "runs": 54
+  "runs": 55
 }
