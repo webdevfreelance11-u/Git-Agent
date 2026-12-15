@@ -1,5 +1,32 @@
 [
   {
+    "name": "seranking/seo-skills",
+    "link": "https://github.com/seranking/seo-skills",
+    "installing": [
+      "git clone --depth 1 https://github.com/seranking/seo-skills.git"
+    ],
+    "description": "Problem: Claude SEO Skills — production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap, GEO, and more.\n\nMain modules: Top-level directories and files: CHANGELOG.md, CONTRIBUTING.md, LICENSE, README.md, directory-edition, examples, extensions, icon.png, install.sh, mcp.json, schemas, scripts, skills\n\nUsage: Pick the first option that fits.",
+    "tags": [
+      "agent-skills",
+      "ai-search",
+      "answer-engine-optimization",
+      "anthropic",
+      "backlinks",
+      "claude",
+      "claude-code",
+      "claude-plugin",
+      "claude-skills",
+      "content-brief"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 231,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-15T16:30:32.053488+00:00"
+  },
+  {
     "name": "mishushakov/llm-scraper",
     "link": "https://github.com/mishushakov/llm-scraper",
     "installing": [

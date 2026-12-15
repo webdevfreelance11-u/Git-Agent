@@ -312,19 +312,20 @@
     "https://github.com/kostja94/marketing-skills",
     "https://github.com/skyzh/tiny-llm",
     "https://github.com/everyinfra/seo-skills",
-    "https://github.com/mishushakov/llm-scraper"
+    "https://github.com/mishushakov/llm-scraper",
+    "https://github.com/seranking/seo-skills"
   ],
-  "last_run": "2026-12-14T22:04:44.420841+00:00",
-  "last_run_id": "run-61fa80f5dbd1",
+  "last_run": "2026-12-15T16:30:51.809328+00:00",
+  "last_run_id": "run-cda448990388",
   "last_counts": {
     "saved": 1,
-    "skipped": 306,
+    "skipped": 296,
     "failed": 59,
     "run": 1,
     "day": 1,
     "per_category": {
-      "ai": 1
+      "marketing": 1
     }
   },
-  "runs": 55
+  "runs": 56
 }
