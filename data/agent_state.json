@@ -317,17 +317,15 @@
     "https://github.com/Zen-Labs-Corp/hatamoto",
     "https://github.com/JoeanAmier/XHS-Downloader"
   ],
-  "last_run": "2026-12-18T04:29:55.027224+00:00",
-  "last_run_id": "run-b2efd4956e2e",
+  "last_run": "2026-12-18T11:00:03.665425+00:00",
+  "last_run_id": "run-305da1382c94",
   "last_counts": {
-    "saved": 1,
-    "skipped": 290,
-    "failed": 59,
-    "run": 1,
-    "day": 1,
-    "per_category": {
-      "coding": 1
-    }
+    "saved": 0,
+    "skipped": 297,
+    "failed": 60,
+    "run": 0,
+    "day": 0,
+    "per_category": {}
   },
-  "runs": 64
+  "runs": 65
 }
