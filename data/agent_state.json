@@ -318,17 +318,15 @@
     "https://github.com/JoeanAmier/XHS-Downloader",
     "https://github.com/openai/openai-realtime-agents"
   ],
-  "last_run": "2026-12-20T10:39:33.022003+00:00",
-  "last_run_id": "run-601ba3c05bc4",
+  "last_run": "2026-12-20T16:00:09.508788+00:00",
+  "last_run_id": "run-2b4bf6fee877",
   "last_counts": {
-    "saved": 1,
-    "skipped": 290,
-    "failed": 59,
-    "run": 1,
-    "day": 1,
-    "per_category": {
-      "coding": 1
-    }
+    "saved": 0,
+    "skipped": 297,
+    "failed": 60,
+    "run": 0,
+    "day": 0,
+    "per_category": {}
   },
-  "runs": 75
+  "runs": 76
 }
