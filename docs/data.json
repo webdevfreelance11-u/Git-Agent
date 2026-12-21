@@ -1,5 +1,59 @@
 [
   {
+    "name": "Astrid896/seo-scraping-kit",
+    "link": "https://github.com/Astrid896/seo-scraping-kit",
+    "installing": [],
+    "description": "Problem: Search optimization, browser automation, and growth engineering Agent Skills for Technical SEO, structured data, web scraping, and cloud sandboxes.\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, LICENSE, README.md, skills\n\nUsage: Install any individual skill directly with the [`skills`](https://www.npmjs.com/package/skills) CLI: ```bash npx skills add Astrid896/seo-scraping-kit@seo ``` Or install interactively across all skills in this repository: ```bash npx skills add Astrid896/seo-scraping-kit ``` ---",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-skills",
+      "cline",
+      "codex",
+      "copywriting",
+      "cursor",
+      "cursor-rules"
+    ],
+    "category": "marketing",
+    "language": "JavaScript",
+    "stars": 385,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-21T17:00:16.965829+00:00"
+  },
+  {
+    "name": "bakerstacktrace8584/marketing-debug-kit",
+    "link": "https://github.com/bakerstacktrace8584/marketing-debug-kit",
+    "installing": [],
+    "description": "Problem: Production Agent Skills for Marketing & Debug Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).\n\nMain modules: Top-level directories and files: LICENSE, README.md, skills\n\nUsage: Install any individual skill directly with the [`skills`](https://www.npmjs.com/package/skills) CLI: ```bash npx skills add bakerstacktrace8584/marketing-debug-kit@marketing ``` Or install interactively across all skills in this repository: ```bash npx skills add bakerstacktrace8584/marketing-debug-kit ``` ---",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "claude-skills",
+      "cline",
+      "codex",
+      "cursor",
+      "cursor-rules",
+      "cursorrules"
+    ],
+    "category": "ai",
+    "language": "JavaScript",
+    "stars": 385,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-21T17:00:15.551590+00:00"
+  },
+  {
     "name": "openai/openai-realtime-agents",
     "link": "https://github.com/openai/openai-realtime-agents",
     "installing": [
