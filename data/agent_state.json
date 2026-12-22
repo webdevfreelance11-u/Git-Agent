@@ -318,17 +318,22 @@
     "https://github.com/JoeanAmier/XHS-Downloader",
     "https://github.com/openai/openai-realtime-agents",
     "https://github.com/bakerstacktrace8584/marketing-debug-kit",
-    "https://github.com/Astrid896/seo-scraping-kit"
+    "https://github.com/Astrid896/seo-scraping-kit",
+    "https://github.com/openai/openai-fm",
+    "https://github.com/Layout-Parser/layout-parser"
   ],
-  "last_run": "2026-12-22T11:08:17.451492+00:00",
-  "last_run_id": "run-532fcc7ae6bf",
+  "last_run": "2026-12-22T18:55:44.394042+00:00",
+  "last_run_id": "run-ad8beffb0248",
   "last_counts": {
-    "saved": 0,
+    "saved": 2,
     "skipped": 299,
-    "failed": 60,
-    "run": 0,
-    "day": 0,
-    "per_category": {}
+    "failed": 58,
+    "run": 2,
+    "day": 2,
+    "per_category": {
+      "coding": 1,
+      "ai": 1
+    }
   },
-  "runs": 84
+  "runs": 85
 }

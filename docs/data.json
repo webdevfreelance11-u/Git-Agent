@@ -1,5 +1,55 @@
 [
   {
+    "name": "Layout-Parser/layout-parser",
+    "link": "https://github.com/Layout-Parser/layout-parser",
+    "installing": [
+      "pip install layoutparser # Install the base layoutparser library with",
+      "pip install \"layoutparser[layoutmodels]\" # Install DL layout model toolkit",
+      "pip install \"layoutparser[ocr]\" # Install OCR toolkit",
+      "pip install ."
+    ],
+    "description": "Problem: A unified toolkit for Deep Learning Based Document Image Analysis ---\n\nMain modules: Top-level directories and files: LICENSE, MANIFEST.in, README.md, dev-requirements.txt, docs, examples, installation.md, setup.cfg, setup.py, src, tests, tests_deps\n\nUsage: After several major updates, layoutparser provides various functionalities and deep learning models from different backends. But it still easy to install layoutparser, and we designed the installation method in a way such that you can choose to install only the needed dependencies for your project: ```bash pip install layoutparser # Install the base layoutparser library with pip install \"layoutparser[layoutmodels]\" # Install DL layout model toolkit pip install \"layoutparser[ocr]\" # Install OCR toolkit ``` Extra steps are needed if you want to use Detectron2-based models. Please check [installation.md](installation.md) for additional details on layoutparser installation.",
+    "tags": [
+      "computer-vision",
+      "deep-learning",
+      "detectron2",
+      "document-image-processing",
+      "document-layout-analysis",
+      "layout-analysis",
+      "layout-detection",
+      "layout-parser",
+      "object-detection",
+      "ocr"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 5778,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-22T18:55:16.554786+00:00"
+  },
+  {
+    "name": "openai/openai-fm",
+    "link": "https://github.com/openai/openai-fm",
+    "installing": [
+      "git clone https://github.com/openai/openai-fm.git",
+      "npm ci",
+      "npm install"
+    ],
+    "description": "Problem: Code for openai.fm, a demo for the OpenAI Speech API\n\nMain modules: Top-level directories and files: AGENTS.md, LICENSE, README.md, eslint.config.mjs, global.d.ts, next.config.ts, package-lock.json, package.json, playwright.config.ts, postcss.config.mjs, public, scripts, src, tailwind.config.mjs, tests, tsconfig.json\n\nUsage: The code view exports the same `response.create` event as the server. JSON shows the message to send after opening an authenticated [Realtime WebSocket](https://developers.openai.com/api/docs/guides/realtime-websocket). This replaces the old cURL example. To run a copied example in a trusted local directory, set `OPENAI_API_KEY` in your shell. For Python 3.10+, install `python -m pip install \"websockets>=15\"`. For Node.js 22, run `npm install ws` and save the example as `speech.mjs`. Each example writes `speech.wav`, overwriting any existing file. Review scripts from shared links before running them.",
+    "tags": [],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 2941,
+    "license": "MIT",
+    "missing_fields": [
+      "tags"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-22T18:54:34.602688+00:00"
+  },
+  {
     "name": "Astrid896/seo-scraping-kit",
     "link": "https://github.com/Astrid896/seo-scraping-kit",
     "installing": [],
