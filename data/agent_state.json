@@ -323,8 +323,8 @@
     "https://github.com/Layout-Parser/layout-parser",
     "https://github.com/Mesh-LLM/mesh-llm"
   ],
-  "last_run": "2026-12-23T05:14:22.561338+00:00",
-  "last_run_id": "run-df2a2d9a843c",
+  "last_run": "2026-12-23T13:20:13.526883+00:00",
+  "last_run_id": "run-f911f8b961d2",
   "last_counts": {
     "saved": 0,
     "skipped": 301,
@@ -333,5 +333,5 @@
     "day": 0,
     "per_category": {}
   },
-  "runs": 87
+  "runs": 88
 }
