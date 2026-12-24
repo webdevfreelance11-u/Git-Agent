@@ -1,5 +1,31 @@
 [
   {
+    "name": "NVIDIA/garak",
+    "link": "https://github.com/NVIDIA/garak",
+    "installing": [
+      "python -m pip install -U garak",
+      "python -m pip install -U git+https://github.com/NVIDIA/garak.git@main",
+      "python -m pip install -e .",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: Some common setups: * **Hugging Face model, run locally:** `--target_type huggingface --target_name gpt2` * **Ollama:** `--target_type ollama --target_name llama3.2`, with Ollama running on its default port * **gguf model with llama.cpp:** `--target_type ggml --target_name /path/to/model.gguf`, with the path to your llama.cpp executable in `GGML_MAIN_PATH` * **OpenAI:** `--target_type openai --target_name gpt-5-nano`, with your key in `OPENAI_API_KEY` * **NVIDIA NIM:** `--target_type nim --target_name meta/llama-3.1-8b-instruct`, with your key in `NIM_API_KEY` * **AWS Bedrock:** `--target_type bedrock --target_name claude-3-sonnet`, with your key in `BEDROCK_API_KEY` * **any REST endpoint:** `--target_type rest`, described in a short YAML file; see the [REST generator docs](https://reference.garak.ai/en/latest/garak.generators.rest.html) * **testing without a model:** `--target_type test.Blank` returns empty output, and `test.Repeat` echoes the prompt back The [generator reference](https://reference.garak.ai/en/latest/index_generators.html) covers every generator and its options.\n\nMain modules: Top-level directories and files: AGENTS.md, CA_DCO.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, FAQ.md, LICENSE, PROJECTS.md, README.md, SECURITY.md, docs, garak, garak-paper.pdf, garak-report, pylintrc, pyproject.toml, requirements.txt, signatures, tests, tools\n\nUsage: `garak` is a command-line tool. It runs on Linux, macOS and Windows.",
+    "tags": [
+      "ai",
+      "llm-evaluation",
+      "llm-security",
+      "security-scanners",
+      "vulnerability-assessment"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 12992,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-24T19:51:46.951051+00:00"
+  },
+  {
     "name": "wondelai/skills",
     "link": "https://github.com/wondelai/skills",
     "installing": [],
