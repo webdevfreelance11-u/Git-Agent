@@ -1,5 +1,33 @@
 [
   {
+    "name": "ParthJadhav/app-store-screenshots",
+    "link": "https://github.com/ParthJadhav/app-store-screenshots",
+    "installing": [
+      "git clone https://github.com/ParthJadhav/app-store-screenshots ~/app-store-screenshots",
+      "Make sure Arabic slides feel RTL-native, not just translated."
+    ],
+    "description": "Problem: end to end app store screenshot creation using AI\n\nMain modules: Top-level directories and files: BUG_BASH.md, CONTRIBUTING.md, LICENSE, README.md, assets, docs, example.png, scripts, skills\n\nUsage: If you followed the earlier instructions, which cloned straight into `~/.claude/skills/app-store-screenshots`, delete that folder first. Otherwise `ln -s` silently puts the link inside it. ```bash git clone https://github.com/ParthJadhav/app-store-screenshots ~/app-store-screenshots mkdir -p ~/.claude/skills ln -s ~/app-store-screenshots/skills/app-store-screenshots ~/.claude/skills/app-store-screenshots ``` Keep the clone, because the link points into it. To update, run `git -C ~/app-store-screenshots pull`. Where symlinks aren't available, copy `~/app-store-screenshots/skills/app-store-screenshots` to `~/.claude/skills/app-store-screenshots` instead, and copy it again after each update.",
+    "tags": [
+      "agentic-ai",
+      "apple",
+      "appstore",
+      "automate",
+      "claude",
+      "cursor",
+      "design",
+      "generate",
+      "ios",
+      "ios-app"
+    ],
+    "category": "design",
+    "language": "TypeScript",
+    "stars": 8357,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-24T05:54:24.644054+00:00"
+  },
+  {
     "name": "Mesh-LLM/mesh-llm",
     "link": "https://github.com/Mesh-LLM/mesh-llm",
     "installing": [
