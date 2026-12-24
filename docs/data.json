@@ -1,5 +1,32 @@
 [
   {
+    "name": "wondelai/skills",
+    "link": "https://github.com/wondelai/skills",
+    "installing": [],
+    "description": "Problem: Intrinsic motivation science: Autonomy, Mastery, Purpose (AMP). Design products, features, and teams that tap into what truly motivates people — replacing carrot-and-stick with lasting engagement. **About the author:** [Daniel H. Pink](https://x.com/DanielPink) is the author of seven books including four New York Times bestsellers. [*\"Drive\"*](https://www.amazon.com/Drive-Surprising-Truth-About-Motivates/dp/1594484805?tag=wondelai00-20) has been translated into over 40 languages and fundamentally changed how organizations think about motivation. Pink's TED Talk on the science of motivation has over 45 million views. **Use when you need to:** - Design features that leverage intrinsic motivation - Create progress systems that support mastery - Craft purpose-driven messaging and missions - Audit if product mechanics undermine autonomy - Design team structures and incentives with AMP principles - Understand why gamification fails - Replace carrot-and-stick approaches with intrinsic motivation - Re-engage a disengaged team when rewards and incentives aren't working **Example prompts:** - *\"Audit our gamification system—is it intrinsic or extrinsic motivation? Use drive-motivation skill.\"* - *\"How can we add mastery progression to our learning platform? Use drive-motivation skill.\"* - *\"Our users disengage after the first week. Diagnose using AMP. Use drive-motivation skill.\"* - *\"Design team incentives that support autonomy instead of controlling behavior. Use drive-motivation skill.\"* ---\n\nMain modules: Top-level directories and files: 37signals-way, CLAUDE.md, EXAMPLES.md, LICENSE, README.md, architecture-optimization, blue-ocean-strategy, clean-architecture, clean-code, cold-start-problem, contagious, continuous-discovery, conversion-optimization, create-app, create-business, create-website, cro-methodology, crossing-the-chasm, ddia-systems, design-code-architecture, design-everyday-things, design-sprint, docs, domain-driven-design, drive-motivation\n\nUsage: /plugin install product-strategy@wondelai-skills # Jobs to Be Done, Negotiation, Mom Test /plugin install ux-design@wondelai-skills # Refactoring UI, iOS HIG, UX Heuristics, Hooked, Improve Retention, Web Typography, Top Design, Design of Everyday Things, Lean UX, Microinteractions, Steve Jobs Design Review /plugin install marketing-cro@wondelai-skills # CRO Methodology, StoryBrand, Scorecard Marketing, Contagious, 1-Page Marketing /plugin install sales-influence@wondelai-skills # Influence Psychology, Predictable Revenue, Made to Stick, $100M Offers /plugin install product-innovation@wondelai-skills # Lean Startup, Design Sprint, Design of Everyday Things, Inspired, Continuous Discovery, 37signals Way /plugin install strategy-growth@wondelai-skills # Crossing the Chasm, Blue Ocean Strategy, Traction/EOS, Obviously Awesome /plugin install team-motivation@wondelai-skills # Drive (Autonomy, Mastery, Purpose) /plugin install code-craftsmanship@wondelai-skills # Clean Code, Refactoring Patterns, Software Design Philosophy, Pragmatic Programmer, DDD, Working with Legacy Code, Google Docs Style, Harness Audit /plugin install systems-architecture@wondelai-skills # DDIA, System Design, Clean Architecture, Release It!, High Performance Browser Networking /plugin install metaskills@wondelai-skills # 14 guided journeys: create/improve/grow a business, website, or app + code quality, tech debt, architecture, conversion, optimization; plus the hillclimb quality loop ```",
+    "tags": [
+      "agent-skills",
+      "ai-skills",
+      "business",
+      "claude-code",
+      "claude-code-marketplace",
+      "claude-code-plugin",
+      "claude-code-skills",
+      "claude-plugins",
+      "claude-skills",
+      "code-quality"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 3811,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-24T13:28:41.598166+00:00"
+  },
+  {
     "name": "ParthJadhav/app-store-screenshots",
     "link": "https://github.com/ParthJadhav/app-store-screenshots",
     "installing": [
