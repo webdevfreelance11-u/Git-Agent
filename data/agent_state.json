@@ -327,17 +327,15 @@
     "https://github.com/NVIDIA/garak",
     "https://github.com/affaan-m/ECC"
   ],
-  "last_run": "2026-12-24T23:59:33.797174+00:00",
-  "last_run_id": "run-179549a2eb97",
+  "last_run": "2026-12-25T05:44:21.078737+00:00",
+  "last_run_id": "run-62f425be01b6",
   "last_counts": {
-    "saved": 1,
-    "skipped": 307,
-    "failed": 59,
-    "run": 1,
-    "day": 1,
-    "per_category": {
-      "ai": 1
-    }
+    "saved": 0,
+    "skipped": 302,
+    "failed": 60,
+    "run": 0,
+    "day": 0,
+    "per_category": {}
   },
-  "runs": 94
+  "runs": 95
 }
