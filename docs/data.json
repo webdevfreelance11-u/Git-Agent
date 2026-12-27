@@ -1,5 +1,27 @@
 [
   {
+    "name": "Shubhamsaboo/awesome-llm-apps",
+    "link": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "installing": [
+      "git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git",
+      "npm install"
+    ],
+    "description": "Problem: AI agents, skills, and RAG apps built with Gemini, OpenAI GPT, Claude, and open-source models. **100% free and open source.** Clone&nbsp;it,&nbsp;ship&nbsp;it,&nbsp;sell&nbsp;it. [🚀 Quick start](#-quick-start) · [📂 All templates](#-browse-all-templates) · [📖 Tutorials](https://www.theunwindai.com)\n\nMain modules: Top-level directories and files: CONTRIBUTING.md, LICENSE, README.md, SECURITY.md, advanced_ai_agents, advanced_llm_apps, agent_skills, ai_agent_framework_crash_course, always_on_agents, docs, generative_ui_agents, mcp_ai_agents, plugins, rag_tutorials, starter_ai_agents, voice_ai_agents\n\nUsage: Install the Project Graveyard skill in your coding agent: ```bash npx skills add https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/agent_skills/project-graveyard ``` Then ask it: *\"why do I never finish my side projects?\"* Or run [ExcaliFlow Live](voice_ai_agents/excaliflow_live/) (Node.js 22+). Open `http://127.0.0.1:4188` to draw right away, or set `GEMINI_API_KEY` in `.env` for voice (API usage may cost money). ```bash git clone https://github.com/Shubhamsaboo/awesome-llm-apps.git cd awesome-llm-apps/voice_ai_agents/excaliflow_live npm install npm start ``` > 📬 New templates every week. [Get them in your inbox from Unwind AI](https://www.theunwindai.com).",
+    "tags": [
+      "agents",
+      "llms",
+      "python",
+      "rag"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 149552,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-27T08:26:20.848596+00:00"
+  },
+  {
     "name": "affaan-m/ECC",
     "link": "https://github.com/affaan-m/ECC",
     "installing": [

@@ -325,17 +325,20 @@
     "https://github.com/ParthJadhav/app-store-screenshots",
     "https://github.com/wondelai/skills",
     "https://github.com/NVIDIA/garak",
-    "https://github.com/affaan-m/ECC"
+    "https://github.com/affaan-m/ECC",
+    "https://github.com/Shubhamsaboo/awesome-llm-apps"
   ],
-  "last_run": "2026-12-27T01:17:57.618583+00:00",
-  "last_run_id": "run-884eddfcbaf3",
+  "last_run": "2026-12-27T08:26:25.974055+00:00",
+  "last_run_id": "run-9068f7f5d308",
   "last_counts": {
-    "saved": 0,
+    "saved": 1,
     "skipped": 302,
-    "failed": 60,
-    "run": 0,
-    "day": 0,
-    "per_category": {}
+    "failed": 59,
+    "run": 1,
+    "day": 1,
+    "per_category": {
+      "ai": 1
+    }
   },
-  "runs": 104
+  "runs": 105
 }
