@@ -327,19 +327,20 @@
     "https://github.com/NVIDIA/garak",
     "https://github.com/affaan-m/ECC",
     "https://github.com/Shubhamsaboo/awesome-llm-apps",
-    "https://github.com/DietrichGebert/ponytail"
+    "https://github.com/DietrichGebert/ponytail",
+    "https://github.com/ollama/ollama"
   ],
-  "last_run": "2026-12-27T15:57:37.141100+00:00",
-  "last_run_id": "run-cd537d85ef4e",
+  "last_run": "2026-12-27T20:30:23.597842+00:00",
+  "last_run_id": "run-0a73d6db38c4",
   "last_counts": {
     "saved": 1,
-    "skipped": 308,
+    "skipped": 309,
     "failed": 59,
     "run": 1,
     "day": 1,
     "per_category": {
-      "ai": 1
+      "coding": 1
     }
   },
-  "runs": 106
+  "runs": 107
 }

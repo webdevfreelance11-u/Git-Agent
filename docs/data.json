@@ -1,5 +1,34 @@
 [
   {
+    "name": "ollama/ollama",
+    "link": "https://github.com/ollama/ollama",
+    "installing": [
+      "pip install ollama",
+      "npm i ollama",
+      "go mod download"
+    ],
+    "description": "Problem: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CMakeLists.txt, CMakePresets.json, CONTRIBUTING.md, Dockerfile, LICENSE, LLAMA_CPP_VERSION, MLX_C_VERSION, MLX_VERSION, README.md, SECURITY.md, agent, anthropic, api, apicompattest, app, auth, cmake, cmd, compatmigrate, create, decision, discover, docs\n\nUsage: Install with: go mod download",
+    "tags": [
+      "deepseek",
+      "gemma",
+      "glm",
+      "go",
+      "golang",
+      "gpt-oss",
+      "llama",
+      "llm",
+      "llms",
+      "minimax"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 191615,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-27T20:30:23.577122+00:00"
+  },
+  {
     "name": "DietrichGebert/ponytail",
     "link": "https://github.com/DietrichGebert/ponytail",
     "installing": [
