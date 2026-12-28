@@ -1,5 +1,32 @@
 [
   {
+    "name": "Redocly/redoc",
+    "link": "https://github.com/Redocly/redoc",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: **[Learn what's new in Redoc 3.x →](https://redocly.com/redoc-ce)** **[Redoc 3.x migration guide →](https://redocly.com/docs/redoc/config-migration)**\n\nMain modules: - Responsive three-panel design with menu/scrolling synchronization - Support for OpenAPI 3.2, OpenAPI 3.1, OpenAPI 3.0, and Swagger 2.0 - Support for AsyncAPI 3.x and GraphQL (SDL) — the format is detected from the document - Support for gRPC proto2, proto3 - MCP (Model Context Protocol) server documentation with the [`x-mcp`](https://redocly.com/docs/platform/content/api-docs/openapi-extensions/x-mcp) specification extension - Improved built-in search - **Copy**, **Open in ChatGPT**, and **Open in Claude** actions on every page to work with the docs in your AI assistant - Dark mode and theming with [CSS variables](https://redocly.com/docs/platform/branding/css-variables) - Ability to integrate your API introduction into the side menu - High-level grouping in side menu with the [`x-tagGroups`](https://redocly.com/docs/platform/content/api-docs/openapi-extensions/x-tag-groups) specification extension - [Simple integration with React](https://redocly.com/docs/redoc/v3.x/deployment/react) - Code samples support (with the `x-codeSamples` specification extension)\n\nUsage: Redoc Community Edition is available as an HTML tag, a React component, and via the Redocly CLI (also distributed as a Docker image).",
+    "tags": [
+      "api-documentation",
+      "asyncapi",
+      "documentation-generator",
+      "documentation-tool",
+      "graphql",
+      "grpc",
+      "hacktoberfest",
+      "mcp",
+      "openapi",
+      "openapi-specification"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 26083,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-28T18:44:52.013407+00:00"
+  },
+  {
     "name": "Graphify-Labs/graphify",
     "link": "https://github.com/Graphify-Labs/graphify",
     "installing": [

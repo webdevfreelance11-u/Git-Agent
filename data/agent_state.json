@@ -331,19 +331,20 @@
     "https://github.com/ollama/ollama",
     "https://github.com/Gingiris-1031/gingiris-skills",
     "https://github.com/retlehs/quien",
-    "https://github.com/Graphify-Labs/graphify"
+    "https://github.com/Graphify-Labs/graphify",
+    "https://github.com/Redocly/redoc"
   ],
-  "last_run": "2026-12-28T07:52:18.667789+00:00",
-  "last_run_id": "run-e8b463a7b7a1",
+  "last_run": "2026-12-28T18:45:16.792861+00:00",
+  "last_run_id": "run-6ebf72a02363",
   "last_counts": {
     "saved": 1,
-    "skipped": 311,
+    "skipped": 303,
     "failed": 59,
     "run": 1,
     "day": 1,
     "per_category": {
-      "ai": 1
+      "coding": 1
     }
   },
-  "runs": 109
+  "runs": 110
 }
