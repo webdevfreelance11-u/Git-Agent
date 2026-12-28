@@ -1,5 +1,61 @@
 [
   {
+    "name": "retlehs/quien",
+    "link": "https://github.com/retlehs/quien",
+    "installing": [
+      "brew install quien",
+      "go install github.com/retlehs/quien@latest",
+      "go mod download"
+    ],
+    "description": "Problem: A better whois and domain intelligence toolkit\n\nMain modules: - **RDAP-first lookups** with WHOIS fallback for broad TLD coverage - **IANA referral** for automatic WHOIS server discovery - **IP lookups** with reverse DNS, network info, abuse contacts, and ASN discovery via RDAP - **BGP fallback** for origin ASN/prefix when RDAP does not include ASN data - **PeeringDB enrichment** for ASN context (network/org, peering policy, peering locations, traffic profile, IX/facility counts) - **Mail configuration audit** — MX, SPF (with lookup-count and include/redirect tree expansion), DMARC, DKIM, and BIMI with VMC chain validation - **SEO analysis** — indexability (robots.txt, canonical, sitemap), on-page (title, description, headings, images), structured data (JSON-LD, Open Graph, Twitter Cards), and performance hints (compression, caching, render-blocking resources) - **Core Web Vitals** — LCP, INP, CLS, FCP, and TTFB field data with historical trends via the CrUX API (optional) - **Tech stack detection** including WordPress plugins, JS/CSS frameworks, and external services parsed from HTML - **Automatic retry** with exponential backoff on all lookups - **JSON subcommands** for scripting: `quien whois`, `quien dns`, `quien mail`, `quien tls`, `quien http`, `quien seo`, `quien stack`, `quien all`\n\nUsage: **Homebrew** ``` brew install quien ``` **Ubuntu / Debian** ``` curl -fsSL https://apt.quien.dev/install.sh | sudo sh ``` **Arch Linux (AUR)** ``` yay -S quien ``` **NixOS / Nix (Flake)** ``` nix shell github:retlehs/quien ``` **Go** ``` go install github.com/retlehs/quien@latest ```",
+    "tags": [
+      "asn",
+      "bgp",
+      "bimi",
+      "cli",
+      "core-web-vitals",
+      "cwv",
+      "dkim",
+      "dmarc",
+      "dns",
+      "domain"
+    ],
+    "category": "coding",
+    "language": "Go",
+    "stars": 1325,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-28T00:45:15.824694+00:00"
+  },
+  {
+    "name": "Gingiris-1031/gingiris-skills",
+    "link": "https://github.com/Gingiris-1031/gingiris-skills",
+    "installing": [],
+    "description": "Problem: The hard part of a growth assignment is often choosing what to investigate, what evidence is sufficient and what to deliver. A reusable skill keeps those choices explicit, so a new conversation does not have to reconstruct the method. | Part of the work | What the library provides | What your project supplies | |---|---|---| | Research | A bounded question, source checks and an evidence-to-action structure | Product stage, relevant competitors and access to sources | | Content | Reader payoff, positioning, drafting and channel adaptation | Original material, product facts and voice examples | | Launch | Readiness checks, task ownership and follow-up | A working demo, target user and available team | | Measurement | Metric definitions, comparison windows and decision criteria | Authorized data, a baseline and business context | The method is reusable; the answer should depend on the project. Skills do not supply missing customer evidence, a working integration or an automatic publishing connection.\n\nMain modules: Top-level directories and files: LICENSE, OPENCLAW.md, README.ja.md, README.ko.md, README.md, README.zh-CN.md, TRADEMARKS.md, archive, data, desc.txt, docs, reports, scripts, skills, skills.sh.json, templates, 知识库\n\nUsage: Requires Node.js/npm and an agent that supports Skills. Install the workflow for the task you have; choose your actual agent in the installer. ```bash npx -y skills add Gingiris-1031/gingiris-skills --skill gr-ai-content-ops ``` Give it a specific brief: ```text Use gr-ai-content-ops. Read our product brief, demo notes and support questions. Our buyer is evaluating an AI reception pilot and asks who owns a callback. We have six content hours this week. Write one useful blog draft and a native LinkedIn version. Show the page intent, product claims needing verification, and the visual we would need before publication. ``` For another task, replace the skill name. If the task itself is unclear, install `gr` and describe the current bottleneck. For a reusable starting brief, use [the project brief template](templates/growth-project-brief.md).",
+    "tags": [
+      "agent-skills",
+      "ai-agent",
+      "ai-startup",
+      "claude-code",
+      "content-marketing",
+      "geo",
+      "growth",
+      "marketing",
+      "meta-router",
+      "open-source"
+    ],
+    "category": "marketing",
+    "language": "Python",
+    "stars": 290,
+    "license": "MIT",
+    "missing_fields": [
+      "installing"
+    ],
+    "training_version": 864689466,
+    "collected_at": "2026-12-28T00:44:51.442313+00:00"
+  },
+  {
     "name": "ollama/ollama",
     "link": "https://github.com/ollama/ollama",
     "installing": [
