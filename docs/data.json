@@ -1,5 +1,34 @@
 [
   {
+    "name": "Graphify-Labs/graphify",
+    "link": "https://github.com/Graphify-Labs/graphify",
+    "installing": [
+      "brew install python@3.12 uv",
+      "pip install graphifyy       # may need PATH setup, see Troubleshooting below",
+      "pip install ."
+    ],
+    "description": "Problem: Website: graphify.com &nbsp;&middot;&nbsp; Docs: docs.graphify.com Read this in other languages English | 简体中文 | 日本語 | 한국어 | Deutsch | Français | Español | हिन्दी | Português | Русский | العربية | فارسی | Italiano | Polski | Nederlands | Türkçe | Українська | Tiếng Việt | Bahasa Indonesia | Svenska | Ελληνικά | Română | Čeština | Suomi | Dansk | Norsk | Magyar | ภาษาไทย | Oʻzbekcha | 繁體中文 | Filipino | עברית Shared codebase context for agents and humans. Turn your codebase into a queryable knowledge graph. Trace dependencies, understand how components connect, and give your coding agent reusable context across sessions. Start free, no card required &rarr; &nbsp;&middot;&nbsp; Graphify keeps that graph always-on across your whole SDLC. Type `/graphify` in your AI coding assistant and it maps your entire project (code, docs, PDFs, images, videos) into a **knowledge graph** you can **query instead of grepping** through files. - **Code maps for free, fully local.** Code is parsed with tree-sitter AST: deterministic, no LLM, nothing leaves your machine. (Docs, PDFs, images and video use your assistant's model, or a configured API key, for a semantic pass.) - **Every edge is explained.** Each connection is tagged `EXTRACTED` (explicit in the source) or `INFERRED` (resolved by graphify), so you can tell what was read directly from what was inferred. - **Not a vector index.** No embeddings, no vector store: a real graph you traverse. Ask a question, trace the path between two things, or explain one concept. > [!NOTE] > **Want this always-on?** [Graphify](https://app.graphify.com/signup?utm_source=github&utm_medium=readme&utm_campaign=oss) keeps the graph live across your entire SDLC: monorepo and cross-repo support, formal verification, and code review with a bird's-eye view of\n\nMain modules: Top-level directories and files: AGENTS.md, ARCHITECTURE.md, BENCHMARKS.md, CHANGELOG.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, Dockerfile, GEMINI.md, LICENSE, LICENSE-MIT, NOTICE, README.md, RELEASING.md, SECURITY.md, SUPPORT.md, VISION_VALUES.md, docs, gemini-extension.json, graphify, hooks, pyproject.toml, scripts, skills, tests, tools\n\nUsage: > [!IMPORTANT] > **Official package:** The PyPI package is `graphifyy` (double-y). Other `graphify*` packages on PyPI are not affiliated. The CLI command is still `graphify`. The official source repository is [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify). The two-command quickstart is at the top of this README. This section covers the install methods, project-scoped installs, and every supported platform. **Install methods** (pick one): ```bash uv tool install graphifyy # recommended, isolated env (if 'graphify' isn't found after, run: uv tool update-shell) pipx install graphifyy # alternative pip install graphifyy # may need PATH setup, see Troubleshooting below ``` Then run `graphify install` once. It detects which assistant you run and registers the skill, so there is no per-assistant setup. Open your AI assistant and type `/graphify .` To install the assistant skill into the current repository instead of your user profile, add `--project`: ```bash graphify install --project graphify install --project --platform codex ``` Project-scoped installs write under the current directory, for example `.claude/skills/graphify/SKILL.md` or `.agents/skills/graphify/SKILL.md` (plus a `references/` sidecar the skill loads on demand), and print a `git add` hint for files that can be committed. Per-platform commands that support project-scoped installs accept the same flag, for example `graphify claude install --project` or `graphify codex install --project`. > [!TIP] > Hitting `command not found`, a `pip`-on-Mac/Windows issue, PowerShell quoting, `uvx` usage, git-hook PATH quirks, or strict mode? See **[Installation](https://docs.graphify.com/installation)** and **[Troubleshooting](https://docs.graphify.com/troubleshooting)**. Pick your platform (20+ assistant",
+    "tags": [
+      "ai-agents",
+      "antigravity",
+      "ast",
+      "claude-code",
+      "code-analysis",
+      "code-search",
+      "codex",
+      "cursor",
+      "developer-tools",
+      "gemini"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 165701,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-28T07:52:18.645349+00:00"
+  },
+  {
     "name": "retlehs/quien",
     "link": "https://github.com/retlehs/quien",
     "installing": [
