@@ -333,10 +333,11 @@
     "https://github.com/retlehs/quien",
     "https://github.com/Graphify-Labs/graphify",
     "https://github.com/Redocly/redoc",
-    "https://github.com/harry0703/MoneyPrinterTurbo"
+    "https://github.com/harry0703/MoneyPrinterTurbo",
+    "https://github.com/langgenius/dify"
   ],
-  "last_run": "2026-12-29T02:15:39.077426+00:00",
-  "last_run_id": "run-e06d4d3fbf80",
+  "last_run": "2026-12-29T10:35:15.834598+00:00",
+  "last_run_id": "run-e172e425413e",
   "last_counts": {
     "saved": 1,
     "skipped": 312,
@@ -347,5 +348,5 @@
       "ai": 1
     }
   },
-  "runs": 111
+  "runs": 112
 }

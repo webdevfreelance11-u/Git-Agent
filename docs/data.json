@@ -1,5 +1,35 @@
 [
   {
+    "name": "langgenius/dify",
+    "link": "https://github.com/langgenius/dify",
+    "installing": [
+      "docker compose up -d",
+      "docker compose ps --all",
+      "npm install",
+      "make"
+    ],
+    "description": "Problem: Build AI agents and workflows with Dify Use Dify’s open-source visual editor to connect models, tools, and data. Publish a web app or API. Try Dify Cloud · Self-host with Docker · Documentation English · 繁體中文 · 简体中文 · 日本語 · Español · Français · 한국어 · العربية · Türkçe · Tiếng&nbsp;Việt Deutsch · Italiano · Português&nbsp;(Brasil) · Slovenščina · বাংলা · हिन्दी · Bahasa&nbsp;Indonesia · tlhIngan&nbsp;Hol\n\nMain modules: Top-level directories and files: AGENTS.md, CONTRIBUTING.md, LICENSE, Makefile, NOTICE, README.md, SECURITY.md, api, cli, connectors, depot.json, dev, dify-agent, dify-agent-runtime, docker, docs, e2e, eslint.config.mjs, images, knip.config.ts, openspec, oxlint-suppressions.json, package.json, packages, patches\n\nUsage: [Turn a document into social posts](https://docs.dify.ai/en/quick-start) with your first workflow on [Dify Cloud](https://cloud.dify.ai) or [your own server](#self-host-with-docker-compose).",
+    "tags": [
+      "agent",
+      "agentic-ai",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "automation",
+      "claude",
+      "deepseek",
+      "genai",
+      "gpt"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 163923,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-29T10:35:15.813516+00:00"
+  },
+  {
     "name": "harry0703/MoneyPrinterTurbo",
     "link": "https://github.com/harry0703/MoneyPrinterTurbo",
     "installing": [
