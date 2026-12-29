@@ -1,5 +1,37 @@
 [
   {
+    "name": "harry0703/MoneyPrinterTurbo",
+    "link": "https://github.com/harry0703/MoneyPrinterTurbo",
+    "installing": [
+      "python -m pip install mpt",
+      "git clone https://github.com/harry0703/MoneyPrinterTurbo.git",
+      "docker compose -f docker-compose.release.yml up",
+      "uv sync --frozen",
+      "pip install -r requirements.txt",
+      "pip install ."
+    ],
+    "description": "Problem: 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.\n\nMain modules: Top-level directories and files: AGENTS.md, Dockerfile, Dockerfile.claude, Dockerfile.gpu, LICENSE, README-en.md, README-ja.md, README.md, app, cli.py, config.example.toml, desktop, docker-compose.claude.yml, docker-compose.gpu.yml, docker-compose.release.yml, docker-compose.yml, docs, main.py, pyproject.toml, requirements-security.txt, requirements.txt, resource, scripts, test, uv.lock\n\nUsage: Install with: pip install -r requirements.txt; pip install .",
+    "tags": [
+      "ai-video-generator",
+      "content-creation",
+      "ffmpeg",
+      "instagram-reels",
+      "llm",
+      "python",
+      "short-video",
+      "subtitles",
+      "text-to-speech",
+      "tiktok"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 151181,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-29T02:15:39.060946+00:00"
+  },
+  {
     "name": "Redocly/redoc",
     "link": "https://github.com/Redocly/redoc",
     "installing": [
