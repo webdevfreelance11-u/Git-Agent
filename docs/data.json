@@ -1,5 +1,33 @@
 [
   {
+    "name": "vllm-project/vllm",
+    "link": "https://github.com/vllm-project/vllm",
+    "installing": [
+      "uv pip install vllm",
+      "pip install ."
+    ],
+    "description": "Problem: Easy, fast, and cheap LLM serving for everyone | Documentation | Blog | Paper | Twitter/X | User Forum | Developer Slack | 🔥 We have built a vLLM website to help you get started with vLLM. Please visit [vllm.ai](https://vllm.ai) to learn more. For events, please visit [vllm.ai/events](https://vllm.ai/events) to join us. ---\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CMakeLists.txt, DCO, LICENSE, MANIFEST.in, README.md, SECURITY.md, benchmarks, cmake, csrc, docker, docs, examples, mkdocs.yaml, pyproject.toml, recipes, requirements, rust, rust-toolchain.toml, setup.py, tests, tools, vllm\n\nUsage: Install vLLM with [`uv`](https://docs.astral.sh/uv/) (recommended) or `pip`: ```bash uv pip install vllm vllm download-kernels # precompiled kernels for faster startup ``` Or [build from source](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html#build-wheel-from-source) for development. Visit our [documentation](https://docs.vllm.ai/en/latest/) to learn more. - [Installation](https://docs.vllm.ai/en/latest/getting_started/installation.html) - [Quickstart](https://docs.vllm.ai/en/latest/getting_started/quickstart.html) - [List of Supported Models](https://docs.vllm.ai/en/latest/models/supported_models.html)",
+    "tags": [
+      "amd",
+      "blackwell",
+      "cuda",
+      "deepseek",
+      "deepseek-v3",
+      "gpt",
+      "gpt-oss",
+      "inference",
+      "kimi",
+      "llama"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 99915,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-30T21:54:48.489305+00:00"
+  },
+  {
     "name": "tt-a1i/archify",
     "link": "https://github.com/tt-a1i/archify",
     "installing": [
