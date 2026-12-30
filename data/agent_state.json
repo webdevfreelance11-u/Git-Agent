@@ -337,13 +337,14 @@
     "https://github.com/langgenius/dify",
     "https://github.com/JuliusBrussee/caveman",
     "https://github.com/TauricResearch/TradingAgents",
-    "https://github.com/paperclipai/paperclip"
+    "https://github.com/paperclipai/paperclip",
+    "https://github.com/browser-use/browser-use"
   ],
-  "last_run": "2026-12-30T00:15:41.715351+00:00",
-  "last_run_id": "run-317233ef9d63",
+  "last_run": "2026-12-30T07:44:04.083542+00:00",
+  "last_run_id": "run-bc6752ac5097",
   "last_counts": {
     "saved": 1,
-    "skipped": 316,
+    "skipped": 317,
     "failed": 59,
     "run": 1,
     "day": 1,
@@ -351,5 +352,5 @@
       "ai": 1
     }
   },
-  "runs": 114
+  "runs": 115
 }

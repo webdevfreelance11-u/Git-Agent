@@ -1,5 +1,34 @@
 [
   {
+    "name": "browser-use/browser-use",
+    "link": "https://github.com/browser-use/browser-use",
+    "installing": [
+      "uv add 'browser-use==1.0.12'",
+      "pip install 'browser-use==1.0.12'",
+      "pip install ."
+    ],
+    "description": "Problem: --- This repo is our open-source browser agent. **Browser Use is stealth browser infrastructure for AI agents.** 97.6% on [Stealth Bench V2](https://browser-use.com/benchmarks/browsers) (Dec 8, 2026). #1 of 5 on [BrowserArena](https://browserarena.ai/stealth) (91%, Dec 7, 2026). Give the agent a task and the model does it in a real browser by writing Python: one persistent REPL, the [browser-harness](https://github.com/browser-use/browser-harness) helpers and raw Chrome DevTools Protocol (CDP). Runs on any LLM, locally or on [Browser Use Cloud](https://cloud.browser-use.com). MIT licensed. ``` ● task: \"book the earliest driving test\" │ ● model writes a cell new_tab(url); bu.click(41); js(...) │ ● REPL runs it on Chrome (CDP) → output back to the model │ ✓ finish(result) ``` **The model, a REPL and CDP. That's the whole agent.**\n\nMain modules: Top-level directories and files: AGENTS.md, CLAUDE.md, CLOUD.md, Dockerfile, LICENSE, MIGRATING.md, README.md, bin, browser_use, context7.json, docker, examples, pyproject.toml, scripts, server.json, skills, static, tests, uv.lock\n\nUsage: Install with: pip install .",
+    "tags": [
+      "ai-agents",
+      "ai-tools",
+      "browser-agent",
+      "browser-automation",
+      "browser-infrastructure",
+      "browser-use",
+      "cdp",
+      "cloud-browser",
+      "computer-use",
+      "headless-browser"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 124673,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-30T07:44:04.068581+00:00"
+  },
+  {
     "name": "paperclipai/paperclip",
     "link": "https://github.com/paperclipai/paperclip",
     "installing": [
