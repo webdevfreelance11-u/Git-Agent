@@ -1,5 +1,32 @@
 [
   {
+    "name": "tt-a1i/archify",
+    "link": "https://github.com/tt-a1i/archify",
+    "installing": [
+      "npm install"
+    ],
+    "description": "Problem: Interactive &amp; editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals with offline Shift+E Direct Edit. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details → Describe an idea, doc, or repository to Claude Code, Codex, Cursor, or Devin, and Archify generates a validated, standalone interactive &amp; editable HTML diagram you can refine offline with Shift+E Direct Edit (7 movable types; sequence , timeline &amp; waterfall stay in labels mode; recoverable localStorage drafts when storage is available + .patch.json export) — plus one-page explainers for deep dives, travel itineraries, and learning maps. 10 diagram types · Offline Shift+E Direct Edit · 8 presets (4 hand-drawn) · .excalidraw &amp; CLI-only .pptx export · 8-language Diagnosis (incl. Kotlin) · archify-action CI drift guard · 10 Viewer locales · One-page answers Try in browser (zero install): Open the Mermaid Editor → — paste a Mermaid diagram ( flowchart , sequenceDiagram , stateDiagram-v2 , erDiagram , classDiagram , timeline ) and convert it to clean, editable HTML, deterministic SVG + .excalidraw right in your browser with no install or upload. See what the community is creating—and imagine what you could make next. Live demos &nbsp;·&nbsp; Get started &nbsp;·&nbsp; Scenario guide &nbsp;·&nbsp; Community &nbsp;·&nbsp; 简体中文 &nbsp;·&nbsp; 日本語 &nbsp;·&nbsp; 한국어 ❤️ Partners & sponsors: Devin · Modelflare · OpenLux · Yuzuapi\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CLAUDE.md, CONTRIBUTING.md, DESIGN.md, LICENSE, LICENSE-MIT, NOTICE, PRODUCT.md, README.md, README_EN.md, README_JA.md, README_KO.md, README_ZH.md, REVIEW.md, REVIEWING.md, ROADMAP.md, SECURITY.md, THIRD_PARTY_NOTICES.md, archify, archify-pr, benchmarks, community, docs, examples\n\nUsage: Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for additional integrations. **With an AI agent.** Paste this: ```text Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt ``` Send this to your agent: ```text Use Archify to diagram a web request: Browser calls the API, the API checks Redis, and a cache miss queries PostgreSQL and fills the cache. ``` Then continue: “Add authentication”, “Highlight the cache-miss path”, or “Switch to the light theme”. **No repository is required:** start with a description, or ask your agent to read a repository for a source-backed architecture diagram. [Choose your agent](https://archify.si/start?agent=cursor&type=architecture) · [Installation details and update checks](#quick-start) · [Create and check diagrams with your agent](https://archify.si/agent-diagrams) · [Compare Mermaid, draw.io, D2 and Archify](https://archify.si/compare) · [Cache-miss sequence example](https://archify.si/cases/cache-miss-flow)",
+    "tags": [
+      "agent-skills",
+      "ai-agents",
+      "architecture-diagram",
+      "claude-code",
+      "claude-skills",
+      "code-analysis",
+      "codex",
+      "coding-agents",
+      "deepseek-harness",
+      "developer-tools"
+    ],
+    "category": "ai",
+    "language": "JavaScript",
+    "stars": 115789,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-30T16:16:33.412326+00:00"
+  },
+  {
     "name": "browser-use/browser-use",
     "link": "https://github.com/browser-use/browser-use",
     "installing": [

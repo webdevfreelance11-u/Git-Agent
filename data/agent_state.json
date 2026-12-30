@@ -338,13 +338,14 @@
     "https://github.com/JuliusBrussee/caveman",
     "https://github.com/TauricResearch/TradingAgents",
     "https://github.com/paperclipai/paperclip",
-    "https://github.com/browser-use/browser-use"
+    "https://github.com/browser-use/browser-use",
+    "https://github.com/tt-a1i/archify"
   ],
-  "last_run": "2026-12-30T07:44:04.083542+00:00",
-  "last_run_id": "run-bc6752ac5097",
+  "last_run": "2026-12-30T16:16:33.430123+00:00",
+  "last_run_id": "run-6be1905f8756",
   "last_counts": {
     "saved": 1,
-    "skipped": 317,
+    "skipped": 318,
     "failed": 59,
     "run": 1,
     "day": 1,
@@ -352,5 +353,5 @@
       "ai": 1
     }
   },
-  "runs": 115
+  "runs": 116
 }
