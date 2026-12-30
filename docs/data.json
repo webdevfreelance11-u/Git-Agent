@@ -1,5 +1,34 @@
 [
   {
+    "name": "paperclipai/paperclip",
+    "link": "https://github.com/paperclipai/paperclip",
+    "installing": [
+      "git clone https://github.com/paperclipai/paperclip.git",
+      "pnpm install",
+      "npm install"
+    ],
+    "description": "Problem: Quickstart &middot; Docs &middot; GitHub &middot; Discord &middot; Twitter &middot; Website Sign up for the Paperclip Cloud waitlist →\n\nMain modules: 🔌 Bring Your Own Agent Any agent, any runtime, one org chart. If it can receive a heartbeat, it's hired. 🎯 Goal Alignment Link tasks and projects to your organization goals. Agents receive the goal context behind their work. 💓 Heartbeats Agents wake for assigned work, follow-up messages, or configured schedules. Delegation flows up and down the org chart. 💰 Cost Control Company, agent, and project budgets . Track reported spend, get threshold alerts, and pause work at configured limits. 🏢 Multi-Organization One deployment, many organizations. Separate tasks, agents, permissions, and activity histories for each. 🎫 Task Threads Keep conversations, plans, blockers, files, and run history attached to the work. Assign tasks to agents or people. 🛡️ Governance Configure review and approval stages , approve hires, and pause, reassign, or stop work when needed. 📊 Org Chart Hierarchies, roles, reporting lines. Your agents have a boss, a title, and a job description. 📱 Mobile Ready Monitor and manage your autonomous businesses from anywhere. 🔗 Apps & Connections Connect services such as GitHub, Notion, and Railway, or your own MCP server. Set gateway actions to Allowed, Ask first, or Off. 👥 Shared Agents, Personal Accounts Choose who can use a connection and which agents can access it . Managed GitHub operations can use the account of the person directing the work. 🧠 Skills & Skill Studio Install or write shared skills , test them with saved inputs, inspect results, and restore earlier versions. 📅 Scheduled Routines Run recurring work on a schedule or trigger it through an API or webhook. Each run has a task, an owner, and a history. 📎 Artifacts & Feedback Find the files and documents agents produce . Preview supported formats and leave comments on specific passages in documents.\n\nUsage: Open source. Self-hosted. No Paperclip account required. Follow the [guided quickstart](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) to set up your first agent.",
+    "tags": [
+      "acpx",
+      "agent-orchestration",
+      "agent-skills",
+      "agentic-ai",
+      "ai-agents",
+      "ai-engineering",
+      "ai-governance",
+      "ai-tools",
+      "autonomous-agents",
+      "claude"
+    ],
+    "category": "ai",
+    "language": "TypeScript",
+    "stars": 125278,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-30T00:15:41.695738+00:00"
+  },
+  {
     "name": "TauricResearch/TradingAgents",
     "link": "https://github.com/TauricResearch/TradingAgents",
     "installing": [
