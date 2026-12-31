@@ -342,19 +342,20 @@
     "https://github.com/tt-a1i/archify",
     "https://github.com/vllm-project/vllm",
     "https://github.com/OpenHands/OpenHands",
-    "https://github.com/rtk-ai/rtk"
+    "https://github.com/rtk-ai/rtk",
+    "https://github.com/unclecode/crawl4ai"
   ],
-  "last_run": "2026-12-31T10:23:25.465970+00:00",
-  "last_run_id": "run-6af6e806f181",
+  "last_run": "2026-12-31T18:31:16.195868+00:00",
+  "last_run_id": "run-7a9b2695130e",
   "last_counts": {
     "saved": 1,
-    "skipped": 320,
+    "skipped": 321,
     "failed": 59,
     "run": 1,
     "day": 1,
     "per_category": {
-      "coding": 1
+      "ai": 1
     }
   },
-  "runs": 119
+  "runs": 120
 }
