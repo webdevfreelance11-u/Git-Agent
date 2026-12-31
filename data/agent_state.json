@@ -341,10 +341,11 @@
     "https://github.com/browser-use/browser-use",
     "https://github.com/tt-a1i/archify",
     "https://github.com/vllm-project/vllm",
-    "https://github.com/OpenHands/OpenHands"
+    "https://github.com/OpenHands/OpenHands",
+    "https://github.com/rtk-ai/rtk"
   ],
-  "last_run": "2026-12-31T02:17:36.590012+00:00",
-  "last_run_id": "run-61f7a4f0defd",
+  "last_run": "2026-12-31T10:23:25.465970+00:00",
+  "last_run_id": "run-6af6e806f181",
   "last_counts": {
     "saved": 1,
     "skipped": 320,
@@ -355,5 +356,5 @@
       "coding": 1
     }
   },
-  "runs": 118
+  "runs": 119
 }

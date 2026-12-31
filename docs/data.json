@@ -1,5 +1,34 @@
 [
   {
+    "name": "rtk-ai/rtk",
+    "link": "https://github.com/rtk-ai/rtk",
+    "installing": [
+      "brew install rtk",
+      "brew install rtk-ai/tap/rtk-oss",
+      "cargo build"
+    ],
+    "description": "Problem: The cost reduction engine for AI coding agents. Install it and forget it, then go as far as you want with pipelines. Install &bull; Pipelines &bull; Docs &bull; Website &bull; RTK Pro &bull; Discord English &bull; Francais &bull; 中文 &bull; 日本語 &bull; 한국어 &bull; Espanol &bull; Português **① Install & forget: up to 90% less command output.** Test runs, diffs, logs and builds are compressed before your agent reads them. 100+ commands, under 25 ms per command, no config, nothing changes in how you work. `rtk gain` shows what you saved. **② Go further with pipelines, as far as you take it.** Hand heavy reads to a cheaper model, compress more than bash, clean the API traffic without breaking the prompt cache. One agent-agnostic file: start from a built-in, install one someone shared, or write and share your own. The community built the bash compressor 85k developers starred. Now it is building pipelines: the best one listed today cuts total cost by 20.2% in its [author's benchmark](https://www.rtk-ai.app/pipelines/). **Agents across the whole company?** [RTK Pro](https://pro.rtk-ai.app) is the control layer for every AI agent: one gateway for every AI call, costs, secrets and personal data, policies, team catalog, audit. [Discover RTK Pro ↓](#agents-across-the-whole-company-know-what-they-cost-what-they-touch-and-who-ran-what) ---\n\nMain modules: Top-level directories and files: CHANGELOG.md, CLAUDE.md, CONTRIBUTING.md, Cargo.lock, Cargo.toml, DISCLAIMER.md, Formula, INSTALL.md, LICENSE, README.md, README_es.md, README_fr.md, README_ja.md, README_ko.md, README_pt.md, README_zh.md, SECURITY.md, build.rs, docs, engine, examples, hooks, install.sh, openclaw, plugin\n\nUsage: **macOS, and Linux with Homebrew** ```bash brew install rtk ``` **Windows, with winget** ```bash winget install rtk-ai.rtk ``` **Linux, macOS, WSL, or Git Bash on Windows, with the install script** ```bash curl -fsSL https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh | sh ``` **Then plug it into your agent** ```bash rtk init -g # a menu: tick your agents, then pick a pipeline rtk init -g --agent claude # or set up one agent directly, no menu (see \"Works in your agent\") ``` Restart your agent. That's it: when it runs `git status`, RTK runs `rtk git status` and the agent reads a 3-line summary instead of 40 lines. Nothing to learn, nothing to call, and upgrading RTK never changes this. > Another project named \"rtk\" exists on crates.io. Check you have this one: `rtk gain` must show the savings dashboard, not \"command not found\". > > Cargo, pre-built binaries, native Windows, WSL and uninstall: **[Installation guide](https://www.rtk-ai.app/docs/getting-started/installation/)** · per-agent setup and `--dry-run`: **[Quick Start](https://www.rtk-ai.app/docs/getting-started/quick-start/)**",
+    "tags": [
+      "agentic-coding",
+      "ai-coding",
+      "anthropic",
+      "claude-code",
+      "cli",
+      "command-line-tool",
+      "cost-reduction",
+      "developer-tools",
+      "llm",
+      "open-source"
+    ],
+    "category": "coding",
+    "language": "Rust",
+    "stars": 91944,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-31T10:23:25.447382+00:00"
+  },
+  {
     "name": "OpenHands/OpenHands",
     "link": "https://github.com/OpenHands/OpenHands",
     "installing": [
