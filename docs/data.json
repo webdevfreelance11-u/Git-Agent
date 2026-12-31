@@ -1,5 +1,35 @@
 [
   {
+    "name": "OpenHands/OpenHands",
+    "link": "https://github.com/OpenHands/OpenHands",
+    "installing": [
+      "npm install -g @openhands/agent-canvas",
+      "docker run -it --rm \\",
+      "git clone https://github.com/OpenHands/OpenHands.git",
+      "npm ci",
+      "npm install"
+    ],
+    "description": "Problem: Agent Canvas The self-hosted developer control center for coding agents and automations. Run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent across local, remote, and cloud backends. Quickstart | Docs | Self-Hosting | ACP Agents | Automations | Slack OpenHands Agent Canvas turns your coding agents into a self-hosted, always-on engineering team. It's a developer control center for starting conversations and automating everyday tasks — like generating reports that publish to Slack or automatically decomposing GitHub issues into tasks. It runs locally on your machine by default, but can connect to multiple “agent backends”, e.g. running agents in Docker containers, on VMs, or within your company infrastructure. You can optionally choose to run agents on OpenHands Cloud or OpenHands Enterprise infrastructure. Agent Canvas runs the open source OpenHands agent out-of-the-box, but can use third-party agents such as Claude Code, Codex, Gemini CLI, Pi, and OpenCode. | | | | -------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | | [**Self-host your way**](https://docs.openhands.dev/openhands/usage/agent-canvas/backend-setup/vm) | Run agents locally, in Docker, on VMs, or anywhere you can run an agent server backend | | [**Switch between different backends**](https://docs.openhands.dev/openhands/usage/agent-canvas/backends) | Switch between local, remote, and cloud agents without losing focus | | [**Create automations**](https://docs.openhands.dev/openhands/usage/agent-canvas/prebuilt-automations) | Create automations and workflows that integrate wi\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, LICENSE, README.md, README.windows.md, __mocks__, __tests__, bin, config, docker, docs, electron, electron-builder.config.mjs, eslint.config.js, examples, global.d.ts, helm, hero.ts, package-lock.json, package.json, playwright.bind-policy.config.ts, playwright.config.ts, playwright.live.config.ts, playwright.mock-llm-docker.config.ts, playwright.mock-llm.config.ts\n\nUsage: You can install OpenHands to run agents on any machine: on your laptop, on a dedicated computer like a Mac Mini, or on a server in the cloud. The most powerful way to run OpenHands is on a server in the cloud. This allows your agents to continue running even when your laptop is shut, and makes it easier to trigger your agents through third-party services like Slack, GitHub, and Datadog. See [SELF_HOSTING.md](docs/SELF_HOSTING.md) for details, especially with respect to security hardening. Notably, you can run the backend in _multiple different environments_, and switch between them from the same Agent Canvas frontend. E.g. you can share an Agent Server with your team for agents doing code review and dependency updates, then have your personal agents running on your laptop.",
+    "tags": [
+      "agent",
+      "artificial-intelligence",
+      "chatgpt",
+      "claude-ai",
+      "cli",
+      "developer-tools",
+      "gpt",
+      "llm",
+      "openai"
+    ],
+    "category": "coding",
+    "language": "TypeScript",
+    "stars": 96734,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2026-12-31T02:17:36.571804+00:00"
+  },
+  {
     "name": "vllm-project/vllm",
     "link": "https://github.com/vllm-project/vllm",
     "installing": [
