@@ -1,5 +1,30 @@
 [
   {
+    "name": "AgriciDaniel/on-page-seo",
+    "link": "https://github.com/AgriciDaniel/on-page-seo",
+    "installing": [
+      "git clone https://github.com/AgriciDaniel/on-page-seo.git",
+      "npm install"
+    ],
+    "description": "Problem: On-Page SEO Analyzer - Analyze your website's SEO performance\n\nMain modules: - **Page Discovery**: Automatically discover pages on your website using Firecrawl - **Comprehensive Analysis**: Analyze 74 SEO metrics per page using DataForSEO - **Core Web Vitals**: Track LCP, FID, and CLS scores - **Real-time Progress**: Watch your audit progress with live updates - **Export Results**: Download reports as CSV or JSON - **Dark Mode**: Full dark mode support\n\nUsage: ```bash",
+    "tags": [
+      "ai",
+      "ai-seo",
+      "claude-code",
+      "claude-code-skill",
+      "marketing-automation",
+      "open-source",
+      "seo"
+    ],
+    "category": "marketing",
+    "language": "TypeScript",
+    "stars": 291,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2027-01-01T16:31:16.895707+00:00"
+  },
+  {
     "name": "bytedance/deer-flow",
     "link": "https://github.com/bytedance/deer-flow",
     "installing": [

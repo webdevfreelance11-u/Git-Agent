@@ -344,17 +344,20 @@
     "https://github.com/OpenHands/OpenHands",
     "https://github.com/rtk-ai/rtk",
     "https://github.com/unclecode/crawl4ai",
-    "https://github.com/bytedance/deer-flow"
+    "https://github.com/bytedance/deer-flow",
+    "https://github.com/AgriciDaniel/on-page-seo"
   ],
-  "last_run": "2027-01-01T07:57:37.560147+00:00",
-  "last_run_id": "run-5ee7d9acfa37",
+  "last_run": "2027-01-01T16:31:35.125517+00:00",
+  "last_run_id": "run-557b7ca498ad",
   "last_counts": {
-    "saved": 0,
-    "skipped": 323,
+    "saved": 1,
+    "skipped": 302,
     "failed": 59,
-    "run": 0,
-    "day": 0,
-    "per_category": {}
+    "run": 1,
+    "day": 1,
+    "per_category": {
+      "marketing": 1
+    }
   },
-  "runs": 122
+  "runs": 123
 }
