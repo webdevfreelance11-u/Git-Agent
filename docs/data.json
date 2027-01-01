@@ -1,5 +1,39 @@
 [
   {
+    "name": "bytedance/deer-flow",
+    "link": "https://github.com/bytedance/deer-flow",
+    "installing": [
+      "git clone https://github.com/bytedance/deer-flow.git",
+      "make setup          # interactive wizard: writes config.yaml and .env (about 2 minutes)",
+      "make docker-init    # pull the sandbox image (once, or when the image updates)",
+      "make docker-start   # start services",
+      "make check          # verifies Node.js 22+, pnpm, uv, nginx",
+      "make install",
+      "make dev",
+      "make"
+    ],
+    "description": "Problem: English | [中文](README_zh.md) | [日本語](README_ja.md) | [Français](README_fr.md) | [Русский](README_ru.md) | [Português](README_pt.md) | [한국어](README_ko.md) [](backend/pyproject.toml) [](Makefile) [](LICENSE) > On February 28th, 2026, DeerFlow claimed the 🏆 #1 spot on GitHub Trending following the launch of version 2. Thanks a million to our incredible community — you made this happen! 💪🔥 DeerFlow (**D**eep **E**xploration and **E**fficient **R**esearch **Flow**) is an open-source **super agent harness** that orchestrates **sub-agents**, **memory**, and **sandboxes** to do almost anything — powered by **extensible skills**. https://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18 > [!NOTE] > **DeerFlow 2.0 is a ground-up rewrite.** It shares no code with v1. If you're looking for the original Deep Research framework, it's maintained on the [`1.x` branch](https://github.com/bytedance/deer-flow/tree/main-1.x) — contributions there are still welcome. Active development has moved to 2.0.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CHANGELOG_zh.md, CLAUDE.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, Install.md, LICENSE, Makefile, README.md, README_fr.md, README_ja.md, README_ko.md, README_pt.md, README_ru.md, README_zh.md, RELEASING.md, SECURITY.md, backend, config.example.yaml, contracts, deer-flow.code-workspace, deploy, docker, docs\n\nUsage: ```bash git clone https://github.com/bytedance/deer-flow.git cd deer-flow make setup # interactive wizard: writes config.yaml and .env (about 2 minutes) ``` Then start DeerFlow with Docker (recommended) or run it locally: ```bash",
+    "tags": [
+      "agent",
+      "agentic",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "ai-agents",
+      "deep-research",
+      "harness",
+      "langchain",
+      "langgraph"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 88266,
+    "license": "MIT",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2027-01-01T00:06:28.944171+00:00"
+  },
+  {
     "name": "unclecode/crawl4ai",
     "link": "https://github.com/unclecode/crawl4ai",
     "installing": [
