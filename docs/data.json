@@ -1,5 +1,45 @@
 [
   {
+    "name": "headroomlabs-ai/headroom",
+    "link": "https://github.com/headroomlabs-ai/headroom",
+    "installing": [
+      "pip install headroom-ai",
+      "pip install \"headroom-ai[all]\"                    # Python — ships the `headroom` CLI",
+      "npm install headroom-ai                           # TypeScript SDK only — no CLI",
+      "pip install \"headroom-ai[proxy]\"",
+      "pip install \"headroom-ai[all]\"                    # CLI/proxy feature set",
+      "npm install headroom-ai                           # TypeScript SDK (library only)",
+      "brew install python@3.13  # if 3.13 is not already available",
+      "brew install onnxruntime",
+      "pip install \"headroom-ai[all]\"",
+      "git clone https://github.com/headroomlabs-ai/headroom.git && cd headroom",
+      "uv sync --extra dev && uv run pytest",
+      "pip install .",
+      "cargo build",
+      "make"
+    ],
+    "description": "Problem: Quickstart · Headroom for Teams · Install · Proof · Agents · Docs · Discord · llms.txt AI agents / LLMs: read /llms.txt here, or fetch the live index · full docs blob . **Headroom** (`headroom-ai` on PyPI and npm) compresses everything your AI agent reads — tool outputs, logs, RAG chunks, files, and conversation history — before it reaches the LLM. Same answers, fewer input tokens. Measured: 21–57% fewer input tokens on four agent scenarios, 90%+ on repeated JSON arrays and log lines, little on prose ([Proof](#proof-measured-token-savings)). Compression runs on your machine; no prompt or file content is sent anywhere to be compressed.\n\nMain modules: Top-level directories and files: AGENTS.md, CHANGELOG.md, CODE_OF_CONDUCT.md, CONTRIBUTING.md, Cargo.lock, Cargo.toml, Dockerfile, Headroom-2.gif, HeadroomDemo-Fast.gif, LICENSE, Makefile, NOTICE, README-pypi.md, README.md, REALIGNMENT, RUST_DEV.md, SECURITY.md, TESTING-copilot-subscription.md, benchmarks, claude_analysis_ttl.py, codecov.yml, crates, dashboard-cache-ttl-main.png, deny.toml, deploy\n\nUsage: uv tool install --python 3.13 \"headroom-ai[all]\" # CLI in a self-contained env pip install \"headroom-ai[all]\" # Python — ships the `headroom` CLI npm install headroom-ai # TypeScript SDK only — no CLI",
+    "tags": [
+      "agent",
+      "ai",
+      "anthropic",
+      "claude-code",
+      "compression",
+      "context-engineering",
+      "context-window",
+      "cursor",
+      "fastapi",
+      "langchain"
+    ],
+    "category": "ai",
+    "language": "Python",
+    "stars": 82920,
+    "license": "Apache-2.0",
+    "missing_fields": [],
+    "training_version": 864689466,
+    "collected_at": "2027-01-01T22:38:14.444145+00:00"
+  },
+  {
     "name": "AgriciDaniel/on-page-seo",
     "link": "https://github.com/AgriciDaniel/on-page-seo",
     "installing": [

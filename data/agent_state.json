@@ -345,19 +345,20 @@
     "https://github.com/rtk-ai/rtk",
     "https://github.com/unclecode/crawl4ai",
     "https://github.com/bytedance/deer-flow",
-    "https://github.com/AgriciDaniel/on-page-seo"
+    "https://github.com/AgriciDaniel/on-page-seo",
+    "https://github.com/headroomlabs-ai/headroom"
   ],
-  "last_run": "2027-01-01T16:31:35.125517+00:00",
-  "last_run_id": "run-557b7ca498ad",
+  "last_run": "2027-01-01T22:38:14.462782+00:00",
+  "last_run_id": "run-6d290e1bd213",
   "last_counts": {
     "saved": 1,
-    "skipped": 302,
+    "skipped": 322,
     "failed": 59,
     "run": 1,
     "day": 1,
     "per_category": {
-      "marketing": 1
+      "ai": 1
     }
   },
-  "runs": 123
+  "runs": 124
 }
