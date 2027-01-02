@@ -348,17 +348,15 @@
     "https://github.com/AgriciDaniel/on-page-seo",
     "https://github.com/headroomlabs-ai/headroom"
   ],
-  "last_run": "2027-01-01T22:38:14.462782+00:00",
-  "last_run_id": "run-6d290e1bd213",
+  "last_run": "2027-01-02T03:11:13.164067+00:00",
+  "last_run_id": "run-e91c875bbd2a",
   "last_counts": {
-    "saved": 1,
-    "skipped": 322,
+    "saved": 0,
+    "skipped": 323,
     "failed": 59,
-    "run": 1,
-    "day": 1,
-    "per_category": {
-      "ai": 1
-    }
+    "run": 0,
+    "day": 0,
+    "per_category": {}
   },
-  "runs": 124
+  "runs": 125
 }
